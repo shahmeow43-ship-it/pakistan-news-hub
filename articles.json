@@ -1,69 +1,629 @@
 {
-  "updated": "2026-12-05T10:44:10+00:00",
+  "updated": "2026-12-05T19:15:57+00:00",
   "articles": [
     {
-      "title": "Concrete Over Children: How Pakistan's Cities Pay For Cars With Human Capital",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORTZzZTdUNnZIUC1ENGlsWkQ2QjVMb3lHcFUzaWt2b2dxRmwzbXpEM1NiTXl2YUYxeFVXcjlqN3VfZDdPM2oxYjFtTGhuRi01Q3lQZF9HREFDZk5ncWhkWThRTUhsVVQwaC11WVdKV0IyWDFyQ0hPOU04TmpSaWU1RVROMXZtaVlFb2U0Yms0SmE1TVJCM1plUFduTVlFbS10UHlv?oc=5",
-      "summary": "Concrete Over Children: How Pakistan's Cities Pay For Cars With Human Capital The Friday Times",
-      "date": "2026-12-05 10:39 UTC",
+      "title": "Saudi Arabia, Egypt, Türkiye back Pakistan-Qatar mediation efforts at Doha talks",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2hLVUdtS19mTTBpdktwY2g3M21hODFDYi1XMk5jT1I2eThrUEVhcVBEZ2pvSl9OV1dOYXVPelgzUEhsSVZyZTBzLUlVbzVqSU0wRmJEWVVodVNPd2NIbEY1VlJ6bGFWUnVoOU45MnM4QVlqenJJUzM3cWFHX0RRdWJOQTVKWUVDeFI3b1J5emZrMU5VWTAxQ1dLWnlDLUo5ZmJlSWJqTHZXelZPNWtJWjY5SnJWSG5NcEpmSlp5MHF6Zw?oc=5",
+      "summary": "Saudi Arabia, Egypt, Türkiye back Pakistan-Qatar mediation efforts at Doha talks Arab News PK",
+      "date": "2026-12-05 19:09 UTC",
+      "category": "Pakistan",
+      "source": "Arab News PK"
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "date": "2026-12-05 19:04 UTC",
+      "category": "World",
+      "source": "BBC News"
+    },
+    {
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "date": "2026-12-05 18:55 UTC",
+      "category": "World",
+      "source": "BBC News"
+    },
+    {
+      "title": "German FM arrives in Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80cnYtNDhFbUhrcFJNZXMxOERJV0duenJOQWFkQ3AtLU9wbzRqM0xYUEdmaEdYN2t1SE41QUh4a05BRk1FTU5LZnROOGk2S2haNUphbHR2WkQ5ME9TWDh2RjJEMmgycEQ5V0ktREJ0aw?oc=5",
+      "summary": "German FM arrives in Pakistan | Associated Press Of Pakistan",
+      "date": "2026-12-05 18:51 UTC",
+      "category": "Pakistan",
+      "source": "| Associated Press Of Pakistan"
+    },
+    {
+      "title": "Eight civilians killed after fighters take hostages at Pakistan mine",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbEZyOU5mMEhlS1FWNDlRdTR3R25DVTJNaFRlT0xIOWpyOUs1dG9DTUxETjNjcXh4TjhjQUg3V1BxNXBMSDlCZ2Z0bmI2V2NGc0RHRWE1YWFLMFo3Nk9Gb0ktQlR1clFLNUtodjVlcEdOVFhkckd3ZWJ1Yk03clluR3Y0eEswQWVNQmhTNUctRXVHcThVV3BuYmppNjgzSHJ4cGFrOXoyZXU4a3RqcEhNRG4zZzVNUdIBuwFBVV95cUxOTHluY0Y0OUFEeHpjeXVXVmk0TkpiTmNySGVCUUgtbmRkdjlYUk5hNkt0elJQYkNwdnU2X0lHVHlNcWtpUWZRMDVqZWxMTGVFeGw1Rk1oS0JXUkxRNjlleXhJVm1HdVM4b1Q3VXNWLVNHX2tLSDFfZ1d6cG9PRFpDdFdXWVhldUNXbFpoY3BiWXVxRmhUR2huN3FpUTEtV1VYVm5hampOZmpORjNBMEFZb253MkVfT0xKS1lN?oc=5",
+      "summary": "Eight civilians killed after fighters take hostages at Pakistan mine Al Jazeera",
+      "date": "2026-12-05 18:35 UTC",
+      "category": "Pakistan",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "8 killed, over 1000 rescued in Pakistan mine attack; all 7 terrorists neutralised",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT2Y4QloyeGhRNWQ1X1lRRVZQbmI1bXFjMFBQMVNWbXRsMEhPX0Vvc3JPa2JqZnRlZFg4ems0YlFtM00xZkxHNzNhcE9nV214VVBXYlduemxLOTVLbC0tcVd4WUVLWXU4clgxUDNmZXdXa1lEQkRHS1dsQ0F5LUMtR2lZS3hwS01objQzbm9TTWRoZ3hNS3FnRWp5MTdQMndKVURaU3QxOXJOYUxZT0hsYmpfUV9sS1ZwcXVJd05Celc1WS1LaEVfTVVOSQ?oc=5",
+      "summary": "8 killed, over 1000 rescued in Pakistan mine attack; all 7 terrorists neutralised Deccan Herald",
+      "date": "2026-12-05 18:30 UTC",
+      "category": "Pakistan",
+      "source": "Deccan Herald"
+    },
+    {
+      "title": "Pakistan: Militants storm mining project and take foreign hostages",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2RfajVMdjhncXdTY3ZQMTlmekJKV01lVXVDUzB2UUV1MUpMOTBQT3pWRUx3eEZLV1FXYXU4ODhraVFlVXA3NkttaDRlY081YWk4eUZQdFhBa1NyalJYeE9nWGNVa2pVTFBCcW9DVFdrUmQxaHRldnpfeUdPdXkxX0MycDlOaHY0dEZxWnhIRW0xR29md2duc3hGM3RPU1XSAZ8BQVVfeXFMTWZFbmNRTU5mbjltMHhNYlkyLWc5dlo0VURuMVlqcjR0a1pZa0VaSkV4YXhpNFBGeVBvZjE2dUFqSTUzOEh2UWdHWkFlLUdiWWRKTlBQTzhYaW85Q3FKZXhmbkgtR3BPUWtDTmxYbXhXR295RU5aNlN2VUU2NGp2NnpxSG5qQWp1Y2p5SzN5OGFPUTlzVlA3WTQ2RXpMRnhJ?oc=5",
+      "summary": "Pakistan: Militants storm mining project and take foreign hostages DW.com",
+      "date": "2026-12-05 18:29 UTC",
+      "category": "Pakistan",
+      "source": "DW.com"
+    },
+    {
+      "title": "Pakistan condemns terrorist attack on Reko Diq mining project",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVGtaMmdSRTFrZVpaUGVoOTZQOS11MjFlbzd2X1lFUnJrUVFvVXVaWmVFb1lxQldhNDVzdkk4cDZwa2dhemQxZm0tUXVEa2ZJZTlUSWkyVFVuTVBKaUdjV0tnZTJGbndJYUxTRUZSMjNHTXdlWjdpYVNHTGJYQmFWVG5FM2hsNnFReDN4MHZaTDJLT0lvUzlCbnJB?oc=5",
+      "summary": "Pakistan condemns terrorist attack on Reko Diq mining project | Associated Press Of Pakistan",
+      "date": "2026-12-05 18:26 UTC",
+      "category": "Pakistan",
+      "source": "| Associated Press Of Pakistan"
+    },
+    {
+      "title": "Militants kill 8 and take hostages at Canadian company Barrick's Pakistan gold mine: officials",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX0ZxMFRnMV9Ub2EwVm5GbjdLQ1lITFRSYWM4ay01QXhIbUpWczFCRkJjeENZdzB5YmdXQXFlUE9vdThEcGlERGpIZ2hkaGZWdHphVHotTEx2T3JMRk1oZmdXMGdlUDFpb2ZQNWJOWFFPeEtOeGZLQ3pJTDlCUmdIOUJhNm9CdG8?oc=5",
+      "summary": "Militants kill 8 and take hostages at Canadian company Barrick's Pakistan gold mine: officials CBC",
+      "date": "2026-12-05 18:22 UTC",
+      "category": "Pakistan",
+      "source": "CBC"
+    },
+    {
+      "title": "EEight civilians killed, foreigners seized: Can Pakistan protect its mines?",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSlFxc29nc3p6YzhyNGMzVGVyZGhCQkVERXdUdjlKX1Rrbl9XTmpPd3VPZjdxWEdlb2RTUzhMMEdFOHc2X2NYdm9ScENaWkNSdnVCYjl4ajFjRVZ6aDlJcER6MzJaSVprbXhNcjhzNG1HREpIaVNxbkdia010Q0RHbGFMZkNfUl9hamZxZkFLMzdtVnpySV9WRnV5VV9HWVlWbE1ZLUJLTmFyaW9HVEHSAbMBQVVfeXFMTUt4cWtWYnZJZ0ZOMTliOGZVTU9uQ1g1eUk3YTY2V0FvX1RkbkVab0djVTlZWTBxLXhJYWlMMXNqUHZzWC1laFIzMWlIcElIVG5GN3BZUnR4a01uRGFydjlYM0hpQWdqSjlla0hiME84TUdPZ2lzY2dZa2gtdDVCVUQ1YUNvcXVUWTZwUjdjbXRDaWVzbEtaQ1Etd3pjRXZtRk1IZWlqdFVzZERTLUF0QS1xRXM?oc=5",
+      "summary": "EEight civilians killed, foreigners seized: Can Pakistan protect its mines? Al Jazeera",
+      "date": "2026-12-05 18:11 UTC",
+      "category": "Pakistan",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "date": "2026-12-05 18:08 UTC",
+      "category": "World",
+      "source": "BBC News"
+    },
+    {
+      "title": "Lavrov: Pakistan Memorandum Between Iran and US Has Been Nearly Forgotten",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX095dTBQT1pSWWw3QWs2SHJadEVtV1BYTU5OVkU3V01KeUNGSnVLTlEyZTg5cDd0RUpkOG5Jck5ETEd5YnJCa3VvZ0NndGhDUlh5Q25OVEFGNHZHOGNjdmtPRnByaHphQlZubzZ4WVo1TTZpMlpJR2ZEYjRxWDdQY2RSZGtnd2N4VnZGODF2bV9XNlBRZDJB?oc=5",
+      "summary": "Lavrov: Pakistan Memorandum Between Iran and US Has Been Nearly Forgotten WANA News Agency",
+      "date": "2026-12-05 18:04 UTC",
+      "category": "Pakistan",
+      "source": "WANA News Agency"
+    },
+    {
+      "title": "Asia, Pakistan, Rakoposhi-Harimosh Mountains, Shel Chakpa and Barbachen Peak, First Ascents",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcDg4YUZQNGhNa2xFNExHVExId2V4cTVXQy1zV2hUeVFIbEdBUU95b2piVUZvZWNjYkRpSXE1Y0pvN2l2eGdYUmhfM2Y1eFQxSmk2OFl0MEhzelZvRjJzWVBGUVZPR005Zm16NWNISnBtNU1Xa1RKN1pTZ1dFM0ozU1R6OTgxZTBoMEcwSVVPLUo4T3c0MEE0ZkdFajZOSDd5c0Rwcm5ibGFJU1FrTHgyU1I3MjJxSFF2eVBidUc5alA1ZV9KREdXREJzT3pWeGtrYlE?oc=5",
+      "summary": "Asia, Pakistan, Rakoposhi-Harimosh Mountains, Shel Chakpa and Barbachen Peak, First Ascents American Alpine Club",
+      "date": "2026-12-05 17:57 UTC",
+      "category": "Pakistan",
+      "source": "American Alpine Club"
+    },
+    {
+      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXppRnBoMzlzYUMxWXVmM1puNEJ0VnNlTm9vVWlhUmRMNkU4dDNreV8wZDhFenUxbDJYNWNsc2N0d2xYR3M3ZFo5OUtQOGdvdWFpSHB5Zl9fRVRqQV9Qc3ZDblR2WWlDUkpJaV85QnR0MWZWaU1MUk5XWXJzNm5jczViSUZkYjFqWFFwZFBNZlh2UjBOT29MMEpn?oc=5",
+      "summary": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan The New York Times",
+      "date": "2026-12-05 17:49 UTC",
+      "category": "Pakistan",
+      "source": "The New York Times"
+    },
+    {
+      "title": "India slams Pakistan over ‘Indian proxy’ link to Balochistan attack",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQXzd3QVREYl9PYTEtazhuelhvS2V6QW5pSVp5Q2QwZnRoczVFWmQxOUdHVEVPYnNzeUp5WkhNa0Z5UXcyWFBOT0VOMVB3SkdVTmRUS1VNUzVzcURQbDZuajdDNVloemFYZE1RZGtTajBhRXhJOThDLXpVaUp6ckZIcGJMRFRaZTlMM3N2ZzNEaGNERnlsMUZCUWNiRUdZdDhDV0lyR1VxZDZ4OV9MV0w1T3c0M1pCV2FZZUtVbjliS1JDTlRvdnZradIBzwFBVV95cUxQd2FpaFllRVNTWElRLVRLOE5yRlVkTWRtVG5RcnZpMXFmcEIwbjQzOWExam5McVBEakVLMTNqWElncGR4RTFRZ3h3UEtCanNqbV9JQzdMSW1sLW9jcC1QVmlKMTFHMHRiMFJ2RmVQWHBxM0E0U3BDQ3V3cXlYZm5oYVVkNmNKX1A3dkdkNy05d3c4eTVPLVVTejdWQmR4eV9RaXUwcHRsM0JXb29VYS1JdEl6ZE5xY0hSY3BheEZGeHdwdUkwVnVHOUpnU0s3REk?oc=5",
+      "summary": "India slams Pakistan over ‘Indian proxy’ link to Balochistan attack The Hindu",
+      "date": "2026-12-05 17:47 UTC",
+      "category": "Pakistan",
+      "source": "The Hindu"
+    },
+    {
+      "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSllXT1BJcktwZXktVUFrQWQ1cTY3bDRQa2FmU1NHX0w4RXgyWXl3Yzl2SmQ0UWZrdXNQR0RTYjFIRmpFZ3U5c3djX2RaN0txOG9zb1V2RURrNzZORzlsbE9xMVR5SW0zZG5pZS00VEZtSzBmcDVZai1ncjlTeGlCSmE1N180WWVqY2Znd1JvUFo5cEFFbzg4VjRQQnl4MjhvR3Q1bk1JS2l6VTlqUmVfQktMaUduVl9jbVBQVkhnV3F6SURJQ2hTTTh5WjdfUdIBzgFBVV95cUxPTDNlVEdGV002andLT01Jd3JkMUtaV2JoOXgzVVJsTHRVRGdjNnJnVWZHc1FyVXY1amc1Q2o4bklxbVpRcHU0WkxMQk1BNkpDMng2UlhkY1hSZ0ROTFViVUFsclZ1UkFkcHFsUmRRTzJiaTJZR3lURzlqcFRGaWdTV2Y3U3hQVWJWRVRmQjFGR0FxRHVCRWJuX3BfbVk3TTB0MTdFQ0ZGN3dPZlFmN3RDZnNaOHYxWHpwZUJGaDB4YU83MVBpTXpiZmFsZ1YxQQ?oc=5",
+      "summary": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack South China Morning Post",
+      "date": "2026-12-05 17:42 UTC",
+      "category": "Pakistan",
+      "source": "South China Morning Post"
+    },
+    {
+      "title": "Incumbent Barrow seeks third term as Gambia votes for president",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5",
+      "summary": "Incumbent Barrow seeks third term as Gambia votes for president Reuters World’s Most Analog Voting System Is at Risk of Being Replaced The New York Times Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process The Guardian Inside The Gambia’s election: Why votes are cast with marbles and bells Al Jazeera Gambians vote with marbles for the next president, with incumbent Barrow seeking a 3rd term A",
+      "date": "2026-12-05 17:39 UTC",
+      "category": "World",
+      "source": "Reuters"
+    },
+    {
+      "title": "Three foreigners, five Pakistanis killed by militants as Reko Diq siege ends — government",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVnRmV05wWmhiTk5vUmZ6MG45RGhrSHphSVRYelFER2hsaWMzRTZjOUFERmsxRGxYdHdseG5yYVEwcllwaTRyR2w1WFc5TmQ4b3QyOVFtMG0wV3BTRVNEZlpHaC1uUllPUEUwbG1ob1ZXTHpBdGtrZTUxcm0wZnhVU1poSVhOaUN3VUJ6eE8xLVZsRE44aU1JblFvQTRsWGx3bFhBQWNoaXZGUVNtMDlBLU9iRVNvVmRnR09RU0dqTnFVT1hqZHc?oc=5",
+      "summary": "Three foreigners, five Pakistanis killed by militants as Reko Diq siege ends — government Arab News PK",
+      "date": "2026-12-05 17:37 UTC",
+      "category": "Pakistan",
+      "source": "Arab News PK"
+    },
+    {
+      "title": "Pakistan says 8 killed in terrorist attack on Reko Diq mine, claims all terrorists eliminated",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZjRZQ2h0ejNyY2xXb2hZb2hRSmJFX2JpVTVnc1VIRjg0bnNjN0MtV3ZJWTgtMklWMFdTbnN2eUViblFHWk1nR09NN3YtZDZrQXpQa2NlNmNIZmNNX011MGt4RG9nMlJTbGdvYkxIOEhZYzYxVFNfdm9RUXIya05WQ1NGbGN4UWZyYnhxS3NfY0JUUHBYREdBWDROYXBJcjc2cmpYbEhQZnVNelVGQUk0Um8yWGpxbXNVM1B3Rm00bmpxd2ZDYm90bzdwOXZheVNiZlBOMkNwU3hYT3BMZFdTRkVub0RuOG9QMkNGMDBwOE5YTHM3bVhtQWxiaFFHQdIBgwJBVV95cUxNOGFaMzdMRkhITXhOSy1veTdVZ1kxRWluOVBMRVF0Z1ZZVlBlRGY3MmZQYk16WTlMTWMxSDlIVllId1o5UE9jaWhYSVlOZTM0eXlXMUxmRlRZb01zWmFhZUItbW81N2NhRDRLUXZub2gzUGlyMXVwdzRsNzM5NGc0ZFg0QTB3ZGFKQWtfYUUzUV96WTYxT2dRNlRnYUwyWk9uQXJXRTZnNUpTMmNWOW5MaGItamVXdXNoMXN2R1NrZGRpVHhObFBEVUp0dTRyV1pmakkwajh0ZDg1Y1Bwb1dhM2FuRXNVOFJhVG9XdUFhMUpheUlnMTRXZmJZSURDazZ4UnNj?oc=5",
+      "summary": "Pakistan says 8 killed in terrorist attack on Reko Diq mine, claims all terrorists eliminated The Times of India",
+      "date": "2026-12-05 17:30 UTC",
+      "category": "Pakistan",
+      "source": "The Times of India"
+    },
+    {
+      "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
+      "summary": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead AP News MI6 chief accuses Russia of sabotage, assassinations and cyber attacks BBC Spy chief warns 'we could be in for some difficult times' as wars around the world spread, overlap Fortune MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare | AI (artificial intelligence) The Guardian Global Conflicts Are Me",
+      "date": "2026-12-05 17:20 UTC",
+      "category": "World",
+      "source": "AP News"
+    },
+    {
+      "title": "Trump renames California forest after film star John Wayne",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "date": "2026-12-05 16:59 UTC",
+      "category": "World",
+      "source": "BBC News"
+    },
+    {
+      "title": "Pakistan PM offers condolences to Australia, South Africa over mine attack",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcG1FVXEtenZhUFFhb0UySmhOdkg2SXRwVW5GUENTem42aVNwRXU0T2FRaE15V0g2Qi1Ea19yVXRCUkVjUWJrR0lPZ2xnUm5KS0ZHS1VuTEtVQm5lMUd3M0ZMdW56SXNldGstOG9nUWdtdVhtNXM4Tk9ZU0ZUbVNvSFlVQWkyVkVmRmxZVmVYeU1DdWxpVGVXRTN2MGxjVHF0SHk5V2RVNk1sNm50Y3g0UHBQMGZMUTBGSjVic1VKeFI1M0puX3FXaFQ3Q0RSd2IycVF0d9IB2gFBVV95cUxPZndJS1ZjWWVnbkxlUVNreThMSURzVndxd2xVV2Q5c1RHYlQzMW9DZUdpY1NFa0FEMGo2ZkFFMEIzQVNDTnNKYzB4clJ1TnRENjlPWmxnTzBzNzlrYW1lU29QWUdsM0FXaFdvcEEtYWlEOGo2SVpJRlR0NS1ldWphNjdZYmpDWDVwaHNQckZ6b3U0eml1NUpNd2JBbmVZZzh6QXlfTFVVekt6MHpMQzZ0UGxvYUJId2VBSmMyeWNwNFdxdEdoanpWX2ZCQlVoSDFnOWdRVFBHalM5QQ?oc=5",
+      "summary": "Pakistan PM offers condolences to Australia, South Africa over mine attack Al Arabiya English",
+      "date": "2026-12-05 16:53 UTC",
+      "category": "Pakistan",
+      "source": "Al Arabiya English"
+    },
+    {
+      "title": "How European High-Street Fashion Traces Back To Pakistan’s Cotton Fields",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVmdneWVmNW51NzRGLS1zUjZONXpkc1FOUlBfYmpndTRDN0xaRXo0ckJCN0w2NDR6THkxNl9UUnA5NjU3dV9OTWRFSFppOHBLTm9IZ1lBVGFoV2YwYzMzZnZnbndYRjhpR1NDUFU0UkhoTk9vaUFBR0haQV9lUWdlR1Jlc2dDaVN2a2t3NkR0WkhaWDlBdHl3VjBkcXJ4cVpBMF9VOGNhU0pNOWIw?oc=5",
+      "summary": "How European High-Street Fashion Traces Back To Pakistan’s Cotton Fields The Friday Times",
+      "date": "2026-12-05 16:50 UTC",
       "category": "Pakistan",
       "source": "The Friday Times"
     },
     {
-      "title": "Gold Prices Soar in Pakistan, Crossing Rs400,000 per Tola",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVUFSMWxOZGg3YjZLOElIZ1RMdmlTRF9YTWZ4U043dEgzalEtYnFyeHQ5NlJxbjFqS2ljNi1BZjJZYXNBYTlhR0swb0NVUUpiWndKRDVKTTdJMXRqTHYwSDVpUUoyM2JfZVcyVWc3Tjl1Q05hTWE1U3FDbHYyWEVPWkRJeXQ?oc=5",
-      "summary": "Gold Prices Soar in Pakistan, Crossing Rs400,000 per Tola Tribal News Network",
-      "date": "2026-12-05 10:36 UTC",
+      "title": "Pakistani security forces have rescued about 1,000 local and foreign workers after gunmen stormed the country's largest gold and copper mine and took several people hostage, officials said. #dwnews",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRnpOZnJ6NE9MTUl5MEF4bGpIbElodEtfV1lGQ1ktWkx2NE1IMWtyY1BkVnpZQUNCWThNSXRkT2NEZ2xOWXdCaUhzZVR6R3pROHR4aEJNbldPd3dSQnR0cGJOQ1pUQjVzdG5fNmVVbllvdE56bGQzMExlcWhTNjkydWZZbWNCOEZBeXo4b2ZwX2k5eUZfM0xGaGoxMm1hakd5SlZIWW93aUVhSFV4ak1ROGJPRG13WGRUbjU3TU5BVlh2d3dCem1WVm9mT3YzZm1PdXlyX0I3ZmplM1VGcF9MbQ?oc=5",
+      "summary": "Pakistani security forces have rescued about 1,000 local and foreign workers after gunmen stormed the country's largest gold and copper mine and took several people hostage, officials said. #dwnews Facebook",
+      "date": "2026-12-05 16:50 UTC",
       "category": "Pakistan",
-      "source": "Tribal News Network"
+      "source": "Facebook"
     },
     {
-      "title": "Ahsan Iqbal Highlights CPEC 2.0 Vision for Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMkRzOFJ3N0loY0dKSm14MW14RDZmUmlJRzh4TFBQMi05UTY0SWgwRnlhRnR2RElOd2tYejZwVmlfelV0eDExVXktRW1DcUV3YnF6VGVGNkw0T0hBTWV4RHBUd0M4TUNDekJ5UE4yR3loSHdSd1FOVmFXZmVfX0dRbTdLcw?oc=5",
-      "summary": "Ahsan Iqbal Highlights CPEC 2.0 Vision for Pakistan The Daily CPEC",
-      "date": "2026-12-05 10:21 UTC",
+      "title": "Rare white lion cubs delight visitors at Pakistan zoo",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUGN2UExtN2d0bXQwQzJ6bVFSbm1YOGk4eVF6NWxVdVNaT2F3WndVdGwza19nTDFqbFA2dmo5V1BRc0Y4elVKb3FwN28yMm1MTGtRXzJONHBYM2sxZk1VTjhaVkdCdFZ3NjcwaWtZckZaa3QycGNpZmxtN24xVG4yN2dzOFhFZHc1MEhpejlWcDRnVGhGRlY3MVp3dm9JZGtQdVdTTUg0a9IBrAFBVV95cUxOMGxQZWVubzlzOGdlNzFIeFdOS2l0UkxlbmpnSkZ2VWdRVlE2dFp3cmgteDBRYzNwT3N5NGJkdmdPd1FaQVZVRUhHV19zTFczQXZVS3g1bVRfX19TQ2d5RjFpdHhMQkIySmpnRlNZUWZ3aksyTDlwNVA0RXdqQ0NWNW8zbWRXVHUyZGxsbnkySU5pMDR5OWZfaWtXc1ZYTmh6S091U2NibDVQNmhz?oc=5",
+      "summary": "Rare white lion cubs delight visitors at Pakistan zoo Al Jazeera",
+      "date": "2026-12-05 16:35 UTC",
       "category": "Pakistan",
-      "source": "The Daily CPEC"
+      "source": "Al Jazeera"
     },
     {
-      "title": "Pakistan and China to Hold 15th CPEC JCC Meeting",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JOE1iUHk0RW9EZ1pjSzlURDdMazNUX2JLM3hYQ1RTLXFDRzlDUlFRVTRJVHdScjJpeF80YnJ1eXZHLUNSUVdsckZuSTNlVjVwck1jaFNQZy16LWxLakNGaFo0ek5JbFZqX010cV81R1p5M3doX2dzbnRjZ19hems?oc=5",
-      "summary": "Pakistan and China to Hold 15th CPEC JCC Meeting The Daily CPEC",
-      "date": "2026-12-05 10:18 UTC",
+      "title": "Pakistan prioritises hostage safety after deadly terror attack; hundreds rescued, operation on",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WMEpNN3pvWW9ZTDdQLXRKaE5qNDNVUmRTS1g5dlpPWjNSaXFoRzZpTGd6Tm1kR1lVbUZqdVhiVko0MFhtUXVveDNRcml5Y1pIVHMyWnU1MzE?oc=5",
+      "summary": "Pakistan prioritises hostage safety after deadly terror attack; hundreds rescued, operation on TRT World",
+      "date": "2026-12-05 16:18 UTC",
       "category": "Pakistan",
-      "source": "The Daily CPEC"
+      "source": "TRT World"
+    },
+    {
+      "title": "US-Iran war inflicts heavy economic losses on Pakistan, govt striving to provide relief to people: Rana Sanaullah",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb3M1MzFfUmVjU25Tcm9KOUZNMkR2Nkx5aFEyZVg2YUhJcl91ZjFFTmFkaVFvdG1yVVR3U3BrTzFhOGZycTlVZ3RvdXMyV1VSNlRzai1ORTZrN3dUOENKNUdlUV9TbDZ1THpDRUNQMjhseDhHd2JWOGRjMklOWnI2Xy0zQl94UHVkTlN3WktkTjJoRHJleUVKek01ZWNrSGEydHNlaVVzQzA1VkpYbFNfWkYtX0NTNHduUmdnZ2MyTkR1cFJ4NklQcmppaFZSYzAydnhpY3RjTHNWQQ?oc=5",
+      "summary": "US-Iran war inflicts heavy economic losses on Pakistan, govt striving to provide relief to people: Rana Sanaullah | Associated Press Of Pakistan",
+      "date": "2026-12-05 16:15 UTC",
+      "category": "Pakistan",
+      "source": "| Associated Press Of Pakistan"
+    },
+    {
+      "title": "At least five killed in Pakistan mine attack, dozens still held hostage",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVFFcG51Y0lFbzRrVjhMckVocmtLZnM0Mk56V2loY2tjb1A5T2dmQ1BzTElybU5NQXFnS3pobmQydVplQ1JRZ1ZkZUZNd3BhZEVGY1ZLcWtFQW9rSDJwc082R3RCS09lV3pWZGRMZjNrSzl5cngyR20zQVRUYWdNVGhWcFRhOUF4QjdUdkdwMzk5Z3ZQdk1iWExUaFZQMTA?oc=5",
+      "summary": "At least five killed in Pakistan mine attack, dozens still held hostage France 24",
+      "date": "2026-12-05 16:12 UTC",
+      "category": "Pakistan",
+      "source": "France 24"
+    },
+    {
+      "title": "Newshour | Hostages held in militant attack on Pakistan mine",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DZmxpODVId1JKei0ybzM0aXVLV1NNS2tqaGJMdjZ6SkJ5OF90U1FJUmw1RHNzT3RoVUVmLURWRld1NWtHTzgxdG95V2JrMkI1U0ItbWtKMlowdw?oc=5",
+      "summary": "Newshour | Hostages held in militant attack on Pakistan mine BBC",
+      "date": "2026-12-05 16:11 UTC",
+      "category": "Pakistan",
+      "source": "BBC"
+    },
+    {
+      "title": "Reko Diq hostage crisis puts Pakistan’s mining security pledge on trial at Barrick’s gate",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ3FxTHpGQmxCMmV1WWVrT0t1RF8zQjd1VHFqY0FJNUx0UVdNaFl3QnFEUXpDMFVxb3RCeHhJSzQ2dl9tV2o0UmoyOEJKTWZxdEJvaHJKRGNqbXlhZnNHX3E2dDB0Y05uZkhCeHBPUEdsMzVfeFVuVHlFZlUyd0V3dUtYNkUtNmxfbklDVjAtb2hRWE84YW5kTWtqVkNBNURNcm50OTZkR2FXX0xDaE9FRg?oc=5",
+      "summary": "Reko Diq hostage crisis puts Pakistan’s mining security pledge on trial at Barrick’s gate Mining.com",
+      "date": "2026-12-05 16:08 UTC",
+      "category": "Pakistan",
+      "source": "Mining.com"
+    },
+    {
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "date": "2026-12-05 15:55 UTC",
+      "category": "World",
+      "source": "BBC News"
+    },
+    {
+      "title": "Pakistan PM Says Regional Countries Face Terrorism Threats Originating from Afghanistan",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU1hBcWlLYUxiNFpCVi1BX1g2ajNqTHZjOTFhbTZ1T2pqd1hGc0FsaWZtRXlvSnpXeVRIVVBaMmR2MnpCRW5tcGZoalpDMHVuN2JVYVFZTWF5QjhyNXRYNFd4Y1k5UDY1VTJKOVRzeVZRem5tcnBxMlhrcWxaLW1TbEVLdWtOMENUWmdLdVZBZ3l0M3g4cUJOaGdMVHNNV0NHWWpYNkRQQ3VFZ2JKaUxWbDhreFZZVmZy?oc=5",
+      "summary": "Pakistan PM Says Regional Countries Face Terrorism Threats Originating from Afghanistan KabulNow",
+      "date": "2026-12-05 15:40 UTC",
+      "category": "Pakistan",
+      "source": "KabulNow"
+    },
+    {
+      "title": "Five killed and hostages held as gunmen attack gold mine in Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaWxlUWxoV1duUHQxMEpOR1ZGTHFzcTdCWkJmMDJvMGtJYzhhYVBuVDlLZEFTNDRxMGVlb2FfUzdzT2ZGVE1ncUVLcDlMeEJwUXo2M0xEczhWbVpLenI5Z2FmTU5GSDhYU0VjeWVHNGlLWXU5cTJzcWpQWWprazVEaktqa2hzRURzMzFpbjZ2LXZ2ZGVBcHZXUWlhdw?oc=5",
+      "summary": "Five killed and hostages held as gunmen attack gold mine in Pakistan The Times",
+      "date": "2026-12-05 15:40 UTC",
+      "category": "Pakistan",
+      "source": "The Times"
+    },
+    {
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sc1FEMHN0OVJaUDlrZloxelhFUU5Rc3ZiMlJIampmRzNHbVVjSmdpZVBfY1NpaUJWdmhkd0RHYk5EdnBFemVnVlhybkRaWWlZMEd5T2kxUVRrb3M?oc=5",
+      "summary": "Five killed and foreign hostages seized in militant attack on Pakistan mine BBC",
+      "date": "2026-12-05 15:39 UTC",
+      "category": "Pakistan",
+      "source": "BBC"
+    },
+    {
+      "title": "Pakistan, Qatar discuss expanding defense cooperation, regional diplomacy at Doha Forum",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ0ZVREZ2NEZITktMendPUXJHQW5rZGg2Y2JkQllUY2lfdkN0Uy0xNkdpVHY2TTdVaVE3YlVZWGNjRTVFRC0xdzRXOVphdjlHanA5alRfX2c4emtUTTk3SGpQZFcxclJfM1dkVFNyeDEyY2ZzTVNicER3MTZ6WERZRFZmVG1FSl9wVFdReHNDUUxKYWNvclBqbF9JSWVLUlMtT0htdXgxZHpwRS1VQlRvd1d4aXoyME9VdUpGNW1DV3hHMG9Y?oc=5",
+      "summary": "Pakistan, Qatar discuss expanding defense cooperation, regional diplomacy at Doha Forum Arab News PK",
+      "date": "2026-12-05 15:35 UTC",
+      "category": "Pakistan",
+      "source": "Arab News PK"
+    },
+    {
+      "title": "Militants kill 5 at Barrick's military-guarded Pakistan gold mine, foreign hostages held, 950 rescued",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+      "summary": "Militants kill 5 at Barrick's military-guarded Pakistan gold mine, foreign hostages held, 950 rescued Reuters",
+      "date": "2026-12-05 15:29 UTC",
+      "category": "Pakistan",
+      "source": "Reuters"
+    },
+    {
+      "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHJwWkJuYWtobTdaMXF1TldCdERTZHRRN2dwcVZBNzJ3ZU5CdW9vNjNpc2FDNGU2VG9iRkd5dmlkdDNFb0xMbGJudXJpVVdCc2luSW1NLU1Hdm41WGJCTWZUOGU2cXNLS2NKTmFpTW5tV2hDam56bFNDSVFQSnRIZ0lDVzFPVTFXOEdnbkZyeEJpa2Q1?oc=5",
+      "summary": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival The New York Times Is Hezbollah losing its ability to get what it wants in Lebanon? Al Jazeera Hezbollah supporters block Beirut roads as tension rises over weapons case AP News Hezbollah Protests Spark Violence in Standoff With Lebanese Government WSJ Anti-government protesters gather across Lebanon in ‘day of rage’ called by Hezbollah CNN",
+      "date": "2026-12-05 15:13 UTC",
+      "category": "World",
+      "source": "The New York Times"
+    },
+    {
+      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+      "date": "2026-12-05 15:11 UTC",
+      "category": "World",
+      "source": "BBC News"
+    },
+    {
+      "title": "'Vile, brutal' — Russian drone targets people gathered around Christmas tree in Zaporizhzhia",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNakJ0allOQUdlOWxSb2t2T3J5dVA4ZDF3MDYyZVJQYXFnam5JVldMM0toSUZLY0ZRWXVOcDI3V3NYenB0cmEyZGh3NlJMd0tVWnZlYUQxX2xjZUU0Z3lfT2VTQXlwX0NFMzdkWTY4Y29rSkhZTy1PMm96U0hDcmRHMFdMYm9xdHh3Z0J0aUo4aVRGNE1Ta1dwQXNWNEhNTXpzZ1VMSGJkV19fS0Y3dEp5SWdtUEFUNWM?oc=5",
+      "summary": "'Vile, brutal' — Russian drone targets people gathered around Christmas tree in Zaporizhzhia The Kyiv Independent Russian drones target people gathering round Christmas tree in Zaporizhzhia The Guardian Russia Targets Christmas Tree Gathering in Ukraine, Injuring Two-Year-Old Girl and Her Baby Brother UNITED24 Media Russian forces strike residential area in Zaporizhzhia, killing three Ukrinform Russian Guided Bombs D",
+      "date": "2026-12-05 15:08 UTC",
+      "category": "World",
+      "source": "The Kyiv Independent"
+    },
+    {
+      "title": "Moscow will ‘never’ accept Ukrainian NATO membership, says Russia’s Lavrov",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR3N1TEtrMmNrSVJObzREWFN1YndiazVQSjhiWTEwdHNKREFJS1pFSUlSSldNNGRVeDNlTXI3NDhfTWNfXzMwd2ZFVEhvWm1PTDdPckczUEJNOVdldFFsQVcydFVOSHNCcU5rRW5mR1p2ZmlXWFUzcTN2V3dXOGsxNWc2enMwbENxNFhaSHNCM1JiYkNW?oc=5",
+      "summary": "Moscow will ‘never’ accept Ukrainian NATO membership, says Russia’s Lavrov POLITICO.eu Russia does not accept Western statistics of losses in the conflict on Ukraine — Lavrov EADaily Lavrov: Russia's focus in Ukraine is on people, not land Breakingthenews.net Lavrov: Russia Is Not Seeking to Restore an “Empire” or Achieve Global Dominance 8AM Media Russia deems NATO membership for Ukraine 'intolerable': Lavrov TRT Wo",
+      "date": "2026-12-05 15:07 UTC",
+      "category": "World",
+      "source": "POLITICO.eu"
+    },
+    {
+      "title": "Gunmen attack copper and gold mine in Pakistan, kill 5 and take foreign hostages",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON0JyVUM4RG9YMHVYWHg1TzhsT2swQ013XzBpRUdLT0ZVUzRRTFU4a3pXTzM5dVhiM3BGTDFNUGo5WnlmbFVTeWhxQVA5UkNDZTJ6Yk1OeWlXS1JXc0dnOURLT2hhSU9qdXZiMWk3c1M5YnIwUVk1VFl4UWcyaTlYSnI4U011YkluYzFFSVlYcl9MYUh2V3I2SmktNl9DSEkzejZBRUdZbHhfTzFLdzJnTVY0N3RZRXdfaUE?oc=5",
+      "summary": "Gunmen attack copper and gold mine in Pakistan, kill 5 and take foreign hostages NBC News Five killed and foreign hostages seized in militant attack on Pakistan mine BBC Pak Says All 7 Militants Dead In Mining Camp Attack Which Killed 3 Foreigners NDTV Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage ABC News - Breaking News, Latest News and Videos Pakistan: Militants st",
+      "date": "2026-12-05 14:29 UTC",
+      "category": "World",
+      "source": "NBC News"
+    },
+    {
+      "title": "Pakistan's bizarre bid to prevent train accidents, sacrificing black goats on tracks",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMHEzQ1JBY2Q3WmlvMlY4Z0ViNGNzSFRHRDZ6Zjg0ejcxSVdkcjFfcFVVamJ0azdIWmpLejdhOGZBWVc5UUVDRVJxN3Y2NlQzRFhtZlhmNjczWjlBUU1mRXI4MGNZeDUzU3hZaFVGSXNOc0R5blIzRnRXZ3lmRERpejlVQkZGeDJOdmlzd0tHQmhuYnRlRzF2MllEVms5TjZOX0J2SWljTEVPZkpxZGZXdS1rRWxvX3ZlemFzZ0tlVERPblkzUnNwdlVCUzBrZC1QY2V6Smd3SjRSNXQ3VnV0SjNINzdJVGFpYlV0ZjFkTWHSAfYBQVVfeXFMTWlDcTZvZ3NvYnZhQWRWWnE3aG5Qc3BUS09BbmtFbm9pY05nYVJMdGNsZU1yYWMwQ3ljX2lZZUN1VGdzT2R3RU9zc2M1dmdqdlZpaUVrRUZXdXFDODBBMTRVdDhfLXpRNkxIcWhxcm9neWNWNzFLR0gwOHI5SU5SVDlRUWdXcUg4cUhPSVRGaWJHSFhzVjRNOFBnM3hkalB6d1c4QmpGMllYbktWQUxxTFpENUtidkk5ZVhfa0JOc2dROVNkUEg3QzEtRUd3VHpGZGpkRXNLSlNLVVNCUXc2WjdWNlVIc2h6S09GSVR2NlQtTVdvQnNn?oc=5",
+      "summary": "Pakistan's bizarre bid to prevent train accidents, sacrificing black goats on tracks The Times of India",
+      "date": "2026-12-05 14:16 UTC",
+      "category": "Pakistan",
+      "source": "The Times of India"
+    },
+    {
+      "title": "Wajiha Qamar proposes Pakistan–Türkiye knowledge corridor",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTldaNU1QVzA1RkJoazdRZmlVRG43RHZZM25PX3hWNGFUc0F4RHZjY2tZRUlPbUwwMF9TV3ZwR2xYdnJZbVJUY2xFbVg3MjlPY1hIWjgxaUhCcXJIOGFSYXlKejQ3TlhyUEtOcU1lejdtUzVsWlAxeHJhODVoVUxkUG5EZm1ZbmxVTTlnRUI5YTlwQVNH?oc=5",
+      "summary": "Wajiha Qamar proposes Pakistan–Türkiye knowledge corridor | Associated Press Of Pakistan",
+      "date": "2026-12-05 14:06 UTC",
+      "category": "Pakistan",
+      "source": "| Associated Press Of Pakistan"
+    },
+    {
+      "title": "Pakistan Sends 1,000 Students to Russia for AI Studies",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQajhkYWozVWtVTXZKaTZkOXYwYVNLaktEUXJDWFRzSGNVXzJHckhXeldBZW1fekJXUEZwX3BRQmhIWEtSSnE3N0ZkZXB5TWFjMGtYWmUtX2hjT2xsc1d4TDlzQ0RXVlFRMWk0aWgyYi1yeENLNVpISUw1Q1FYbW9FeUdTZ1hMRWx5?oc=5",
+      "summary": "Pakistan Sends 1,000 Students to Russia for AI Studies Digital Pakistan",
+      "date": "2026-12-05 14:00 UTC",
+      "category": "Pakistan",
+      "source": "Digital Pakistan"
+    },
+    {
+      "title": "California honeymooners stranded overseas for weeks after airline bars husband from flight home",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYldjQTY4UlBZaGNJRk02SktDejAwR1JKdHVsOTRPaW9DT3d4S2tWaHVtRWhyU3VTVkstckh2THRWN2EzaUtyc1NST2tRTDNpNDdscU1DbE5wcUZRU0JVa0NfaXV2X2p4SHV2XzEtOFMycTZKWElpenh0b3Q4c2VyeEZhREZadDFfcGtSM0dOTDd1T0lyTC10Y0NobDZxTTZjeG0zREpVZlRDREhHTk1HNXN3WkU2WWhKXzgzQkE5c9IBxAFBVV95cUxNaERLMU00WTB5MjRtTlVzd0xzMUlyNW5pVUtTY1VYMFR5eGhUc0JWX0hUeGNRTFlsWkdMOTFuVGloXzdXcVZsRTV6Qlk1eUdVOHZtLXk3UXlIVFpYOGRtNl9UbzRwQTJqT2puR3BBNU9BRUEwa2U1RTdxNjVFZzhaYTZfVEtvWmFLMktNQnQxdVpXb2dWdXVzUUVIbTFDUDFscnJJWkNsOUh6d0FMN1hMRXN1djBPZzM5d2VGQUpMMEdTRGF5?oc=5",
+      "summary": "California honeymooners stranded overseas for weeks after airline bars husband from flight home Fox News",
+      "date": "2026-12-05 14:00 UTC",
+      "category": "World",
+      "source": "Fox News"
+    },
+    {
+      "title": "Pakistan Mine Hostages: Inside the Reko Diq Attack and Its Legal Fallout",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MWkpyd1otQnZSUkVBeXlmVUROcXR2aWZtM0FxVkZnOG1sYXhLNS0wa25GZl80S0luVFBxYTZTVHF6d19ER3FrREY4ZFVfaWx1LTgyZVlRcjNkOHJtQ0Vxem1WQ1N1aEhzTTc4?oc=5",
+      "summary": "Pakistan Mine Hostages: Inside the Reko Diq Attack and Its Legal Fallout Diplomacy and Law",
+      "date": "2026-12-05 13:35 UTC",
+      "category": "Pakistan",
+      "source": "Diplomacy and Law"
+    },
+    {
+      "title": "Five killed and foreign nationals held hostage in Pakistan mine attack",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMmVwam1qXzFFQzNUNUs0SE9PeE5FZXpQMWpoSVZWYmVmS3p3aVMzR3V2VGJwN0syQlZrTTdQQUdEQXJMSFJPeDNxemZzbmRYUFNzYUxEaFVjUGgwRXlCYjF1WGJPcGFjSmgxUkd2RzFuNEtyc3hCY3hnZ0R1czh3MC1FLUxodWxSV1Vwd3psVXFjZ1ZTLUs0ZlJZajBuOXpDZy04WU1JZThkdw?oc=5",
+      "summary": "Five killed and foreign nationals held hostage in Pakistan mine attack Sky News",
+      "date": "2026-12-05 13:35 UTC",
+      "category": "Pakistan",
+      "source": "Sky News"
+    },
+    {
+      "title": "Video: Australian Hostage's Chilling Message After Baloch Attack On Pak Mine",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUDBBTWhRcHpFX0txUHVnbUxGMW52SnJkN2VsMk1pSGdrc09uNWN5SWpNdEhGSEZ5TDZJcXlwdjViUURob0p2LXdDR0dNcDFKVTE2am5yaG82S3RQM2tKNHdDOS1SSWpJZ3FTT3dQX3ZLbkR3Sjd1emt2U3JVVnQ2aVhYb1FnTDF1UmRPZ0N4T3I3alJNZ2Fpc0Z6UVlVU3dVdDJNSFlQX2FiY2JMTjRkOFVKN2gwcHk3N256LdIBxAFBVV95cUxPV2V0U2dESGV5d1pocG5xVjVfTnBlZUxTVXFMWVRBSW4yd3Zoa2lYa0ZvWkhaNjFxZW5yakVua0pYZGxWODBJSmQ3dU96UVNPV3RNWkpmT1ltWlZKRjBobmx0UkFfYmZ2eDJfZlNqaTM1aDg3VzFBZFREVm5VWnE2ZzIwUDJob2JiR3BwMzBTV2RmeFRlTGd2S2d5d3RxMXRwd2EtaThwSzlBanVyTkctZnI0cGFUZlRWZUVBQ3ZJQWtjSHQx?oc=5",
+      "summary": "Video: Australian Hostage's Chilling Message After Baloch Attack On Pak Mine NDTV",
+      "date": "2026-12-05 13:29 UTC",
+      "category": "Pakistan",
+      "source": "NDTV"
+    },
+    {
+      "title": "More than 600,000 Russian troops killed in Ukraine war, MI6 chief says in rare speech",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41cGVLV1JLaU9zdENRUVBsWHhnRDlRYnMzYTFaM1JJM29DU1NidUVva21VVHdMRmxHUlN0cUN1dlhoS3ZuUW9rZmRWT0s3NWd6eE1HdUMwejJKSHdmM0NwX3lKRi1NQWIyWGxkb3RYYkFqQQ?oc=5",
+      "summary": "More than 600,000 Russian troops killed in Ukraine war, MI6 chief says in rare speech CNN Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says AP News Russia Suffers Record Military Losses as Ukraine Regains Ground Bloomberg.com Russia loses 2,667 soldiers and 38 artillery systems over past day Українська правда Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
+      "date": "2026-12-05 13:06 UTC",
+      "category": "World",
+      "source": "CNN"
+    },
+    {
+      "title": "Rain washes out first one-day between Pakistan U19 and England U19",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdGRCSWxNVTdCV1UteG1hSWRrZTJXb2R5Yjl1N2VyaDBiNHpxSndReXhTeGtSMnpHWDA0dk5BZy04ZWVfMGRmOXhXYnh6ZXU0YjJHZ1h5SVU0SlFEeXptOFNYY1hIdU9QM1h4bTZqSnhUaEJBWEc5WW1UNkQ2Q0g2cUlFZS14M1ROUTJ3RWVlQ21sRF9oa3B2cGZ4UUtqMC1iMGhXYjhPcVNGZw?oc=5",
+      "summary": "Rain washes out first one-day between Pakistan U19 and England U19 Pakistan Cricket Board (PCB)",
+      "date": "2026-12-05 12:58 UTC",
+      "category": "Pakistan",
+      "source": "Pakistan Cricket Board (PCB)"
+    },
+    {
+      "title": "Militants Take Hostages Including Foreigners in Attack on Mine in Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWnFWY3MyZi1jaE8ycmZEV3MwekwydXgxTlZqYThKVW1NcWVxWDBUTkVXclFPVTF1ZEFjSzNpXzBFNUxEOXpyaV9xYzh5RmYtejAxUHpJUHZXd18yVmlKUUs5Y0d5ejRxbFUxZXlMLU53T0xfdTdoeWFmNWUyeERnV0dDTTRHaXV5Q2lYT2k0ZWN6UWNUbjdvOWZUUEdYOFZEQVVPZFJUWFp4MHA1N3ZkMkhnaWx6a2h5Zm93djBB?oc=5",
+      "summary": "Militants Take Hostages Including Foreigners in Attack on Mine in Pakistan WSJ",
+      "date": "2026-12-05 12:43 UTC",
+      "category": "Pakistan",
+      "source": "WSJ"
+    },
+    {
+      "title": "Pakistan urges inclusive and accountable global governance reforms",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaWg3MVVkSXRxWWdnVUtqYjU2VDZvZjloeFNCYkhBSEd6OURDMURQcDI1cHpTQU1JRW1MWFZmQjNQZ1MtaG9PU3dsY0M1UWd6a3lFdjAtYXFKVS1uRm40Ym1CWXAwV2RMVUp3MDZheVh1d3FxNTUtZ1h5UDNDUXRhOThEOG9oMmtkOVlQY2pqc0pDcVlsWGttNHd5LUUzMHdoby1keQ?oc=5",
+      "summary": "Pakistan urges inclusive and accountable global governance reforms sabahnews.net",
+      "date": "2026-12-05 12:29 UTC",
+      "category": "Pakistan",
+      "source": "sabahnews.net"
+    },
+    {
+      "title": "A Squandered Opportunity: The Damning Record Of Pakistan’s Hybrid Government",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObDhqb1EzQzlKMjZvR3hnUGwzSzE3b3VQckIyOTRvbTVTRE1mM0VveTIwMXkzOHFIejRBTWthMUltbEczMTJzV1dQOFN0eHQ2UHZmQXEyMllPV0ZPakttbElNMk5uMGkzX2RKcXdJczRCSXpiRW1vN2VVUDMtQ3RxTUY5STZQV3FLYTc4NHpfOFlMZFpvSDVhazFTNEcxZHJLNGEyU2xhQm5Kc29zbEE?oc=5",
+      "summary": "A Squandered Opportunity: The Damning Record Of Pakistan’s Hybrid Government The Friday Times",
+      "date": "2026-12-05 12:27 UTC",
+      "category": "Pakistan",
+      "source": "The Friday Times"
+    },
+    {
+      "title": "Pakistan Customs foils smuggling attempt in Karachi",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSHRVNnlqTjN0a2lDNmc3NHFTLU5mNVlTcVYxXzRLYmNtTFY2ZVM3Q1BqLUxEOGxFYTdvZHJ0WTgxMDhzVmh2clR3VEc2c09Iam01WWxNWUxsYmxobDV1cjFsZFQwZzU0V2xQeU52eWZOb2NXSUNFMlc4N2hZVlBYTmZlSGpCaXhpYXZGSDBOdng?oc=5",
+      "summary": "Pakistan Customs foils smuggling attempt in Karachi sabahnews.net",
+      "date": "2026-12-05 12:26 UTC",
+      "category": "Pakistan",
+      "source": "sabahnews.net"
+    },
+    {
+      "title": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWjJ0WjE0VFo4SC1lUkh4QllSd3lQTG1obENjbXNiWDYtaURQX1haS2cxQ0JfbEhRMWg5ZmpfWlVvdG5ndDAzRTNma3paX2d6SWx1QmczUjkxdzZNcl9UakpBRDZtVHNBZjhHcHN2ZndBdkZIeU91UEtHM2ZrdVpubURtNjlFbUdDZFctQ1E3c0RQa25xTkJSbXVkYjRmZnl1S2xMcVlnUVE2NWIt0gGyAUFVX3lxTE96aXlRMlNZV2xEY1BZYmZHdkg3ZmlyNk9kOVczT040Sk1lUHBPdjBxVndQN2xDYzVVc0t3Uk5zUXFLcG9LMVlHNUt6cHNremZxdEJVM2NrNXBNWS1xZUFULTlmeVFKSXZtYlp2b0ZlV0l6SlZ4ZG5fVXpGalpvTzBjX0xtY3dNdTdVaTBjdE8xeE9zc0tXZ1pPMWRDRWtSNElTaUVvdUpTUkpzRldSY3l2b2c?oc=5",
+      "summary": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond Al Jazeera See more headlines & perspectives on Google News",
+      "date": "2026-12-05 12:22 UTC",
+      "category": "World",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Gunmen kill 5, take 30 hostages in attack on Pakistan mining camp | Daily Sabah",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPamp1RHpMbkxBQnI2R3htQ1Vfbmo1ZmNRRl9LVnNIeVlKamV0Rk5CRV9aSmxjckJPQnJLT3lXQTRMVncxTVNkWUxhdDVrYUZDbEl2R2wwUjN4a2RPTk9iaTU5ZUFOdjk3ZDltQlJSYlI3Tlp5SVpfN1hOdDVxUWpiUzljLVJsdHhlYkJQS2RBZm9EWWdrMm1XSmtaaUNTb1JJUkhBdW1lTTdrWUhNMThJ0gG0AUFVX3lxTE4zTmdGSi01UGQ2ei1rT05UX183aGh6TzA3NW9yU1pDVnJzQzBBR2p2bHIwX3BaYlF0RkhyQUNlc0VjWnozVU5WOUpPYmlqUzZaRXphdDFSYUJLcmVkN01pVDBHMTk1SUQ1OVFvb3F5dE5CVDBrb3JFbnJRaF92cXdKdnVudExJN012enVPZG1YSEo3bk5sZTVJRncwbDhQejRGellGaVVmNkh6OTRrR2ZiYllTZQ?oc=5",
+      "summary": "Gunmen kill 5, take 30 hostages in attack on Pakistan mining camp | Daily Sabah Daily Sabah",
+      "date": "2026-12-05 12:18 UTC",
+      "category": "Pakistan",
+      "source": "Daily Sabah"
+    },
+    {
+      "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUxqMDVQdGxLbnhoQlI5YXU5NUM3OWtWQV9JN2dyLVo4dFZEQXlFS251OGpBYl9FQWRkckRBaUFvcFoyTEduQ2ZVcVFPSFJybl9BbjhlbDVJWmVjWFhnOUlvNjV6Y2VvVElCTGlrcTRaX2ZBRjRTZ2Eta1Rxd0hVWXJ4Ukg0TV9FRUNRTEJWV2R2OGEzSXpSSnk4Ri1rck5UUGcxNGhmWHdQQQ?oc=5",
+      "summary": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations NPR See more headlines & perspectives on Google News",
+      "date": "2026-12-05 12:00 UTC",
+      "category": "World",
+      "source": "NPR"
+    },
+    {
+      "title": "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONFpCRTY1d0w1M3FMYV9hVVRCTllCYUpBU2hTM2VKNkdNczBpZkpYRGEyVDh5QXdmTm4wTm51UnVfLVJyRC1IM19mOTR5OXpTcHM3bU5MV20xdUEyNmxkakFyMGp6aXFBQnB2S0VXTS1JQ0hiZ1VldlZuaXZ3MTgxN2xwYm1IQXVyemZ0UkgtMGVwUnVBalF0MElxd2RGaERyZFd2aW5MUnhSZlk2UVFQcWd1UWpfbG1uQjRuZ0RIY0I?oc=5",
+      "summary": "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued Al-Monitor",
+      "date": "2026-12-05 11:48 UTC",
+      "category": "Pakistan",
+      "source": "Al-Monitor"
+    },
+    {
+      "title": "At Least Five Killed As Fighters Take Hostages at Pakistan Mining Camp",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ29ucTlhSE56MmJ1dkJqMm8xbl9iY3hnTEZKRDVlZ3h3TlZEVXJIV09zQWRYYzQ0STViMkc5S2owd3RhajJtWXA0Rm9BRXFlOC0wV3dUX3hpNUxaSGVfWDBHdERTaURfZkNRNkpxMEEzZ3ZoeUI5X1FsZnJMNHFtdWFHRGJKYkM0TE04dUFvNEs3dnM0b1A1b3FMbUdNUU5CcFI1NlFDTGZ3RzdXS2IwcnhVMDdFQVk2RUxGWWotakLSAcYBQVVfeXFMT3FKWlZ2UTZKVXA2eE1UdnNncXlicDB1R203SzBoTlVZZk1FdWw2ZXRVSVJEOWswMGNCVVppQklBaDlvZjl4Q2lablJJOFFPMGJ2VjdPS3NMSXlZMGlCR0RHS0NlZ24yUE9pQ3Jzd3R0RTNsTHI5bUJIaGhKbHJGV3FFbmJZbFdKaXM3YUdpU3hmRWpJU3ZGS2QwNmRabWlONTY4eF9kME9NV0JYRDBKTnBOMldLQ0daSlh4OTZQYUM2UlFPNF9B?oc=5",
+      "summary": "At Least Five Killed As Fighters Take Hostages at Pakistan Mining Camp Tasnim",
+      "date": "2026-12-05 11:31 UTC",
+      "category": "Pakistan",
+      "source": "Tasnim"
+    },
+    {
+      "title": "Dozens taken hostage in Pakistan after gunmen attack Canadian gold mine",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVVk0eTFuVlBfZFd1V0Z5ekk0LW9KSUxDT1hGLTFNa1AyMEdTZmZ5WHBESTFMQnJJTmxtNGpVNV9RN1c4LVVUcVJfcGg2VE1sbjd3SHBDS19GZVZPYXZCbVZDcmJrd0RWQ0N3cFdGeG41dFFSbHFaSUJSelRMam1pMXRRNkRCb21kSjgtMldZM0ZuQWt6XzBEOUpSN1lFN09y?oc=5",
+      "summary": "Dozens taken hostage in Pakistan after gunmen attack Canadian gold mine France 24",
+      "date": "2026-12-05 11:25 UTC",
+      "category": "Pakistan",
+      "source": "France 24"
+    },
+    {
+      "title": "Germany news: Wadephul urges Pakistan, China to help end Ukraine war",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUktaN0t1R0hrVFVYRHVsa2N2OWxrbjlONmVtR0xBMnJXOWVMTHIzaW5YeE04VUpQZV9EWENUdGRZYThNUUFFNEpzZC1Fa3Fobm95dUk3TmhLYTlXUnpmRnpvX3RNTTJYYS1NTW1MVnh4RkpFc1hNaUI5MGNVSUZmbzZSZThOSV9rSHEwYlAzeTRZMjFSUDJWczVzb1A5ZThpYnF3Yw?oc=5",
+      "summary": "Germany news: Wadephul urges Pakistan, China to help end Ukraine war DW.com",
+      "date": "2026-12-05 11:21 UTC",
+      "category": "Pakistan",
+      "source": "DW.com"
+    },
+    {
+      "title": "China: Dozens killed as truck catches fire inside tunnel",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFNTSzRKaDNNalY5cThadDZocl9pejR6NmhzaHZxcGhqZ0Vtb0pWUFQ0N0RtVVhMalVjTS02UVVJUVFOWVhkd3dycXVXcTFSRkk0X3RrMmlyRU4yQ2FBRVJ4VDMycDd4RFRoTi1USnhTT08zbFoyQ3NGa3FpTi1HUTY3OXFYR2wzOXZIcnRNalhIZ9IBkgFBVV95cUxPZHJzNVFhd2ViZ2ZTZVdGcHhGeVc0cDd5aE1MUVRaR0QwalFvdGtPZ3NLOUxzVE52czJxd1RBaDFVMW5PZ3pTcVZzbkVhei1MR0ppbG5faVl6RFdsMXZrUktvMVNNT1BLa3JYUXFwR2pOMVpaT296T29qbGZYZUxPQXlxMm1iR1owS2ZaYk1fTFMyUQ?oc=5",
+      "summary": "China: Dozens killed as truck catches fire inside tunnel DW.com Fire breaks out in Chinese traffic tunnel, killing 26 NBC News At Least 26 People Dead After Semi-Trailer Burst into Flames in Highway Tunnel and Driver Flees the Scene People.com Twenty-six killed in China after truck catches fire in expressway tunnel The Guardian Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports Reuters",
+      "date": "2026-12-05 11:21 UTC",
+      "category": "World",
+      "source": "DW.com"
+    },
+    {
+      "title": "Netizens show mixed reception for Pakistan's first Netflix original Jo Bachay Hain Sang Samait Lo",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oREtRZFcxRWQ0Mk5BZFR6R1RHZDYxd2trdXk4dE4zZHpsV0FoaWRsWWFUWDNBc2hqN2hiazZSVEJxUVBqTVB2dl85ZEI?oc=5",
+      "summary": "Netizens show mixed reception for Pakistan's first Netflix original Jo Bachay Hain Sang Samait Lo Dawn",
+      "date": "2026-12-05 11:20 UTC",
+      "category": "Pakistan",
+      "source": "Dawn"
+    },
+    {
+      "title": "5 killed, 14 injured in attack on Pakistan mining camp",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLV9qU1NpOXphWWhra0hjdlB3SmxpMHBtUVJ2XzdJZTRHNU5aMVRGQW1kZG5nTlV1MHFIVUNaem9EcFBsMmxuVEc4cGtjSmtuSWVoX21QWW1wSzBYRDR3Qm9Ud3JuNFpoNXBwLTJHck5Ddmx3UzdMcE9sWlJsaFhBSmc3Y3FJSmZULTJZNkIxMVTSAZABQVVfeXFMT2cwRGNhczlEMC12dHZPU2NFRmRiUzYxdDlQVGo1ckdCOE1XaXR4R2ZTXzdJMlpGbjJSTjVaM3VjQXA2QW55YU9SOGtkazZLQnNNQWhiemo2VEJmYmg2T3VSMEp0T2V5dlhDekU3SGQ0bW5Ea2FwU0w3M28tQm10dF9VZ1BhMUJlVDdvRS1seFdR?oc=5",
+      "summary": "5 killed, 14 injured in attack on Pakistan mining camp Qazinform",
+      "date": "2026-12-05 11:18 UTC",
+      "category": "Pakistan",
+      "source": "Qazinform"
+    },
+    {
+      "title": "When Justice Fails The Missing: Pakistan’s Crisis Of Habeas Corpus",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQekt5cm9RdjZyYWNGQkFzTUFOenFKenMzYnk1cGJtRzRuN2dfejlwY2VFd2xoam1mZXhIWGRncVVsR1BkYWNDRWNhS0Nua3VmTkdoRjlQMWVjTnhwUGZ0MUdTNFFQRnpCd2diUzc0TkxidlJ4RjZSUFFPZG1uc19oSjRTLWFVMjJUQjNKYjRUSGJiSkdyQXZyX3lwekQ?oc=5",
+      "summary": "When Justice Fails The Missing: Pakistan’s Crisis Of Habeas Corpus The Friday Times",
+      "date": "2026-12-05 11:05 UTC",
+      "category": "Pakistan",
+      "source": "The Friday Times"
+    },
+    {
+      "title": "Pakistan: Militants attack mine, take hostages, foreigners included",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHhsbXc3VFpCT3NxekNqTUppWTNEUUx4LTVWOWRjRHg0VFRqT0FyRW5JVmNMNUswZ0pmSjl1SjBadm9mSnA2Q2Z1aVdtS1N6Y0gwdWhIZGNOSml5SklhbEVxLUdBN0hSeWJSaklmZW5CZDNidzVuQ2Rwa09Ed0JhVlZ4d0xfeW1CQmExRFBSUmRYTzRrZlV3dmJ1YWxzZzJQbWt4aFN0bG4yMFFCTUE?oc=5",
+      "summary": "Pakistan: Militants attack mine, take hostages, foreigners included AsiaNews",
+      "date": "2026-12-05 11:04 UTC",
+      "category": "Pakistan",
+      "source": "AsiaNews"
+    },
+    {
+      "title": "Pakistan expresses solidarity with China after Ningde tunnel fire kills 26",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXhKVUVhQ2RQd21LdlFyUmpob1Vvd3p4OWFqOTRnN3AtcXpNazJfZjhpYlNMVlFvQ0VQVTNsc1BJSXh0Q0RROFZxN1dmMkgtUm1PNDRKajhZNUdyT3JWdFBKS1RrZ3VycGVIOVJtTWxEdlZ6dkwzTjY1VTlBQUdCc0Vrem12WXQ0N1FGZEIzRGpnSUJ4ZFNHYjdWUzRyRnlwOUpINVNJZm9wNENtWnFBUVBfY3lMZw?oc=5",
+      "summary": "Pakistan expresses solidarity with China after Ningde tunnel fire kills 26 Arab News PK",
+      "date": "2026-12-05 11:00 UTC",
+      "category": "Pakistan",
+      "source": "Arab News PK"
+    },
+    {
+      "title": "Waves of handmade bombs have rocked Rome – and it is unclear who is behind them",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QVm00VWFyT1pJM3NwazZ5Qk1UY2kxS0hzU0xRS0lUYi1oNVV1eHRqbXNDX2pDWE1YNEg0eFZqX1N1VWNrcUM5Y25TX3h1YWNOWDJ5NEdwZ29vUHk0S1d3aUdMaHR5TUE2SWJjcUZPcFFXN1JGb3ln?oc=5",
+      "summary": "Waves of handmade bombs have rocked Rome – and it is unclear who is behind them CNN See more headlines & perspectives on Google News",
+      "date": "2026-12-05 11:00 UTC",
+      "category": "World",
+      "source": "CNN"
+    },
+    {
+      "title": "1st Youth ODI, England Under-19s tour of Pakistan at Rawalpindi, Dec 5 2026",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX0NJMUNUNzVOM0cyNE5qRklucGlob2lkaEZHWGpSWEU0UjVoUEpoZjZ6OE9TOUxxcDBZOEtqZnJJWXNzWDZBal9xcU9TZXoyaTB6UmRGMWxKTS1RbTAzRHYxWUFVdXkzMy13MWxYNWdqdURlRkEwbTRNSTlTTmVxZGZKYnRpdkU2aFFCOVdqNDNxUmlhU2VYSmVWRm02TVR0dm5tUmVFN2ZoQklqWm9yR0k4VjdhQUlKbXZZ?oc=5",
+      "summary": "1st Youth ODI, England Under-19s tour of Pakistan at Rawalpindi, Dec 5 2026 ESPN",
+      "date": "2026-12-05 10:56 UTC",
+      "category": "Pakistan",
+      "source": "ESPN"
+    },
+    {
+      "title": "AI-generated bear image sparks three-day search in Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iUndTVzloeFVzSmNUdUdxQWRQOHdYZ1lqQnJ5bnU2S2NEZGp5bDFSejRsTUg1dzJTenlOa1Zod2hEaXZSd2lid2NyVXFEZTB2YkNqV1FPdm4?oc=5",
+      "summary": "AI-generated bear image sparks three-day search in Pakistan TRT World",
+      "date": "2026-12-05 10:54 UTC",
+      "category": "Pakistan",
+      "source": "TRT World"
+    },
+    {
+      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaDJzTXdpS1NKMTQxd0FjNW12N3N0SXZiNGV5SXdOdDNIaTlqQnVVeGMzMHZrLXBvR29ZelJIODByTjg1dUlkQlJMVjFSYzRIRzZhd0Z2aEFPcjBTYWNzb3hfckRSMGo5R0c3UnhEUTBHWEdaTjB6Xzd3dzhvQUJPY2JXeV9iZW1LNDJJN1VWOThSVTdDb2R3SFl3TDB5Q1h5NWJydkg4X1cwOGxmYW1sSVhRV3pNRXljYTBNdWQ1OWtsV29Mb2JseA?oc=5",
+      "summary": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage NPR",
+      "date": "2026-12-05 10:43 UTC",
+      "category": "Pakistan",
+      "source": "NPR"
+    },
+    {
+      "title": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn?oc=5",
+      "summary": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17 The Kyiv Independent Twelve killed by Russian attacks on Ukraine, key dam targeted Reuters Russia, failing on the front lines, hits Ukraine’s cities instead The Economist Russia pummels Kyiv with ballistic missiles, killing 2 and wounding 17 ABC News - Breaking News, Latest News and Videos Ukraine: Recent attacks by Russia could amount to ",
+      "date": "2026-12-05 10:30 UTC",
+      "category": "World",
+      "source": "The Kyiv Independent"
+    },
+    {
+      "title": "5 killed in attack on mining project in SW Pakistan; 2 dozen still hostage",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdDdXWUc0cExxQmdBaWI0MUhZaVpsOTUzV0lfNVFPbEhvakpGWTllODZXWlhfVmRZSGRFa0c2X1BoNHBZczM4ZWtDcVBURXRycWRXOHM2WUxLdmwwd2NickZDOTFCY2JLaVFCRHhvZFBHdnRzQlE4Q1F6YlEtdG1iLVM1ZXJGUV9qMHpjbkE4cWw0bXRlem9aUEQ1X3lCeFFyVy1vOW0zRWVZQ241?oc=5",
+      "summary": "5 killed in attack on mining project in SW Pakistan; 2 dozen still hostage Anadolu Ajansı",
+      "date": "2026-12-05 10:06 UTC",
+      "category": "Pakistan",
+      "source": "Anadolu Ajansı"
+    },
+    {
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "date": "2026-12-05 10:04 UTC",
+      "category": "World",
+      "source": "BBC News"
     },
     {
       "title": "Pakistan's UN envoy seeks developing countries' greater say in global institutions",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdGhlZlhUVjlqaERXcU1WbUk1elY0eUdLWHRDMGY3YW1QcFQzSXFQZHFxcjNZWVY2Vk10cGJYREdNekdFcW55TUxrUVY0SmNOUzN6T1pwTGpsTFAtRGE2c0RLUzVLUWRfc3d3YkVUTEVDd0ZpUzVacTJ4Q0hhMjVxU3RNQzV2OFIwSTc5SlBSMVhnLXhScE5LMU1kQW13R1lzRXpNeVBJdURCOHJTclNSRDF3NXU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE90Y0s2TGs4ZmVPZDhRXzk1UFpmSjR3VG1POUlLbTNGTVJvMWZndGh4dzcyYUl4YnZveVRsUzhJUDJBcWN0VXcyNQ?oc=5",
       "summary": "Pakistan's UN envoy seeks developing countries' greater say in global institutions Dawn",
       "date": "2026-12-05 10:02 UTC",
       "category": "Pakistan",
       "source": "Dawn"
     },
     {
-      "title": "What We Know About the Armed Attack on Pakistan's Reko Diq Mine",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZUJpTkMxNEtHaFpabURPYnNOUW5jLUpCX3phQ3ZJUk0zTEFLR01jdmhxVlhfNHB6MExFWDZZTU1SVnctRldqbnNBbUlaNGUwM1JON3lQa2l6MktLX2NrbjItMjFYTVY0Y2Q2dG9LbHlYdjhDRWlaSVQ3Mk9kb09xOV93N2RIN2NnMWZNSDV3TnhHU3ZHN2dvaUQ2U1FZeFhrWTJ3?oc=5",
-      "summary": "What We Know About the Armed Attack on Pakistan's Reko Diq Mine Around Prague",
+      "title": "The bizarre US plan to build a giant nuclear missile base within Greenland's ice sheet",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkVLTzFfY1p6QUVHZnlBWEN4dTRiNGRldnpNb19EcXFnN0ktZm9jT2JnZG54bnEwbUZMaUN4dTdtTGQtUy0tQzNleGZuamh4cldsdWF2ZUF2Q0ZvM1pvaHVNX0x0Zk1VNnMwdEE0ZDBFYVZGOWtHUG1EMjM1bkZYcERETnhORmZmY3paczJ5Nzh1VXF6dDV5TlgxU2tDckFXVEo3OEdfSmtqOUZ4MWdNNm91OWRfQW05Wk9ITzB4TQ?oc=5",
+      "summary": "The bizarre US plan to build a giant nuclear missile base within Greenland's ice sheet BBC",
+      "date": "2026-12-05 10:00 UTC",
+      "category": "World",
+      "source": "BBC"
+    },
+    {
+      "title": "Pakistan says 7 gunmen, 8 hostages are dead in mining camp attack",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EcTh5TkF5anZXR21DR1dGY1IzQzAxYkxCMjk2YkdvTzVMVURVNEhIM1djb3QtSE81TGlmeXBrWGw2TTZtaGpYaThYSF9fN2FqanFNZ0hQT296Y3hBcWZ6RmhITTY5S0NQbnpiZGtwOWN2ZmRSLVRwLUFpVQ?oc=5",
+      "summary": "Pakistan says 7 gunmen, 8 hostages are dead in mining camp attack CBS News",
       "date": "2026-12-05 09:55 UTC",
       "category": "Pakistan",
-      "source": "Around Prague"
+      "source": "CBS News"
     },
     {
-      "title": "8 dead, 14 injured as militants seize hostages at Pakistan mining camp",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWnZteXloRTYwVktXNHVhVXBScktodW0zSHJIQXhMVzdhbzdxa2lKWXF1YUM2VnhHU09kVURZdzBYOU1fRVRaSGlBeU90MzNhWkMxQ3EyNWxwNGNJSUQ4ZVNQNG5CNmp1Ukc0aDNUMDh1dHh1SkZMOUljTVFpRHBOOU1iWXpETjZYUUZSbThzWktNQWN2Z3VNdk5tOTdsQVhDYy1sdmxpZ2ZhcENEamhCM3hpM1VPVExHMzljZURzbzB4TDRpOVFV0gHHAUFVX3lxTE1fTEQ2VTlRTkxGWW1IanhOQy1VNDcxazYzSXBCV0FCN0xVenJFOVJSd2ZfR052bEVZeXVJREdnWHdfaUZTQXA3RmRJazM3WlR0YlF2QkpjRWVJdWVZQUtRcENQVHJxX2lVM1psRHMzRm91M0lLek5ITk5NZWxRbzJPN0tTSEEwc1N1UHE2XzY0X2JjMlYyVTI1MTQ2bWs5dlprejk0VDhqRWZ2SzdocjRDY1I1QnVoWXBmd1U3d3QteWpjXzYySjA?oc=5",
-      "summary": "8 dead, 14 injured as militants seize hostages at Pakistan mining camp South China Morning Post",
-      "date": "2026-12-05 09:50 UTC",
+      "title": "Pakistan says 5 killed as militants attack gold mine in southwest, seize foreign hostages",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnBuWnlvUjlWelFhcW5tTWVhOVJ0R2VNaDZVaFFrcFFVajdwOENKYjZxcTBMWjJCODRERFFfR3RyS1NlOTg2MWRPVC0zRy0wa1lTcWd4MW9OQWRMYUFZWFpXcXZ0LTBnMWs5RnYwZFNCc0ZZbXkySXZWVTRuTk9KU0pHb25kaDRDbzJ0Z1VYdzUtYVhkNGxqYUk5d1NfQjlHd1pWS2x6czJFbkZHSy1JNEJKenBnYlU4OGptSDgyY3FYMFQtY0E?oc=5",
+      "summary": "Pakistan says 5 killed as militants attack gold mine in southwest, seize foreign hostages Arab News",
+      "date": "2026-12-05 09:42 UTC",
       "category": "Pakistan",
-      "source": "South China Morning Post"
-    },
-    {
-      "title": "Militants Take Hostages Including Foreigners in Attack on Mine in Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWnFWY3MyZi1jaE8ycmZEV3MwekwydXgxTlZqYThKVW1NcWVxWDBUTkVXclFPVTF1ZEFjSzNpXzBFNUxEOXpyaV9xYzh5RmYtejAxUHpJUHZXd18yVmlKUUs5Y0d5ejRxbFUxZXlMLU53T0xfdTdoeWFmNWUyeERnV0dDTTRHaXV5Q2lYT2k0ZWN6UWNUbjdvOWZUUEdYOFZEQVVPZFJUWFp4MHA1N3ZkMkhnaWx6a2h5Zm93djBB?oc=5",
-      "summary": "Militants Take Hostages Including Foreigners in Attack on Mine in Pakistan WSJ",
-      "date": "2026-12-05 09:40 UTC",
-      "category": "Pakistan",
-      "source": "WSJ"
+      "source": "Arab News"
     },
     {
       "title": "5 killed in attack at mining project in SW Pakistan; 2 dozen still hostage",
@@ -74,60 +634,12 @@
       "source": "Anadolu Ajansı"
     },
     {
-      "title": "Five-year-old boy tests positive as Pakistan’s polio cases reach 12",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdml2eXotNlViMGkzdDRvazMyd2RrekQ5MnVNZ0llS2xhMXpwQ29jbWxKczlwQVQ1UTBSVk9zVjJQTjRtWERWSk1aaFdFVExOd29HYXRvaVlEN0hHVDJuWmg0VC02ci1vQ1dBVjRiaExteWtfMzlxaG51bjZYNW1vRTBYSDM5RC1RcmtHZ1R2VmFLNG90U3llZUw1NlN0dGROV3hwVTVsd2VQNWEt0gGyAUFVX3lxTFBiZzFDRWpJZXJXQVNJb0g3YXlFalVOZ3F3OHZnNXJnNjZkTUFJYXpZWWJaR2FQaW9WQjhNTm0taGwxbU0zNmc3d3JFMUNoWVlKbTFOcmYzb0FMSzV0bjRwYi1WSDRqalY5QWFtZm9scnd5dUdhQ09IOEhtbWJWQlVJQzNQNURVYlp0N1Fmc0xjMlNYSU92dHpmbERaV3Y0X2hyUnZzYVhYVmlXMVprZGpmdFE?oc=5",
-      "summary": "Five-year-old boy tests positive as Pakistan’s polio cases reach 12 Free Press Kashmir",
-      "date": "2026-12-05 09:37 UTC",
-      "category": "Pakistan",
-      "source": "Free Press Kashmir"
-    },
-    {
-      "title": "Russia: At least 5 killed in nuclear research center blast. What really happened?",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDk5S19QVjlZTzZuX3JreGVjajdKclc3UDZVb0pPLWt1LWF6UnVkR2E3MzJqTjNhWjdELWVSdjBxRFkxbHhodFVwVHZSbFFVQU82R3UwYlJELWNNYWwweC13WmVfYVd2M0x2LXFpVzlnMFlIdGtJRV9obHN2Z2thbkM0MEp0Wlpid29GaUYySjJBUGQza2xZUVpsdUVXUdIBngFBVV95cUxNQ0dMWUtlek9qZUl6cU0xSTQ2N2tBQ0MzeGRyWnEzcTdXSXlQcjFZSm5TWldxV3hEQmoxYVpqa2ljb1dVNTZEMDhWUTBiQ2IyWXNQRzUtbnpJR0RTSTEwSkpUWmNCYXByb0VuTENmSnBXMXIwMmtIMGlCcDdLdUp2NWdlbjZCTWFxdEZEbUw2czlIZGY2LW9tTGhSU2NOUQ?oc=5",
-      "summary": "Russia: At least 5 killed in nuclear research center blast. What really happened? DW.com Five killed in explosion at Russian nuclear centre, officials say BBC Five killed in fire at Russian nuclear research centre The Guardian Five dead at Russian nuclear arms research facility after ammunition explosion Reuters Explosion at Russian Nuclear-Research Facility Kills Five WSJ",
-      "date": "2026-12-05 09:29 UTC",
+      "title": "Eisenkot said planning to declare he can form government even without Haredi deal",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTlBBc19QN0xjck83aUk4X2hocnVvM0ZvVllGdEFHMXZaOVQ1d1N4VDVVZi1TVGRNMUlpOVAyVmJEU09iZzVRVjVJSWJOOFg2Zk5NbHZ2cU5wbE1SV0tPT3RpMmt3dmoyR211U1pMR3lNQXhaclR5UmFSY0xJdnhyS3ZQckF2MkpMRDIzZ1NvM1AtTWt0alR3azJjWlNNOTdycEhhTmtkeFpRQVd5a0pfSmhB0gG3AUFVX3lxTE9SZGdWc1B1M042c3VTRHNvTHhBZGs0a0FFaExMcFVNUTdraVhZZEh6QWNtVVRWZXdUR3F2UVZXVmZEX2xwanVqVDd0NE9IaVY4RXRmWUtXSF9vQ2p2Z0FvNkphd2M0RUszdkpPY2pRZ2xsUGE0V2VEUGdsMUdsSzFYdTBra2NLLW5zQXZJYVF6bFFhVG1mUGNKMmQ5dnZGM2F1b0FBNDc1SEpReExNbUpHbk4wTnZmdw?oc=5",
+      "summary": "Eisenkot said planning to declare he can form government even without Haredi deal The Times of Israel Eisenkot rebuffs 11th-hour unity government push by Netanyahu The Washington Post Gadi Eisenkot’s Path to Power in Israel The New Yorker Israeli bid to oust Netanyahu pushes past last-minute hurdles NBC News An agenda for Eisenkot’s first months in office The Hill",
+      "date": "2026-12-05 09:32 UTC",
       "category": "World",
-      "source": "DW.com"
-    },
-    {
-      "title": "Germany news: Wadephul urges Pakistan, China to help end Ukraine war",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUktaN0t1R0hrVFVYRHVsa2N2OWxrbjlONmVtR0xBMnJXOWVMTHIzaW5YeE04VUpQZV9EWENUdGRZYThNUUFFNEpzZC1Fa3Fobm95dUk3TmhLYTlXUnpmRnpvX3RNTTJYYS1NTW1MVnh4RkpFc1hNaUI5MGNVSUZmbzZSZThOSV9rSHEwYlAzeTRZMjFSUDJWczVzb1A5ZThpYnF3Yw?oc=5",
-      "summary": "Germany news: Wadephul urges Pakistan, China to help end Ukraine war DW.com",
-      "date": "2026-12-05 09:23 UTC",
-      "category": "Pakistan",
-      "source": "DW.com"
-    },
-    {
-      "title": "Pakistan: 5 killed as terrorists attack Reko Diq mining project, foreign nationals taken hostage",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc0JIQWNaVnFHcTVTWmhLOWs4M3JnaTk3ejJKWS0zR2FtdC1zb28xWUNOMTBGTVYxOUpWZXc0WWU2RFJ5ckllNklQaTQ2Rm5sbUhfeWNzNVVaV2lCTEZDcHNkZ2RDMW5KYlExR2xmOEF6djlhYVlmRW55VmdtYlltZGRweFduRjEtRDhBay1KMU4xSUl0RjNRYlRoMG82Mm5kOXF2NGQ4V3FzdE8zajFGeWpTTXFFVlJvQjhCOEtBWG1EaUt4NVlv?oc=5",
-      "summary": "Pakistan: 5 killed as terrorists attack Reko Diq mining project, foreign nationals taken hostage Connected to India",
-      "date": "2026-12-05 09:23 UTC",
-      "category": "Pakistan",
-      "source": "Connected to India"
-    },
-    {
-      "title": "At least 5 killed as fighters take hostages at Pakistani copper-gold mine",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbEZyOU5mMEhlS1FWNDlRdTR3R25DVTJNaFRlT0xIOWpyOUs1dG9DTUxETjNjcXh4TjhjQUg3V1BxNXBMSDlCZ2Z0bmI2V2NGc0RHRWE1YWFLMFo3Nk9Gb0ktQlR1clFLNUtodjVlcEdOVFhkckd3ZWJ1Yk03clluR3Y0eEswQWVNQmhTNUctRXVHcThVV3BuYmppNjgzSHJ4cGFrOXoyZXU4a3RqcEhNRG4zZzVNUdIBuwFBVV95cUxOTHluY0Y0OUFEeHpjeXVXVmk0TkpiTmNySGVCUUgtbmRkdjlYUk5hNkt0elJQYkNwdnU2X0lHVHlNcWtpUWZRMDVqZWxMTGVFeGw1Rk1oS0JXUkxRNjlleXhJVm1HdVM4b1Q3VXNWLVNHX2tLSDFfZ1d6cG9PRFpDdFdXWVhldUNXbFpoY3BiWXVxRmhUR2huN3FpUTEtV1VYVm5hampOZmpORjNBMEFZb253MkVfT0xKS1lN?oc=5",
-      "summary": "At least 5 killed as fighters take hostages at Pakistani copper-gold mine Al Jazeera",
-      "date": "2026-12-05 09:19 UTC",
-      "category": "Pakistan",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Pakistan to Send 1,000 Students to Russia for AI and IT Training",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EUXRPUGgwR2wtZk1GNHlqRTBUYzVCWjRVbVFBRDllalFtTXdXUGI3NEVpS0M3ZUVNckNCVnZpdFNLeHhJSFViVkNVX3djWEh6RmxDUmNxQTA1N21IRzlneFYtZXdyUG1SZVU2cFNPdTNOVVF3MTlrRTFxNXpKdjA?oc=5",
-      "summary": "Pakistan to Send 1,000 Students to Russia for AI and IT Training The Diplomatic Insight",
-      "date": "2026-12-05 09:08 UTC",
-      "category": "Pakistan",
-      "source": "The Diplomatic Insight"
-    },
-    {
-      "title": "At least two Australians among hostages taken in attack at Pakistan mine",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZW1xdmdPT0h2NUN5VHFBX1hha0cwN0dLVW9DTUY4LXVOZ1NkdGgzS2U3eDRGY1VfQ1AycEZNMWV3ZlhNUmVNVmQxdmtMM1hpQ3U2bzg4UHVzWjl4WVJKZWZ2dWkzSzNzcEV0bnBUZk5mTHd5cGI3NU9fYzJPQ3RLSHdRTTlTTHoyMUViUEMwYXEtc1dfdkpkelAzQWhoTXNXeHdXUmY4TXNBWm04RFRKUA?oc=5",
-      "summary": "At least two Australians among hostages taken in attack at Pakistan mine ABC News & Headlines – Australian Broadcasting Corporation",
-      "date": "2026-12-05 09:08 UTC",
-      "category": "Pakistan",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+      "source": "The Times of Israel"
     },
     {
       "title": "Barrick confirms attack at Reko Diq project in Pakistan",
@@ -138,58 +650,10 @@
       "source": "Mettis Global"
     },
     {
-      "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXppRnBoMzlzYUMxWXVmM1puNEJ0VnNlTm9vVWlhUmRMNkU4dDNreV8wZDhFenUxbDJYNWNsc2N0d2xYR3M3ZFo5OUtQOGdvdWFpSHB5Zl9fRVRqQV9Qc3ZDblR2WWlDUkpJaV85QnR0MWZWaU1MUk5XWXJzNm5jczViSUZkYjFqWFFwZFBNZlh2UjBOT29MMEpn?oc=5",
-      "summary": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say The New York Times",
-      "date": "2026-12-05 09:04 UTC",
-      "category": "Pakistan",
-      "source": "The New York Times"
-    },
-    {
       "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
       "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
       "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
       "date": "2026-12-05 08:54 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Pakistan’s deputy PM in Qatar to attend Doha Forum amid regional diplomatic push",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd01Ka3dyaXliUUVkcmpuUVktd2Q1TFhBWlQ3bS0zZGdmODdRWWhudmRseS1ITWc5SUFiQWNQRGN2bnlXVEd4MFl3WTk5dzhqOGVtd25VWFJuck1rVEpib2xOTVBGbW45V1QzTU0tT3NhRFhVUXNYb1g3ekUxejUzUVRnOUNEMXI2cEVzVmxncGtlOGtDdGp1QWJsZU1ldmJqRm9xeE8tc0E2dmVHSTNpY29zaTBHdnA5eWRhbQ?oc=5",
-      "summary": "Pakistan’s deputy PM in Qatar to attend Doha Forum amid regional diplomatic push Arab News PK",
-      "date": "2026-12-05 08:53 UTC",
-      "category": "Pakistan",
-      "source": "Arab News PK"
-    },
-    {
-      "title": "Pakistan enlists eight universities to boost skilled labor exports to Saudi Arabia",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQekJtRlJXOVFoTTZhcDkweDU3eGVyNENhSVg0a24tbWktRkY5dmt4VUdLMVMxQ3lVbThFTFNQelh0OEZja241RmVsS3JvNUdJaWR2X29JNHp2ZUgtOENyaVB6dWRpWjAyNEtYRTNTaVZHUjJxOUZsOW12b2JuUnRfdHR0a2xhSnFQQmhGeFk5V0I5ZzNmSnN2Qm9NZ0RMWlBtbUpsYUxObTBSNzlyaXF6MGR6cnU5SmJzcmdic1dFcUU?oc=5",
-      "summary": "Pakistan enlists eight universities to boost skilled labor exports to Saudi Arabia Arab News PK",
-      "date": "2026-12-05 08:51 UTC",
-      "category": "Pakistan",
-      "source": "Arab News PK"
-    },
-    {
-      "title": "Gunmen take hostages, including Australians, at Pakistan mining project",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOck9rYWpsZjlsSVdfRUZxNXB2NDlUdWFjY3AyOC1qUmRjLXdSX050cW84VGNpak4yV0NkTUZMNlVZcDlURmZvakxaVDlsSmlBdVVVOGhSWldhVmZqLWFPVjh2YXdydk0xdWdmYzJKQWlMY2YwdDNGVFNsampKdzRQUUhBd284TC1xU3RIWG00N05xOUtJbXhiWWh2ZzBZaGVkNFkyX1BtSHN5LU1KZDNfampxeWFSOTZIYVE?oc=5",
-      "summary": "Gunmen take hostages, including Australians, at Pakistan mining project Saudi Gazette",
-      "date": "2026-12-05 08:51 UTC",
-      "category": "Pakistan",
-      "source": "Saudi Gazette"
-    },
-    {
-      "title": "Pakistan: Militants storm mining project and take foreign hostages",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2RfajVMdjhncXdTY3ZQMTlmekJKV01lVXVDUzB2UUV1MUpMOTBQT3pWRUx3eEZLV1FXYXU4ODhraVFlVXA3NkttaDRlY081YWk4eUZQdFhBa1NyalJYeE9nWGNVa2pVTFBCcW9DVFdrUmQxaHRldnpfeUdPdXkxX0MycDlOaHY0dEZxWnhIRW0xR29md2duc3hGM3RPU1XSAZ8BQVVfeXFMTWZFbmNRTU5mbjltMHhNYlkyLWc5dlo0VURuMVlqcjR0a1pZa0VaSkV4YXhpNFBGeVBvZjE2dUFqSTUzOEh2UWdHWkFlLUdiWWRKTlBQTzhYaW85Q3FKZXhmbkgtR3BPUWtDTmxYbXhXR295RU5aNlN2VUU2NGp2NnpxSG5qQWp1Y2p5SzN5OGFPUTlzVlA3WTQ2RXpMRnhJ?oc=5",
-      "summary": "Pakistan: Militants storm mining project and take foreign hostages DW.com",
-      "date": "2026-12-05 08:47 UTC",
-      "category": "Pakistan",
-      "source": "DW.com"
-    },
-    {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "date": "2026-12-05 08:40 UTC",
       "category": "World",
       "source": "BBC News"
     },
@@ -202,148 +666,20 @@
       "source": "Euronews.com"
     },
     {
-      "title": "Key Pakistan Market Stats and Economic Indicators",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbjhCME9DX0Zkd29tWXZ0dVY1bDNycEpDU09PQUtRMUpsM0JXZ1Fzc3dvYUgzdjZ4Ykc1b0FUdDAzTmRxZmNUcDZpWTVNWGRDM2xERzJOYWlTQVQzWFVkUW9pc1JNZVUwZHhjV0xTT3ZDZ0NyeFpOM1pRNUZ1LXVEb3MxenBNS1pT?oc=5",
-      "summary": "Key Pakistan Market Stats and Economic Indicators Mettis Global",
-      "date": "2026-12-05 08:31 UTC",
+      "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWFlXalN3eW5GU2VZbDZhM1lXbXBiQXJOZGhiUllfWkduVzBqcGJpNFdtMUJKRFRaMlNsaG80SlFHWnZPU09aVDdrcDFHdnJxbU0tbW9TeHdFVXNVb3JFTUV1dEROd2RMeWlrMXB5TS1DY3JScmlsRXlNR3hUS1VldEs4UENyOVdsWm9MZWlGZDhtdTJ6S1V0NDlNUGY5TDEtbXRrNmJndjI4cTBmYnltY3dWWjVCQdIBuwFBVV95cUxNWTlLNEl0VUtQVl9zOWxqeFNzYnVxaDhVYWF4b01DUGNHOS1ZdGk3Q19RYjJfYVFzN2VoQTFLUG9YazRUdlA1V3lVM3YzYkdHNVRoMzViaWZDZXd6YUVzVlhBN1pLSVV1eExyT1VqTnVkTDZURUh3VVVUbldLM0hCYlJGT1IyU25lb0EyWG5OV0xBOXVoYWxwVW9jSU9YdE5Pb1FySUVuZVNWRERtTGlCaFJZYVYydGRFQVRj?oc=5",
+      "summary": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan Al Jazeera",
+      "date": "2026-12-05 08:27 UTC",
       "category": "Pakistan",
-      "source": "Mettis Global"
+      "source": "Al Jazeera"
     },
     {
-      "title": "Gold price crosses Rs400,000 per tola after sharp gain in Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHdKMk1GQUFsSnkycS10Tld1TWw2TGhRUmp5dVNlOWRVXzFfa3VRM3dBRUlYTndoLU9tN2lOQnJ1cnB6NGF3a1laMFhCREVuamtrNDlkMmJZbWRBSjN4el9hbGUteHlVV0Nmam5UT3FMZTVmX0JDc0VBMm1JWUxub0lrRUZHcllJZU5KWXVyRmgxMXZyVEZ6RnlnZ2FRR1Y5ZllDcEZXODnSAVZBVV95cUxQRFlYQjkzRlBuR2RtajJ6TVBVeGV6MkVtRm9QNnl6LWticFFFTk43b1ZwVFRwa3VzY1Y1YmM2NG12SE5ha3NsOEVQcmtMTFo3V0NhRHNWQQ?oc=5",
-      "summary": "Gold price crosses Rs400,000 per tola after sharp gain in Pakistan Business Recorder",
-      "date": "2026-12-05 08:26 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "26 killed in smoke-filled tunnel after truck fire in China’s Fujian province",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONGFGNTNoOXdXd01YUmRYLXVfQmtLcHhTUVlaZ3hFVW95dnV0ZHpfdnJQQklxUkRWMTN0TGZzVzNYSmpjNm5ZRXVqUTZwUXhVdm5ReVpialVXQ2otWDlUZ0JxRWh0SkItaWd4RVh2M2o5enNiUDRJQ3gyUlJTMVYtaG5uN3AyTFpvN2JXLUgyVEVqN2JldjVmclpYS3ZqZWQ0WXhabjhLVGJWVWRHT3FvdnB1LXdMSFlDeDVaRVQzN3lvRnpONWVJbnVHOFMxYXc0ZGfSAdIBQVVfeXFMTk9zN3FOOE5Kb05LTmF5OV9tU08tMDRWZ21JSXlYQlJ6NUUyVlNHam5oSEM3bGdlV3ZWTm1EcmhBOHB3M0VyVUliekZUMjlOWkRvQ09xWWdQczZJakNPdzFYZkR1bE5KdU93LTZDSTEzVndCU0RqS3RBd2VGNDZoSC1lWG1sdW5VU1NfS3hJM25uRzNaRklLWV96c3Y1blZzLU1aeVNCV0I5dWk5YzJXd3BsWk5EUVBkU2tCdG1HZU1xNHBib29EZ3hkTXEtRTBESjNB?oc=5",
-      "summary": "26 killed in smoke-filled tunnel after truck fire in China’s Fujian province South China Morning Post Road tunnel fire kills 26 people in China, state media reports, the world's deadliest in decades CBS News Highway tunnel fire in China kills 26 Sky News Twenty-six killed in China after truck catches fire in expressway tunnel The Guardian Fire breaks out in Chinese traffic tunnel, killing 26 NBC News",
-      "date": "2026-12-05 08:17 UTC",
-      "category": "World",
-      "source": "South China Morning Post"
-    },
-    {
-      "title": "Militants attack Barrick gold mine in Pakistan, take foreign hostages",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdEpISTl4eEtud215dl9mRWIxcXBQMTdWVnZUVlpITXN3YkFrRHBvVUg3dTRaWk1meGhHWkhUVHAwNWF3bG9GYnZFTmRockR1Y292Vllzb09ad19kNUFCSDVYTmcxRXF0aXdMaFpyRWNCYXhTUUZGQkgzSkF1RDZ4ZjZLVHZZS0FBWWg2ZlY0QVI0UW9FNXFNUGpwOHVBTV9tQzZuNjV4Uk9WS1VoYUg40gG0AUFVX3lxTE5PRnNHenVIb1EtanUyamhRdjhZTEw0VzFMVVdNcXpoV2FaX3Bka004TW9RVXI3RWZaUGtXUXNXZUQtbFVqZkNZNGZITXZYYnZyTlhtQ2kyekRRZ1pjM2p4aWNlMFhjOXQ1bk5Hcm1MZG9tQUFZV213NGo3UTB1clpPYXpsZTh2OWc4NGp5MVpQclAwR0FUMjl2Sk13TUtQRHhDM01iam0zc2F1QUVmeWtXVURaNA?oc=5",
-      "summary": "Militants attack Barrick gold mine in Pakistan, take foreign hostages Free Press Kashmir",
-      "date": "2026-12-05 08:12 UTC",
-      "category": "Pakistan",
-      "source": "Free Press Kashmir"
-    },
-    {
-      "title": "When a New York Times front page went blank",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSWNkSXJKenRUcHgxSTNKWTd2SUJDWGFOME0wVU5MMGlfWF9pVGpXT0I1QV9GajQxU3U3QThfSi02Um00cS1ZQzNhQzYyUXlFbHpReTRmYWs1Y2NaRWMxZjQ2dE1VVV8xbUpCZWhHZm85cHFiSEZZeUdxdXpHNUJsMXVPNmk?oc=5",
-      "summary": "When a New York Times front page went blank Journalism Pakistan",
-      "date": "2026-12-05 08:11 UTC",
-      "category": "Pakistan",
-      "source": "Journalism Pakistan"
-    },
-    {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sc1FEMHN0OVJaUDlrZloxelhFUU5Rc3ZiMlJIampmRzNHbVVjSmdpZVBfY1NpaUJWdmhkd0RHYk5EdnBFemVnVlhybkRaWWlZMEd5T2kxUVRrb3M?oc=5",
-      "summary": "Five killed and foreign hostages seized in militant attack on Pakistan mine BBC",
-      "date": "2026-12-05 08:10 UTC",
-      "category": "Pakistan",
-      "source": "BBC"
-    },
-    {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-      "date": "2026-12-05 08:10 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5",
-      "summary": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage AP News",
-      "date": "2026-12-05 08:05 UTC",
-      "category": "Pakistan",
-      "source": "AP News"
-    },
-    {
-      "title": "Pakistan official says 5 killed in Balochistan mine camp attack; about two dozen still hostage",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObzY4bTEweEY3dERYUjAwVE9SMGJyX3lpRWpzajJOU0Z0clpUUV93cWtoTENYeWVuUXViZkoxRDFBamtqcng3Y1ZLSC1iWWlaR1RUUXFmV0pRUDcyN1BseDNBWkR4Zk4tTXptVjNfcldrWFo3bXhvOEp2RGc4aWtwcXZRcmN4S0NwazFTM0pLbFNaMDlzNFRIMzdGR2JVNC1XcC04WHdWWDRPc0RRVkpHMUFQVmJXbEhicE1wZjFWQV8ySzlGNWxDZFZ5M3RwbHFIYkY1WTVXMkhkNXlWT3V30gHsAUFVX3lxTFAyeF9BVmV6YXpCSTVEWGZnT2ZESzg2M2tGZUNYekxkSl9FSlNkektQbXJfbGM2dWVXdTdNQnVCUXhwY1ZUVjZ4bFF6WldPV05EbGNFdkhyWkZqd0hkX0RmMW9IeTFqRkJpTW5Va1pPY1VzV09wNnAwcXpSclFYSUhSQ2ZiZ0NKMzIwNmNzZzZKWXF5Qk5kWWU0bkxtYnVIT0lkejhaZk5OYVVoTUd4Ung3bkZqTUpsZGFudlZRZ0VTQmVlVTlzRDU5aEZxazdQQWx2MjNQdFhLUVluVF91TXRKWUtrdXEtRjhqOVlJ?oc=5",
-      "summary": "Pakistan official says 5 killed in Balochistan mine camp attack; about two dozen still hostage The New Indian Express",
-      "date": "2026-12-05 08:05 UTC",
-      "category": "Pakistan",
-      "source": "The New Indian Express"
-    },
-    {
-      "title": "Gunmen attack copper and gold mine in Pakistan and take foreign hostages, including 2 Australians - ABC News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRUdSVlVHUVNuTE5Uak5Cc0Zick9XazZZMXEya0hkNzE2QU1ydlNqRzNYUFlpdzhGQXNEa29LemtMdERjdDlqN0pfYllPMkdFYVVfeFFYa0ttM09mNTNaWWl2MEJXQUtUazZQQjhVTWdhcWpiYS1EdXJEVDlUOXE5Tmpjekk1ZVdxLXozMUxDUU0yTHRGcFNEZDdka1JCc1lxTFNDS3otN1d2LUVtb3Qw0gG0AUFVX3lxTE5YcDNSSlU5V2xORFg5emQ3a3BBMWdIVm1XNEdiZXhLNnYzUkItajlDX21paURiR3I5TU5HUTZ1c1IyYV9yTWF0TVhnYjVUZDUzQWtIcGU1MEFsckVQc0ViWDQwOVlKWGw5X2FMMDFoU0o1YUcxTmpHLTZPd1I1bHV0OGlOUEE0RDhVU0lleW5Uc21US1NaR01RME5CRjhIWTk0ZEpCM25JWlBleXkyUVFlU3dNaQ?oc=5",
-      "summary": "Gunmen attack copper and gold mine in Pakistan and take foreign hostages, including 2 Australians ABC News - Breaking News, Latest News and Videos",
-      "date": "2026-12-05 08:02 UTC",
-      "category": "Pakistan",
-      "source": "Breaking News, Latest News and Videos"
-    },
-    {
-      "title": "Pakistan mine attack: Five killed, 14 wounded as hostage rescue continues",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQXNFTTk3X3hPamdyYVJsT1FJSHV1NmIzcTE1TVBlbEhUNWJ1WWNnS1B4X3A0Vjd6T19FREhLNUp6NlBWSkJNclI0cFhKNjg5Mm1rYkktUFZkektKckZvc3JMY0l3OWJ4LURMN3k0UVN3eVltTU9aVXhiRi15UFFfZWw4NnJuWFBDeUNjTnY3dWk4VWNIZDhXQ0kyQUlyQzZKSE10bk9NVUdOZ0ZZV0dWcFFQeGwtLTVuWV9rQlNwWjVqUdIB1wFBVV95cUxOSGZFN3poQzNWeUQtS3Jqdk42WDBpTlV6cHJDZ3ZRSEZwdmc0NmYyTk90ZzJBOFNqR0E1d2dPLWhSWDBObjZja183TmVQWHhOOG9IcEVueTlTem9kT2twbEU5endXNHp3S00tdXc2a0ZxWHR6ODI5SDlZY0Z3ZlljY1lNOGFWWkpXenNYSnhHUWlyUHpjVXNmQ2JXTWE4TVVUYmpEaDlteE85d1pKNXhIRHJIZXJ0VGt5Z3UtaW5HZllWYkxObGRPWUlFRE9Pc2ZKQ1JicWlrOA?oc=5",
-      "summary": "Pakistan mine attack: Five killed, 14 wounded as hostage rescue continues Gulf News",
-      "date": "2026-12-05 08:02 UTC",
-      "category": "Pakistan",
-      "source": "Gulf News"
-    },
-    {
-      "title": "Pakistan, China Plan Expanded Digital Infrastructure Investment",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdHI4RWgtZ0VYLVJ1Q1VNZEZhTFV6Umw4THJkbTRER2xpM0I5My11d05ORV92ZkdlZkgzdUY3eW9fWXBQLW8yd1YxU1liTVJQaWlmV3ZHaHNRV2RZdGI4ZGRsajNmQXJ1RFVNVVdPTERna2RzWjUyNnQ0N0VFUkI1MEZQTlNWWHAyTHFCbXZkeW4tU1Bx?oc=5",
-      "summary": "Pakistan, China Plan Expanded Digital Infrastructure Investment Digital Pakistan",
-      "date": "2026-12-05 08:00 UTC",
-      "category": "Pakistan",
-      "source": "Digital Pakistan"
-    },
-    {
-      "title": "Rain halts Pakistan Under-19 charge against England",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYkNGYmFWNFVWQ0ZKSGFiYWhwV1ZJakxTZlRNLTFnalEyQmlNbmI0ZmJCMkd6YXhkRHFuR3BmSy1oelBnU0tNeXBCM0dVYlRyWWlmZEJjU2lNMGd5ZGN0cU5pd282YVo3djFqWHBpTlpGS3IxMVZuUlpfT05CcXVLWktLaHY2TEJueWJTeUtoOHhCUdIBqgFBVV95cUxPY1ZKRkJLREtzbDNOdGE4Q2hzd0huTkczQWtQdkFzMnBJQlRZNlBKT3RKS1NBQ0luNy1hYVppMlFpRnVLVElYbF83clhuVWVtanZ6WHpaNDdrXzRpN253aXozdmZqanljN0xkODJLUHVsdmdacUlPb1VESUF1SXVnN1JEWFRrR1F5XzBSLURiLUNydlBqTUhmOEJULWt1anlfdDJhNHY4TDAxZw?oc=5",
-      "summary": "Rain halts Pakistan Under-19 charge against England The Express Tribune",
-      "date": "2026-12-05 07:51 UTC",
-      "category": "Pakistan",
-      "source": "The Express Tribune"
-    },
-    {
-      "title": "How far can Pakistan go in supporting Saudi Arabia under Mecca Pact?",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT2FjYmE0N01qTFVRekhUMXlJRFowcHpwZUtjZHpqMGM5YlZhSGpyc3ZqNE0zWEtoYTJEWTRjN1k3YU1ySkZyOWtydVBCV1FQQlRleGJoZms5ZFVod1ZkNGZKeXF3LUUwcXloNElQN3dWcEcwUE1weG80WmUtUWZxb1RJWHdwdzZhcS05UzhFLWFmczFiSkxXMkZLZWdTazBCNEI1NlByekZFaE4tWlE?oc=5",
-      "summary": "How far can Pakistan go in supporting Saudi Arabia under Mecca Pact? Al-Monitor",
-      "date": "2026-12-05 07:35 UTC",
-      "category": "Pakistan",
-      "source": "Al-Monitor"
-    },
-    {
-      "title": "'Yan awaren Baluchistan sun yi garkuwa da mutane a Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd0V5b0xUdERhcXJFMVdTdjQ1VlpvdFNVM0FTdzhwbGlPN29vQW9VMHB1UmFCTHYxVHJWa0NFeVJfa0pXVnFzbVF0cUxxdVpIMGVxU3dMVUlIT3Y3ejhJVzRjX3dfY2JlZHloVTFnYmFtUFVGMTFKVnJzX2RyQm9ZakdMb2xXYXo1Qi1ycE9aZGNSRk5DUXfSAZYBQVVfeXFMUFZ1S2JsSTVxUHo2eDBCUnVUeUV3X3VDbDB4akZsbUZsbTY5YTlVUFpzd3NteU56SHhOZE5sYWFpd0FoTk93Rk5YZkFzbVRsbTVyeDNmdlVHcDVPLU9VZzZPMVp6cXdxSUlsNlFxeEM2YTFkVy16UmdpU0hyWnRlNWZXWl9xNTJWRW5yX1FWOS1iRmdwQXJB?oc=5",
-      "summary": "'Yan awaren Baluchistan sun yi garkuwa da mutane a Pakistan DW.com",
-      "date": "2026-12-05 07:33 UTC",
-      "category": "Pakistan",
-      "source": "DW.com"
-    },
-    {
-      "title": "Pakistan commandos launch operation to free foreign hostages at major gold mine",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdG1WQ2xWT2t6QXczOWw5anNiWkFvOEdnM01hMWZCRjdPVFJxSG10Mi1IaHNnZ3hKdVItY3IyR192NmJ5dS0tQUxESW5NTEZ5ZU1jbzhGNk9wajluUm9qMllWYXZ1NDh0M1Y3MjBDWnRuWFZkX0xDNW54T0l6UXFPUmMxY3JwbGlKRnNIQVJheXQzQ25PbGc2X01xQWM5OFpmT2F6TG5fNDF4dC1SZkV3dTBNeVNkdw?oc=5",
-      "summary": "Pakistan commandos launch operation to free foreign hostages at major gold mine Newswav",
-      "date": "2026-12-05 07:21 UTC",
-      "category": "Pakistan",
-      "source": "Newswav"
-    },
-    {
-      "title": "Jo Bache Hain Sang Samait Lo: Internet Compares Fawad Khan-Mahira Khan's Pakistani Series To Karan Johar's 2000s Films",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcFVZd1VBWkV6WldRLUVpQzBGUzBtUFpsUmtwV1JkdU4xcVRkWjRIQ2Y4eDJhdHB5WEU5VnlTWEtzaF9QTkNncTlmc2VNeHNJbFh2Nll5d2hzNkQ3YmNheXRHaE1oOV83RTU0TDNzamotOTVYdlBBRjhfcHF4NEZqcEJRQzl4SHVtdHNGM0VKNGtibnZXS0ZqWmpXamRrOXd3RzNpazVTSExtcDVzXzBfX3A2RzFoNUpWNy1YZjBrSHk3NkRrbElLaXY5WW9lc19ITmFidUU3UG94aXRnX0RfVTNfS2oxVmExNEZlcjFNelrSAfgBQVVfeXFMTVF0a0dFUWZBellaWUtHRmpJR2RPRDR3SFF3dk0tb2hWVGJQNlNKSGVqdzZ6X3A2elhBM1hWQ3lzMEFqM0lycEJrU1RScG1US0lyc0dtU204LXRiSFFUOTdsMVY0Y2ptSEJSQnUzVHN5UHh1MERBLUdtWEJ6VjRMNHZnLXNsYVpwRFBiZ1pYZjkwOS03ZHdnX0lSQUdBalE1dHR6bGZMTmdtbi1tMEtmeVU5dTRSRHQ3OXlGQUotbmUwU28yR2E1VENHQkx5cVExaW9CVWZsMkE0UkhiTlNVam9YRUJ3VDJfeWJkOFFLWXJLTnNiNlE1cEQ?oc=5",
-      "summary": "Jo Bache Hain Sang Samait Lo: Internet Compares Fawad Khan-Mahira Khan's Pakistani Series To Karan Johar's 2000s Films NDTV",
+      "title": "Five people killed, 14 wounded in attack, clashes at Pakistan mine, official says",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0p1N2NXdnVlT0FCeWowTmFDRVZXZ2ZVVDNkRl9oTWEyWjVjTUZnWnFTTkh0XzFSdF9xaC13X09fRUtfZE1oTWozX29GaHowUWlQdTRaaHRBUXhPQXNpdndMRG9Qb0phZm0xT3pwclpBYVJFVmZ0NGRjUTN2RXAzOWU1R0ljaTZaWmdvS3czNUFsQWdRWnFMVW5WLVVHVnNuNndjTkpaV0FNVGprQnRZb014bGZHd1NTOVM3VzBjdUdQZnM?oc=5",
+      "summary": "Five people killed, 14 wounded in attack, clashes at Pakistan mine, official says Al Arabiya English",
       "date": "2026-12-05 07:17 UTC",
       "category": "Pakistan",
-      "source": "NDTV"
-    },
-    {
-      "title": "Hostages Taken in Attack on Reko Diq Mining Camp in Pakistan’s Balochistan, Government Says",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41eGlkTWZzZDRaM01tX19FVjJ0WlFuaUQ3U3JhU2Y1WnhHbG92MEJTWDNSdlZpcEVQcFhsTGJ1RzFJQ2wxMU9XQkpkOGk3TXc?oc=5",
-      "summary": "Hostages Taken in Attack on Reko Diq Mining Camp in Pakistan’s Balochistan, Government Says thekabultribune.com",
-      "date": "2026-12-05 07:07 UTC",
-      "category": "Pakistan",
-      "source": "thekabultribune.com"
+      "source": "Al Arabiya English"
     },
     {
       "title": "Foreign nationals among hostages in attack on mining project in southwestern Pakistan",
@@ -362,30 +698,6 @@
       "source": "TRT World"
     },
     {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "date": "2026-12-05 06:57 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Militants take hostages at Barrick mining project in Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPelNIclRSa1JUbmgxZGpTZnlGUF95NnVrRGNxdzNIemhuUkNRTklsci1YcXZnLVFBeFJGLVFzWW5KQ0czb0tZdVBiY25qUUNIS2U4ODhrSFpOeUpMU0dMdVhhWUppYUxXTDloQ3BuS3RISGdXUjVGdmlNbFcwX0wxVEFFTm1ZTF82ZUc4MzJLbWxpWWVkNlNXdUZla0VLR2xfVUVOdUR2NUoxYXpSN0M2N1RxSQ?oc=5",
-      "summary": "Militants take hostages at Barrick mining project in Pakistan Deccan Herald",
-      "date": "2026-12-05 06:56 UTC",
-      "category": "Pakistan",
-      "source": "Deccan Herald"
-    },
-    {
-      "title": "Pakistan launches hostage rescue operation after attack on Reko Diq mine",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WZ0t0WVo4cTNaZmYyZU13dGpzcF9hSUdwREZYN3p5N0pVdjhkQWFNTEQwMFk5X3FaRnhseWRBQjNJSWdJaEZzOWN0azQ2b3dPRFhjMw?oc=5",
-      "summary": "Pakistan launches hostage rescue operation after attack on Reko Diq mine AzerNews",
-      "date": "2026-12-05 06:56 UTC",
-      "category": "Pakistan",
-      "source": "AzerNews"
-    },
-    {
       "title": "Meet the face behind a viral AI chatbot",
       "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
       "summary": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
@@ -402,324 +714,12 @@
       "source": "Hürriyet Daily News"
     },
     {
-      "title": "Militants take hostages, including foreigners, at major Pakistan copper-gold mine",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSEhlODNpUmxXanlvSnd5LXM3QU4wWUtMWlZTWGhtZm9CX1dDdWVGdkdJS1NYTG9vRF84NDRZeWRiMHVkTDk2aTRlbTZiT3FTQjdqNTBEbDNHWl82UXRjU2VkejZOVTVpMzhXcXd3cmx0Rl9URmNWMEMtVWFhcWNvM181V05BTGp5Mk5UMGFkRThDMm1pWW42bEpHcWFGOS0tLVBMWHJFTERKVjZxSXc?oc=5",
-      "summary": "Militants take hostages, including foreigners, at major Pakistan copper-gold mine Muslim Network TV",
-      "date": "2026-12-05 06:52 UTC",
-      "category": "Pakistan",
-      "source": "Muslim Network TV"
-    },
-    {
-      "title": "Militants seize 30 hostages in Pakistan mine attack",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTlVQZWx1SWxsYWM2R3Z2TFZzcDhPRGo1OHZpVzUzM1lWYlJXREcwaEVCa1NmNy1rT1Y3dnpfUC0tSUVqdkM2RVNtOGFvYnhNbS1fRkNnSVZrcW9pTVM5REYySFpleGotaXdnUmp6MGZRRHZuWndlOXdtNGdWOS1uMjJGTXJINHRadnl2NUE1emJEZkVETkVzbg?oc=5",
-      "summary": "Militants seize 30 hostages in Pakistan mine attack Bangkok Post",
-      "date": "2026-12-05 06:45 UTC",
-      "category": "Pakistan",
-      "source": "Bangkok Post"
-    },
-    {
-      "title": "Pakistan hosts 3-day textile exhibition featuring over 3,000 local, foreign brands",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZVlURno1Y1dDRmFwVXR4WXRJLTN0N0RBQ2o1eWpVaEVPWk5JNEpsMmJUUkhfLVNuVTN4WGxhRHdwQzZGQlFUTFRWWXg4bG9lcVJkNEI2a2Q3TnpIcUpzN3FoY2dUdk9XR2NleThLTEdyYjVocDBNUjB1WkhtMVFNc3doc0s2NXpjTU5STXVkVnRCV1N1SWV0YlpSVmZsOTdkOWtTRzByd0Y4aU9KcVdmQlFleWRBNWY2aElEYWdn?oc=5",
-      "summary": "Pakistan hosts 3-day textile exhibition featuring over 3,000 local, foreign brands Arab News PK",
-      "date": "2026-12-05 06:19 UTC",
-      "category": "Pakistan",
-      "source": "Arab News PK"
-    },
-    {
-      "title": "At least 30 hostages taken at Canadian-run mine in Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSDRkUmY1UEtvel8xeWhsYzI5dXBrSmhYNDJfX1NHXzQ5cHFQV1dNNG94Z2lWaDNJbHZLTk92cGJkX3JtR1hjQjNMdTVfN19POEJDNDVHdDQtNnNRaS15LUZsTnpBMDVMd1hjQmJ5RWxDQzM5aExXaDYySVBMZ3NFNTNxSzZrODdLTkhqOHBrTjdCWWc3TTBXU3ViU0hoTXJfN2tIelRzbWU1LUpHQk0yNDNxeGMzdU5XYkFxS1JlVXBxcVl1a2N6UWpR?oc=5",
-      "summary": "At least 30 hostages taken at Canadian-run mine in Pakistan France 24",
-      "date": "2026-12-05 06:12 UTC",
+      "title": "Militants seize 30 hostages including foreign nationals in deadly Pakistan mine attack",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSzRrV3dzb2JRdlZBdnBQa3JsdF9wdDFwTVo0Q0RQTmFTTVdQc1pxeXQzWlEzQ3g3S2tJZjk0MndOaGNOeW5SY2ZkQ2tOc2ZIMmNOUEtPT0lJcG0xWUExVWlhQVBhR0ZKcVNPampOZEY0OWxLc2FTa1p1SjZnUFdhWjdLUDA3VEpWbTB1bzdjZlhiUFZGRHJIb1NxR1N0T0Yyc1BvZ09VM1VQeUd2VllYLWVSZU11RnJBdllVeA?oc=5",
+      "summary": "Militants seize 30 hostages including foreign nationals in deadly Pakistan mine attack France 24",
+      "date": "2026-12-05 06:31 UTC",
       "category": "Pakistan",
       "source": "France 24"
-    },
-    {
-      "title": "Militants seize 30 hostages including Australians in Pakistan mine attack",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWEpJdklWNTNPZUE5djRKdzZ6NlpaWHFzOU5SbWlDMUFJeTE4ZHZTNDJOVmlKQ25BZ3pPLWZkQjVGSlo1d05pNHFRM0F5d3hJUHp5bEZFWWZEMFdRQlpaSUVXZ1U1UGNsQzU5TF8yUjZ0U1E4TTRaaGJvLUljc1pjX2hlUHRrVlpGamhvWmd4Mi05TGlFLTJaSzZR0gGiAUFVX3lxTE9DeWwxQVE5dF9UTnRGRjc3WkFuT09TM004YzhKSzQ2RllUOUQ0UTh0TnZEVjdOUENsa255QWxWRkN1VWlPWjdzOEhmVHhhQzljd3JUZzVDSW1WZnBWd0JGQXM4eDd5aFlsUGFJWWllX2VRTko3QklfZ3d3YmN1TUp6OEhwYnllRkg1UHNqTjRCQzFVMUw3U2Z2SnNuOTRLTUFGZw?oc=5",
-      "summary": "Militants seize 30 hostages including Australians in Pakistan mine attack Khaleej Times",
-      "date": "2026-12-05 06:10 UTC",
-      "category": "Pakistan",
-      "source": "Khaleej Times"
-    },
-    {
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-      "date": "2026-12-05 06:05 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Aurangzeb Advances Pakistan’s Economic and G-24 Agenda Through Talks in Washington",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWmcwZndTVk1zNklILVlDWFV3VTBBcWpFN3RjbUdyRUVjUk1qRTFQN2I2bldlUDZnR1dwTGgyc2pUeGhha0dxVWNCYjNGek1WZ1M5akJxcGJZS2FfZDZxTUlGTFdmdy1FYTY3NkJQTHJRSEk2S3JzVC1uNW9HNzlOaFZHejFoQjg0dlJhUg?oc=5",
-      "summary": "Aurangzeb Advances Pakistan’s Economic and G-24 Agenda Through Talks in Washington The Diplomatic Insight",
-      "date": "2026-12-05 06:03 UTC",
-      "category": "Pakistan",
-      "source": "The Diplomatic Insight"
-    },
-    {
-      "title": "Videos show foreign hostages pleading for safe passage after attack on Pakistan’s Reko Diq mine",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQ0ZDemJCNDdYNWFtOGNNaW83VUJ4NXZGeTFvRHNmWWpuT05WZXlVcUdxZmZHVXlFTjJvMXNhVll3WVphZXEzUk42TXNRZUo1c3B5clBGNXF3YVN2YUVKTE5taGhuX0FWYXFxWThGaVluNEFkTDlPTW13TWZrQ0lBcXlJSlg1WEotXzROQ3Z3M1JuZXVYS3FHOHN4cnhPejF1dXlGRTdVNXpSZ2JNQmJVS0dOTGZVdVVVcFpFdUhoaTg4eV8wS285YjJ1b0ZMZXBHTjFRd0k2OWtDZ0prVmhocE9odnhUWXlKTVlSVGFzSFZNNG4zZlB6WHVuVXFDamV00gGGAkFVX3lxTE1nUHlfbmFJX1AxV2hXb2dJbzlKR2F0c0F6ODEtWUNQZmFkTVUyYUFPSjdwSFVzU053UXRkRTFDOEVHb2tweklDV2Z2d2N0V2dkYU1GSVVBdVppejFiQ3dSN2IxN2Vfdmd5bWROanc2OE4tdVA4WmNXZC03UFVwRnRVd1dGVDhpNTVPYVZDUnJfV19PdUc3ME5vbmlDRGxPT0NjM20yLVB6MVlsak1HVm5KektJX1NzM3R1UE1NYnZaOF8xQUthLXBtSmNuWWFpNW1teGNOWmd4SFl6Zmk2YU1FZW5IejdjZTdyT3U3RXJSMV9oeFNOSl9SM0Y1YmQyU0I2cEdnbkE?oc=5",
-      "summary": "Videos show foreign hostages pleading for safe passage after attack on Pakistan’s Reko Diq mine The Times of India",
-      "date": "2026-12-05 06:02 UTC",
-      "category": "Pakistan",
-      "source": "The Times of India"
-    },
-    {
-      "title": "Dar arrives in Qatar for 24th Doha Forum, to present Pakistan’s perspective on regional, global issues",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9mc2Q1V0RHTkV5RTV0WDRQeTJ0bEtzSGZWUWZqc295amhWNmRjWVNjVGhVa1B4UVUxREVIZnBSOGNLT2djRENqNw?oc=5",
-      "summary": "Dar arrives in Qatar for 24th Doha Forum, to present Pakistan’s perspective on regional, global issues Dawn",
-      "date": "2026-12-05 06:02 UTC",
-      "category": "Pakistan",
-      "source": "Dawn"
-    },
-    {
-      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-      "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
-      "date": "2026-12-05 06:02 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Pakistan Partners With UNICEF to Strengthen Children’s Online Safety",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQmJGLVRMdXdCTGlBMV96aEpUdEFQRERLTXV3UzNmYUp5VmlMQlMtSkdGdHg3bkdTNUlaOHJrUlItbmZJQkFVN0xGTzdpQnNhS3ZEbmY4MURRRzZiaTdWOXFlM09UXzZVaFVEWmU1STl1b3V5VFJXR2RHVDN4d2VncEtiVWIzWTU3SU4wa2M0OVlmdWViUHZYc3QwMA?oc=5",
-      "summary": "Pakistan Partners With UNICEF to Strengthen Children’s Online Safety Digital Pakistan",
-      "date": "2026-12-05 06:00 UTC",
-      "category": "Pakistan",
-      "source": "Digital Pakistan"
-    },
-    {
-      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-      "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
-      "date": "2026-12-05 05:25 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn?oc=5",
-      "summary": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17 The Kyiv Independent Russia, failing on the front lines, hits Ukraine’s cities instead The Economist Double Bassist Oleksandr Melnyk Killed in Attack on Ukraine National Opera The Violin Channel In Kyiv’s Cultural Heart, Shattered Windows and Broken Lives The New York Times Russian missile attack kills two, injures at least 11 in Kyiv, off",
-      "date": "2026-12-05 05:18 UTC",
-      "category": "World",
-      "source": "The Kyiv Independent"
-    },
-    {
-      "title": "Barrick (B) Reports Attack at Pakistan’s Reko Diq Copper Mine",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM01kbTZfQlhRU05icWhyV3FCSl9fRl9uZkxZYjNVSWQ0WFN4ekZhSy1pYzdPSE1kRzBqNDBHNGRJN0p2ay1QRGRMM2ZKeVByZS0zSU05MmNLNFZ2aFJvQW9SRkxhc0RqVlNMRkxyMXpwYzFLeldKNFJkUlZuZVF6eVk5Vnp0N25SVzAxLVZRX29mWUFFZVNLdHBJZ2Z0aC1QUUw3cTVuMEhmRUdVZDZJ?oc=5",
-      "summary": "Barrick (B) Reports Attack at Pakistan’s Reko Diq Copper Mine Bloomberg",
-      "date": "2026-12-05 05:06 UTC",
-      "category": "Pakistan",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVTFxeGhXQ01mYUxtSE4tTHV5Q0lSRFNuSURSaUJPSjBGRDg3cldQR3hiNEk0LWFDbXdYQ0dIM0VIYUxSc1BnMFllUFFud2pzYmNybUJXMkN5Q2xrZkxNdkhpY2VTN3dROU56cHUwU1VDUDFka0VIcjNaS2NCWi1JZC1fTkkybVozZVZXOGRzQWt2OG8?oc=5",
-      "summary": "Sudan’s War Looms Over the Race to Lead the United Nations The New York Times Will the UN’s next leader be its last? The Economist Lana Nusseibeh is not the right person to lead the United Nations | Letters The Guardian Will UAE diplomat Lana Nusseibeh, accused of denying war crimes, be UN's next boss? DW.com Sudan her focus, claims UAE’s Nusseibeh, as she remains in UN chief race Al Jazeera",
-      "date": "2026-12-05 05:01 UTC",
-      "category": "World",
-      "source": "The New York Times"
-    },
-    {
-      "title": "As a bleak winter beckons, ingenuity and technology give Ukraine a rare win on the battlefield",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3djWkpSbnNoMGFRcjY2ZVNSVF9RVjNPRXdQMFd0RFBCQ3dXT3Jja2h2ejd0V3Q1c3d0TnZHR3RCWEw1YmpZX2QzZ0dldFdoaG1zQmNyRkRMREU2NmNkazN2aWdOenh5RU9DS3o1N2xiTkYzczhBQzNuUGpfNnB2eEJLQQ?oc=5",
-      "summary": "As a bleak winter beckons, ingenuity and technology give Ukraine a rare win on the battlefield CNN Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan. The New York Times Ukrainians find a formula for advancing in the ‘kill zone’, as more than 2,000 Russian soldiers a day killed in November (Ukraine Battlefield update, Day 1,744) EUobserver Ukrainian military has developed the \"Phalanx\" tactic t",
-      "date": "2026-12-05 05:00 UTC",
-      "category": "World",
-      "source": "CNN"
-    },
-    {
-      "title": "Militants storm Canadian-run gold mine in Pakistan, Australians among hostages",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM24xUll6UVlLS2NjZU5JNlpuR0hLeW9RQWpCNXNsM0hvYWo2eThRc0JleTdGanBZdlZOZ2U4YURNdWFUUGdicWxORnVIOHV3YTAwQjM2Nk9LWjBmSENIazRfelJ6TmQ4MGU5X1k0WEswc3ZHSnhQTWk0c1A3ZGF5TjJyaEZDOU9GNGpiVjhvNWg0OFnSAZMBQVVfeXFMUHZtbFFHYlVKUHdhMWptN0tWX01QcHkzNEZjTXJpY01DdjRHUFg2NGhsZEZkSTh5V08yS191NWc1cnllU1pTaW92YUpMMnNFSnI3azE3TVVJcjRRZmlRU3YtV2RIMER3VkxrWE9sWkQzUVZBbGU3WmtlZEF2NnVUZFVKdXB4WHdJMFBobXlIb0dSMjhj?oc=5",
-      "summary": "Militants storm Canadian-run gold mine in Pakistan, Australians among hostages DW.com",
-      "date": "2026-12-05 04:51 UTC",
-      "category": "Pakistan",
-      "source": "DW.com"
-    },
-    {
-      "title": "At least two Australians among miners taken hostage in Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVl9FRTl1ZGNVbmUybGNDQ0x2V2JDMHJESWxmRUpXeUQwN05nRWNrVEp1ai1uRzczMjV4VHpseTJMRkRRbFBodGlhczA2T1FzOHpfOXYzVFVNSHk3NlZpX0ZNSDd5UDlMeWNxY3ZCSmN4dGpWcVR1ZDRfdmVXa25DMWp4d0NWTm1rNGFFZDVoNDBIcGpFUmZTajduR1BaUGhlbTB4V0VZMmtta3VrUDE1Nnpkcjd5T0hRUTBsQVMtT2s2UDF6SmFaQVgtQ2s4QQ?oc=5",
-      "summary": "At least two Australians among miners taken hostage in Pakistan The Guardian",
-      "date": "2026-12-05 04:28 UTC",
-      "category": "Pakistan",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Militants seize hostages at Barrick Mining's Reko Diq project in Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeXJiQUVtSEFqcnJreWVEWVNKMkNDZTFTUDhMV041dXBfYVl0U2xhbDJiYzFlTFc2MDBXdGtYMTBEM0FtaUY1VmktMnlXZ0w0Znh2S0t2QUs3WWYtMFAzMWxDblFJMlFqb1lELUJmWjVFeElCNnFsekVRRjduMXRqc1gybjV4LXlTQ0FJSGZkcEk?oc=5",
-      "summary": "Militants seize hostages at Barrick Mining's Reko Diq project in Pakistan MiningMX",
-      "date": "2026-12-05 04:21 UTC",
-      "category": "Pakistan",
-      "source": "MiningMX"
-    },
-    {
-      "title": "Terrorists attack Barrick gold mine in Pakistan, take foreign hostages",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMHUtQmt2aEZsQllGdjR0ZDU2Q3NHWW5IMThYRWVXOFpPd2lWVUtLempnT01XTmV5ZWpRY0VwRzZlTC1wLS1FSXdKSC1jM3dGU2tFdENUdTZOeTB4Qlpuc2czREVjamNhMzZSb3dkRTBNZ0lnMWNYUkk0QzZyU001WU1WYlZ1b2ZQbU1jdWxmaEZ6cGYwUmlLaERsSElWNHptdlhEeUVKSU9xQ0htRWfSAVZBVV95cUxNc2FpUDR2aldacTlXQ3FISDRfSkwwVzUtMHBCYnJ4cHJxYzZnVTg4Tmx3UjZlU0pOb3l5UUlrSEVfZXh1enRVWXA5WFpKX2Q0N3M4RXQ2QQ?oc=5",
-      "summary": "Terrorists attack Barrick gold mine in Pakistan, take foreign hostages Business Recorder",
-      "date": "2026-12-05 04:07 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "Hillary Clinton Says Biden Rejected Huang’s China Chip Request. Then Trump ‘Comes In.’",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOczZySElTUWdXbTVmSzhZVmd6ZWhBYUtMazhTOWE4OFVzN3Z4QXNDM2ZnU1F5TkZMQXlsbG9sOTRmcWVvSVJWWmM3UGJDVnhmTkUxYTNSUXpRQXpkc2o5ZkVYVTNORzlmbnpoMEI1bzdTa0hGLTFGS3l4WEQ5eG5nQ2xIRjAwZUdCZEdEenhxc0RqZjZwbVhkMFVtTmpaSWZ2R0dr0gGoAUFVX3lxTE9zMWM3bHBvbnhKcF9LSThHUkJJYURKOFg0V09Qa1lTekMtS3pucVVMWXcxUVl6elZDNHRVUXM0WFIxdk1lTW9SUlppV1RzQkwwd3NySXZzZ28wTHVQUEJvM3BVN0RPWU5oMFlKMWowbndmN0NnS2FYeEptbFNXUVZTX1RQZ2FKT3ZHRUw2VTh4S0FhNmxCOG1IMEIxd0VDajhCcWJ5LTdyTg?oc=5",
-      "summary": "Hillary Clinton Says Biden Rejected Huang’s China Chip Request. Then Trump ‘Comes In.’ HuffPost",
-      "date": "2026-12-05 04:07 UTC",
-      "category": "World",
-      "source": "HuffPost"
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "date": "2026-12-05 03:48 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-      "date": "2026-12-05 03:44 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Pakistan says 5 killed as militants attack gold mine in southwest, seize foreign hostages",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS0ZWdUlreW9SUFV2Ymh5dWVRNDFDeFZkQ3dvUlc0Ul9mVTRNcHoyRkNBTHhzTzJFYkg3VFJfZVZNVFl0OTBtYzJheW9COHZuaGVjbnZrVFFDWUVCX1ZHRWZPN0FzanNBb1FTeVA2WWhzb1pZcl80VHNjb2NZWTAyYmF5SEdadDEzSWZHUUh5ZWNaUHNBUHJ0NTNTaUcxQjNJeVJHLW9mdGZEbmhCdnVqM29sMUR0S0JXNTVJZEtmVDZ1YTlVbGttag?oc=5",
-      "summary": "Pakistan says 5 killed as militants attack gold mine in southwest, seize foreign hostages Arab News PK Militants attack Barrick gold mine in southwest Pakistan, take foreign hostages Arab News PK Terrorists attack Reko Diq camp, take foreign nationals, citizens hostage, CM Bugti says The Express Tribune",
-      "date": "2026-12-05 03:41 UTC",
-      "category": "Pakistan",
-      "source": "Arab News PK"
-    },
-    {
-      "title": "Pakistan mine attack: Australians among hostages at Balochistan's major copper-gold project",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRTRlN0lHQXhyZHNKX3pfUUEyQWtXdk16aUVZYzVSTVJ1c3lPMzZVd0hZaENELWQyUy1mX21sX1ZVRDJGQWtaTW5VZVVxeUZGeW55Z0VhYzMzR1REaHR3SGx4czdDOGRqaGdlWW0wdXhfazhMeDQ5SHRfX0h1bEJScjM2Y1gteXpTN1dib3RSd2t5RUpIcTlWUXBSMVFpb01yME4yNXY3SGpnNFVXMkFFUkg2UTdmeFNwZXfSAc8BQVVfeXFMUE4xOFBWR2w1SE5qUHpEMDdhY2wyVmRtcFZKLWI5b3NfRFlEbTZFU3dFbnBfelowTGFTRW54RTNPV3lNSWpiM3Z0ZW9GQlc4N3htLUhPWndZQWZWSmFxUUUxRmNhbDNyQ3pfYXhPekExM2E5d0Q4MTlOZ3IzcVpaYVRDcWt5empnaFhEMnJ2d1JqYVFoczJBVXNBWklNVTlzOGRyc0xxRlAyWG01WEEtQW5yd3A5ZnBsV01OSWMyamYwUzAtYzNjOW5LZUNZSC1r?oc=5",
-      "summary": "Pakistan mine attack: Australians among hostages at Balochistan's major copper-gold project Gulf News",
-      "date": "2026-12-05 03:32 UTC",
-      "category": "Pakistan",
-      "source": "Gulf News"
-    },
-    {
-      "title": "A video of a drone bombing offers a glimpse into modern criminal warfare in Mexico",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRXVQNEJwOXZITDE0V0FZdlFENjdnd3BrY0YyNkdOeGtvbVl2VjIxMzNyTFNBY1JjVjF0bDN4U1pvb1ZMYlF1SUZrd0RaeFdBTDBwZXcwYlkxTTRvM3RiZm5TNm45OXVKZjhsSjdNU2dyZEVGUjlyLVVueXBFYUxDUV93TG1JR0pPVDRuc0dVQ285TTVxam5CcmVxdkJwVC1tOEtvcGdlNEE?oc=5",
-      "summary": "A video of a drone bombing offers a glimpse into modern criminal warfare in Mexico AP News See more headlines & perspectives on Google News",
-      "date": "2026-12-05 02:55 UTC",
-      "category": "World",
-      "source": "AP News"
-    },
-    {
-      "title": "Philippine vice president testifies in her impeachment trial on charge of having unexplained wealth",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPczdMQ3g3Yk56NGVxSGZjd0NwaDhTZ2hoamZocUdYSVRVR09sX0c2cVMyeGRvRV93WUZJNm56RmpIRTZ1N2k4eHdNd2NwV0NzN3JTM252NVhhVGJoNE43YlpaZWt5RjE4ZllUVEdmbUhCRXFXSkJKeVhia0d0a1FjZ2hobnowRVVfR1pnR3oxN0tUc3BPMzFVNFVsLXZRN3NMZWVDQnNPYkJrQjlMTDRLT0xENVh0dDdk?oc=5",
-      "summary": "Philippine vice president testifies in her impeachment trial on charge of having unexplained wealth AP News Philippines' Duterte takes the stand in 'politicised' impeachment trial Reuters Diokno: No docs to back VP Duterte’s explanations for bank accounts Inquirer.net ‘I did not disobey the Constitution’ Philstar.com What the law says about spousal finances and SALN amendments Rappler",
-      "date": "2026-12-05 02:38 UTC",
-      "category": "World",
-      "source": "AP News"
-    },
-    {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "date": "2026-12-05 02:34 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Chained monkeys filmed picking coconuts prompts calls for Thai canned milk ban",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOGZiVGVja1p0Nm4zanNWUlItdUw5SV9kNUpkOE5peTRtenNfb2JEeDZWREFOX2NiblVpZWdKcWlFLTlENnVYUlozaDNXTU5iRS1lMmdIRm5UcGpvM3d0M2RqVldXTFZHTllXTHd4YlZROHotcjJRdGtwV3RrTG81S1MzU3Jtd0JFOXhUWXZKekZQTXRMY1U0Y01WZGZvdXZEdWVDcA?oc=5",
-      "summary": "Chained monkeys filmed picking coconuts prompts calls for Thai canned milk ban The Guardian Chained monkeys used to harvest coconuts in Thailand The Telegraph PETA demands a ban on Thai coconut milk over monkey labour Around Prague Chained Monkeys forced to pick coconuts for supermarket products, animal cruelty EXPOSED Geo News The monkeys paying the price for Thailand's coconuts Channel 4 News | Substack",
-      "date": "2026-12-05 02:30 UTC",
-      "category": "World",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Pakistan app SheDrives offers women, transgender community safer rides",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObFRJYzNINGU2cjJsMjl5bHJuRWN4Xy1JRTY5aGt6N21HVzcyek5CblVRX1dUM3Jjenc3emM4ZDZRdHNfeFBUakQ0UHlaTU1OOUpXQV9IY0M0TGhyLWhTSWdMVEp0eU96SmRhUFVuLW5rd2hMWFZMSUY4Tno2dlB6RksxTU1LTWNURnVCSjgyWE9qVEV6dUFNNUtJZy1jOGd6TlRWYjh3N0l5cFVhVFpsM1ZsRTdfSjBHcXA1TGdBeW8wZ2V4MWfSAcYBQVVfeXFMUHhnRmlfSVY5ZmJqTXNQbFdRY2FTQ1Raa0NKQk5aX20zX2RObVNxZ05OV3lRS1VOcGhQZFk4X1pQUjhCeTZRVzVlUHdWbzBMMVpiODlLNzZqNV9ldFFNd1prVFVRdnJ2TGhhZkZsdjJkRDhPY1ZTeVVldmJsN1BJWkFQQWthTVNrRm85OU9CWWRPVklWNVByVEhTbHl3eUxPQTF3ZXVEUjZzVWJwa19fdGJwT3lhNjlESG1LSFJJdU1EVlZLT0N3?oc=5",
-      "summary": "Pakistan app SheDrives offers women, transgender community safer rides South China Morning Post",
-      "date": "2026-12-05 02:22 UTC",
-      "category": "Pakistan",
-      "source": "South China Morning Post"
-    },
-    {
-      "title": "Iranian president says Iran open to U.S. dialogue as Pakistan offers to mediate",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQS29jR2prNzRwMmtRNlhPWjBtemVkY2xqUTk0SUs4TXRxbEh6Z0lTMWNoSkEwLU0wV2x5cUUtdHkwdnU0M21HOGkxbXF2SnBrVnQ5RDNKYU1zYkVQZ0N4RFpuQXc1eWdZRmdKdERuRjctQ0JCdndzTGt1X09YTlRwUXNWcFR0ZkdpX2RyaWdZUU9PQ0hWcy1wOXZnc2p6V3VFcjZHX3NZbE5RTDg0aHlIenF4V2VzclhLdmhWdWpsb3ZHZHRhOXFLaW5qdWt1UlZ3RHJIeDRTdzRtRlA3UjZQYktjQkJ0bzhKVnRtLXNwaGF4OUlpbmhvUnd4Q3BHekNjM3pFUUlkT2pBNFZWUXRnV1F4M0YxZXpsWEdKQw?oc=5",
-      "summary": "Iranian president says Iran open to U.S. dialogue as Pakistan offers to mediate Haaretz",
-      "date": "2026-12-05 02:21 UTC",
-      "category": "Pakistan",
-      "source": "Haaretz"
-    },
-    {
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-      "date": "2026-12-05 02:08 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Pakistan walks tightrope over Saudi deployment",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON3RURVFzeWlGLXMzQ1RLR0wtQUhjeGNZd0lLelpJYWlhZEMtTWw1ZmxnUVl0UEI1a3NvaTFqQlJaMXRmWmJoZGRFWGw1bXF5aWctR0l0MjhJV1F3bUhLa0Zyak5SWE9OVWRQT2NoQ2pYVEpSZGNrTTIyQ05wbkh3Q0RTWk95TmpsbWRR0gGTAUFVX3lxTE4zRTFDRGs0emo0QjNJelJlek5nakxjUWhTYUt0OHFMdW5RX2Z4dzVIMXBCS2dMYndyVmVQQnF3X05fNU5SMnNPRExxTW8xUjluR2FILUpnSVRPbjduemRjU2dnbmRoU0Z1elhoeXFsQW9JNmJFYUxUNDVxQ05EY1JZYW0ydkxqZDUzcElBZ0JkUUQwUQ?oc=5",
-      "summary": "Pakistan walks tightrope over Saudi deployment The Express Tribune",
-      "date": "2026-12-05 02:07 UTC",
-      "category": "Pakistan",
-      "source": "The Express Tribune"
-    },
-    {
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-      "date": "2026-12-05 02:00 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Militants attack Barrick Mining’s Reko Diq project in Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeVNNNXFrSEV3ZGlIWk5LUG9pWEZpZllkMFU1Um0xVlVXVFhJV0d2SlpHUVhTZDUzaFVSQ0x2cUh2UUx5dllqeDljRmpBaTlITHk1WTB6anFHSERqZkx5ckU2RDFEVDBqSU9URW1lMUVRUXdBSG1EenI1WHBZOTFndzh3UlE3YnA3R1AzZmhB?oc=5",
-      "summary": "Militants attack Barrick Mining’s Reko Diq project in Pakistan Mining.com",
-      "date": "2026-12-05 01:54 UTC",
-      "category": "Pakistan",
-      "source": "Mining.com"
-    },
-    {
-      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
-      "date": "2026-12-05 01:42 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-      "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
-      "date": "2026-12-05 01:32 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-      "date": "2026-12-05 01:32 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Shipwreck off Cuba's north coast kicks off 'treasure' hunt",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2I3cl9ERWNDMG00MGR5SDZZa3JpLU8wXzk4Z29DcGNyNUVSQXRnQS1CcWl1WGhmQlh5Y0RORlNyMkU2WVFDM0VnZ3A2Z3MwMzByVUx0Yk1MVVF3c2syYzY3YTYzc25tbmNFdnJXSGkzT1JtVGJ5a3hJV1Q4eDhYeEtFQy05N2s5SnNaZWp5M3JUZ2xCUEpWaGJEN1BLTWFCdkZqVEEtNDMxdw?oc=5",
-      "summary": "Shipwreck off Cuba's north coast kicks off 'treasure' hunt Reuters Thousands flock to Cuban beach in search of shipwreck’s washed-up goods The Guardian Cubans Scour Beaches After Containership Sinks The Maritime Executive Cubans scavenge goods from a sunken cargo ship and other top photos from Latin America and the Caribbean Norwalk Hour Cubans collect food and goods from sunken cargo ship upi",
-      "date": "2026-12-05 01:12 UTC",
-      "category": "World",
-      "source": "Reuters"
-    },
-    {
-      "title": "FAO adds Pakistan to its ‘Global Emergency and Resilience Appeal’",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Rb0dQQzhJd0N3eDBTRUFqcllNNlB1d0ZqM2x4OVZpT3hOMWNWckpnTm9OS3V3MDJkLWtqdzV0TUZ3UXpvektNYw?oc=5",
-      "summary": "FAO adds Pakistan to its ‘Global Emergency and Resilience Appeal’ Dawn",
-      "date": "2026-12-05 00:20 UTC",
-      "category": "Pakistan",
-      "source": "Dawn"
     }
   ]
 }
