@@ -1,40 +1,536 @@
 {
-  "updated": "2026-12-26T05:56:14+00:00",
+  "updated": "2026-12-26T13:07:55+00:00",
   "articles": [
     {
-      "title": "Inside the closure of Al Jazeera's Pakistan bureau",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQjYwd3VJR2JsNkR6Q0ZvVHE4NUZTZjRGcE0yLVNBeVpScTU5Rjd0T1FvX3p3ZS1xbE4yY3RlbEZtRGNacU9JUzIzSTdiT2tYRkp0eFdBdmxoelVrRTNUZ1JZbU5qbkZ3RU9wNFY3ZGlneUtfOUt0bElzWmhNNjFCUFdFMVdsTmVsNEdPb19B?oc=5",
-      "summary": "Inside the closure of Al Jazeera's Pakistan bureau Journalism Pakistan",
-      "date": "2026-12-26 05:52 UTC",
-      "category": "Pakistan",
-      "source": "Journalism Pakistan"
-    },
-    {
-      "title": "Pakistan’s media clampdown deepens as Al Jazeera’s Islamabad bureau is shut",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaFlCVUVrR2tHSjBWSUl2emtObzRudHZ0c2NvRjBfTFRFYnhpMHpGT0p6NW9wdVVsdTBxVmpjWkJxbVVIWEc2X1FvbGl5Uy1RVUVFWnZ1akpsc0F0eDJ5UVo3MEJMc0VuSWktZFBaenlfYkQ0V1lhSlpJXzNvZldCVTBuOERvc3NpdXljMWo2aVVVbkE5TGRGMXJ3WVlRX0hPUGJkYkRQQ2w4T01WU3pPWF9qY1hxQdIBuwFBVV95cUxQRHBlTHhRTVM5cHlYQk1ZZElveEJta1ZhUVptWm5USmdOdGhZaTZCQldBY09kVnJDWmpiamlxTTBvZHE2RkRtR05IdUMydWNCRmFnd1ZEMTYybnR0dTJ1R3JPUEt4dk16UjBRREtVYXlTNVhSZC1OZ3VkVnRPMGxKRTI4eVNxalptcEZLaXhfekYtcEdVUERGY0hkMnRMek0zbXphalpKd2MyWTlUS1d5NkkxUmRCbHEtdHZ3?oc=5",
-      "summary": "Pakistan’s media clampdown deepens as Al Jazeera’s Islamabad bureau is shut Madhyamam",
-      "date": "2026-12-26 05:51 UTC",
-      "category": "Pakistan",
-      "source": "Madhyamam"
-    },
-    {
-      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "date": "2026-12-26 05:23 UTC",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "date": "2026-12-26 13:05 UTC",
       "category": "World",
       "source": "BBC News"
     },
     {
-      "title": "Pakistan hopes new year will bring breakthrough on Gulf ceasefire",
+      "title": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTEF4RzVQLTdTVFR3aWVKQzJEb1FoN0NOVHYyNDlmRkphOWVma1kyd3p0cUZuUzJWN0NJUE5sVFJENlZMRUUyUnczMGkzeWlBREtqSkVrazBGYTdYRE4zREhGTG9aT1lYbmpocmpMeEZHbGd6ejRmX0p4ejlSOEMta2JSMHRIc25DRG9GMHliS1l3eGlQNHhYNTZTSi1TblNkM3RhS3kyb0tPQ2FRQURWMkZVRnVoM0lobi1qLVV4RVJMU2pIZGJzejBjVTBINGV0WldzQXF3dw?oc=5",
+      "summary": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage The Guardian",
+      "date": "2026-12-26 12:58 UTC",
+      "category": "Pakistan",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Gold price falls by Rs1,000 per tola to Rs386,136 in Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZFRtSExuUUxnZVVIQ09ibm95TUtQVDVzMnV0TFBZNmJGaDhTNTVaelRqSHNxQmZFNnMtcjVndVZPZHY0dWZLU2VXWHRSQkxzNGxpeXRYdWRFRU9FckE4cmJyeF9BdTFMYURIaUtnVmpHQ0tGVzRicndOeXM1Q3hWZDNxOFdWRnBqNkZTMWpodmVTZElM?oc=5",
+      "summary": "Gold price falls by Rs1,000 per tola to Rs386,136 in Pakistan The Nation (Pakistan )",
+      "date": "2026-12-26 12:49 UTC",
+      "category": "Pakistan",
+      "source": "The Nation (Pakistan )"
+    },
+    {
+      "title": "Pakistan closes Al Jazeera's Islamabad bureau after row over Reko Diq attack coverage",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVHNYbks4azRZR0NCT1FjNHB1eGdlMzJqeHFyY014ZlBFeUI3dk5jVE1hTEd0ZlRfX0s4RTJ5QXpZUWZGaUx5ZFRkVTFQazFwek1ZS1NtbFV5VFMxdDZUUmxxYW13a2M2bnhkYkI4YkdzYnJoNkxCSjdqcUxoeHkzdFE0QjBRUWRRRm1aZXlibzFEQ0doalg3WDdB?oc=5",
+      "summary": "Pakistan closes Al Jazeera's Islamabad bureau after row over Reko Diq attack coverage Yahoo",
+      "date": "2026-12-26 12:36 UTC",
+      "category": "Pakistan",
+      "source": "Yahoo"
+    },
+    {
+      "title": "Pakistan's Biggest Economic Deficit Is Investment In Its People",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObUw2ZjNjY2p6YngxV21qZC13WXBSRGo3WjdNTzVTQkFsUlF1aDRzLUpOdDRTSS0yQzNRNTNsaTVjV3dhck4yLUdMMzBSQU5mM0tZZkVaQm5lbkRXc1VJRXFqVlRITkx0WGlMc000WmRqRGdPNDJEQTlQNFd2RWdObGxqV3dVRzVDeEk0QnF2ZmZVWm9ISTV0Uk9XNGI?oc=5",
+      "summary": "Pakistan's Biggest Economic Deficit Is Investment In Its People The Friday Times",
+      "date": "2026-12-26 12:35 UTC",
+      "category": "Pakistan",
+      "source": "The Friday Times"
+    },
+    {
+      "title": "Why did Pakistan shut down Al Jazeera's Islamabad bureau? Officials cite lapsed permits after a coverage row",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNU4wRGdCemoxZndxZnprRDk5UDNJTEVncldYeWpHNVBUdHE2RWRDVjRobWwxTUZhbFh2MDdIbVRBWXZmbzRFbVFSaldpa3NzN2NTbnRoNzdHVFNUdEh4bXctU3A5QkpSWXpJMFVRLXJWeUFOMzJsUnJnVGF0WS1HME9ZUkRpWWZHTllJWGltVWJnTmtNcjl5dmNlWnZHRmw3Ri1kTnRDWHFqeFBtQm5pY2tha28zQlphUUE?oc=5",
+      "summary": "Why did Pakistan shut down Al Jazeera's Islamabad bureau? Officials cite lapsed permits after a coverage row Nacionale",
+      "date": "2026-12-26 12:28 UTC",
+      "category": "Pakistan",
+      "source": "Nacionale"
+    },
+    {
+      "title": "Key Pakistan Market Stats and Economic Indicators",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2pWVXR3cUJoQXJBeVZ5UEdVbm85eXVtbzZLdW1UZjhrVXVtNmN2dTVFbkVSbXpWSG10TDhOaks2Wko2T2JMY1JMYlJ5a3VGNFBYSHRPXzJ2bHJ4ZFBUTmxaT0I2cXRjbkVsTkNDRTZPSTVvZzBQQVlMY1pMdXFLWG1GLTNyNmlN?oc=5",
+      "summary": "Key Pakistan Market Stats and Economic Indicators Mettis Global",
+      "date": "2026-12-26 12:27 UTC",
+      "category": "Pakistan",
+      "source": "Mettis Global"
+    },
+    {
+      "title": "Indian Chemical imports worth $3.36 million allegedly enter Pakistan through Thailand despite trade ban",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ0JQTGZya1pfUFFRUnFOWHR6bXJtdUNwaFd3TF9EdC1XdllOc09uSDluWkRLeVp2eTZOc0M4elB2bjcxenR2aFdFS2RKV0JsZ2U3Q09Xak1ubHNTbTIxWWhoYXdOanNFMzQ4cVI2eEVDenJkZlI1M3JwVENLUzRURl9vcW54aUlZaDRkNlhUNEJnbWhxWGljQWhfMGdPNEhrbXAzUzN1bVpUS1d2VFVKMDNoeFE2NlNFaDgyZ2gwU1ZyX1M2alFkaXgtR216R1hh?oc=5",
+      "summary": "Indian Chemical imports worth $3.36 million allegedly enter Pakistan through Thailand despite trade ban | Associated Press Of Pakistan",
+      "date": "2026-12-26 12:23 UTC",
+      "category": "Pakistan",
+      "source": "| Associated Press Of Pakistan"
+    },
+    {
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "date": "2026-12-26 12:10 UTC",
+      "category": "World",
+      "source": "BBC News"
+    },
+    {
+      "title": "'Pakistan Super League's overseas splurge driven by market reality'",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMmVHQkNGY1pUaHRwS3FJOFlqaWNRdlNfaGpWYkZmUVdaVGdOaktFeXhTT3RVTGR0SGxaa0F3VElEbmxheGl3RlZJbWMxbGxTeTJKdXZ1bUFMNkVUcUprTjhSOFlpbkQwVnVYbWh5M055b1VfbzVIdUhhbWRtbXJSMVlpOXlMWVFWNnhVSk1rcmhueU1fSHhfMEJoOTJBYktpb2pUN3VycC16TGV4LXpaRUZzbzltQTJhdXh4R2s5S01vMVZDeWE2UFE4dUZKNWhsNmNiaHVnMERlMzDSAd4BQVVfeXFMTTRwN1J3U012cmhLOEFYVVhpNjR2ekdtY2RLT2VqQkxiZmpJZmVraVpHTUZySm5LeUhjU2pfM2REbDB5bUVtUTFuQnRmYUlPRDlyVThVbWdpNmh3Z040ekZhdFdHXzlYRm5yTlBDWW1tOWh1MXpoN2o1NGFFRlFEMU1HMThUU29mUHdydGpvZW5UVTFUWVMtUkdQTlhwSXZQaVNPbTc4WnQ2ZlByNVRHWEZJVnJqRElFZ2FRYkh5WXE3TjNLcVQyRkVraTQwZ2JWSnBxQ3Bvc3h4Y0VyOFlR?oc=5",
+      "summary": "'Pakistan Super League's overseas splurge driven by market reality' Rediff.com",
+      "date": "2026-12-26 12:07 UTC",
+      "category": "Pakistan",
+      "source": "Rediff.com"
+    },
+    {
+      "title": "Karachi port berths its largest-draft vessel in ‘milestone’ for Pakistan maritime sector",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaWVZcFE0ZXEzOUtncTRZUkNFeWhieHNaVVZ3ajFjb2trMDdvNEJkMzdEMlNwNXhyZlV2UEc3bzdlWkh3ZmcwSTRBWGcybEE1YVdCbkZCTm9BOG90R1ZhdlpGUmZabW04LXVndTRQOEd4Vm0xdDE2QVh4ZlBwRGRhUDZ6RkNLcVZkLTJhZ0M2WHZ1RUc5bEZDVWxfTDF6cjFfLUVzSkk2RjN0c1ltWUU0U0JNcTA2LXU1cF9ma3ZmUlpBNUxSbUE?oc=5",
+      "summary": "Karachi port berths its largest-draft vessel in ‘milestone’ for Pakistan maritime sector Arab News PK",
+      "date": "2026-12-26 12:03 UTC",
+      "category": "Pakistan",
+      "source": "Arab News PK"
+    },
+    {
+      "title": "Pakistan seeks 400 experts per university for QS",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV0o1UWRacFpWcG93X2ZBTXREQUQ5dkhNOEc2M1RfNWJIdWdoNElOZmNBMHlxMkNPNEVZbngxLTBQWWZmdmF0M3RobTdTeWZnRURjdW9GZjZEekRnazVCOHdLcHpNd0EwcnYzZ09NX3BBbGJ1cEJ1QTFOU2lDbngxaFpnZFZ2cG8?oc=5",
+      "summary": "Pakistan seeks 400 experts per university for QS CASRAI",
+      "date": "2026-12-26 12:02 UTC",
+      "category": "Pakistan",
+      "source": "CASRAI"
+    },
+    {
+      "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+      "summary": "Russia attacks Kyiv after Christmas ceasefire, one person killed Reuters Russia Hammers Kyiv After Christmas Cease-Fire Ends The New York Times Russian strikes leave large swathes of Kyiv without water and power as Christmas truce ends CNN Russia hits Kyiv after Christmas truce ends as Finland probes suspected Russian airspace breach WRAL Russian strikes pummel Ukraine as Christmas ceasefire expires NBC News",
+      "date": "2026-12-26 12:02 UTC",
+      "category": "World",
+      "source": "Reuters"
+    },
+    {
+      "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaTgxWHhjbXBMWHlYM1ZUd21fT3RBZWVoeFdrWXB0Vm82cHVreXluT0puODJkMUdZTFVBMUIwbTVsc1dPTGNCSHNOZTJFWlZPQV9FRVhRVTNsTHlwUE5oY1ZRV2hDLWpOQ0tlZXZZU2Qwc1FhVDBTWUhUaUc0bmpMd3JvUHBkcE5NQkpKNWZkZzM1R3ZIa1E?oc=5",
+      "summary": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel The New York Times Over 130 former lawmakers, including 2 ex-PMs, condemn anti-Arab ‘violence and pogroms’ The Times of Israel Police to send 2,000 officers, some 250 undercover, to right-wing protest in Tel Aviv - report The Jerusalem Post Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuter",
+      "date": "2026-12-26 11:49 UTC",
+      "category": "World",
+      "source": "The New York Times"
+    },
+    {
+      "title": "Pakistan shuts down Al Jazeera over mine attack coverage",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRlZ1QWhfRXN6XzlZVktjQVdldEZ2amZmRnFpWFppcXdkWUdoOGYxNUZ6anJsUUgtS2JwbFJtd2FYYXdJRG1udkpPcFFYX0gwVzNscU5ESXVMdjA4dTRBSURXby1ybnZ5dXh0akl0TE1Ebi1SYW02cEhNdU5qWWF6el9MSjEyY1FOeHpnWElTb0c5V1RmRlpiYU5oZVdRaDA?oc=5",
+      "summary": "Pakistan shuts down Al Jazeera over mine attack coverage Bangkok Post",
+      "date": "2026-12-26 11:40 UTC",
+      "category": "Pakistan",
+      "source": "Bangkok Post"
+    },
+    {
+      "title": "Inside the closure of Al Jazeera's Pakistan bureau",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQjYwd3VJR2JsNkR6Q0ZvVHE4NUZTZjRGcE0yLVNBeVpScTU5Rjd0T1FvX3p3ZS1xbE4yY3RlbEZtRGNacU9JUzIzSTdiT2tYRkp0eFdBdmxoelVrRTNUZ1JZbU5qbkZ3RU9wNFY3ZGlneUtfOUt0bElzWmhNNjFCUFdFMVdsTmVsNEdPb19B?oc=5",
+      "summary": "Inside the closure of Al Jazeera's Pakistan bureau Journalism Pakistan",
+      "date": "2026-12-26 11:37 UTC",
+      "category": "Pakistan",
+      "source": "Journalism Pakistan"
+    },
+    {
+      "title": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWlpPY2NjTjI1OXlKR0Rack5HWmVaUVhIajhkNWNabkQ1Ull3dmdQUnFFZTI3SHQxanExZ3dqaVR1amo3WkhDcWVUM0NVbGYtTEwwT19zWlF0TU9PNGpGYm01T2x3SHlsX29vUmcydnlUSW1KQjZuZEpqVDFUX2daRmV1NHRCNjhxQk5VZk9QcVQyTV9KYzFGcUFRbzJhWVNmS0NOaFJ3WEFBNUVpcVNrZ25hbUVfTlBDaGNuQ3k0dER3cDltbWZCT2FDMUxCZTg?oc=5",
+      "summary": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage Reuters",
+      "date": "2026-12-26 11:28 UTC",
+      "category": "Pakistan",
+      "source": "Reuters"
+    },
+    {
+      "title": "Pakistan Has Crop Policies. Does It Have An Agricultural Policy?",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHRZOUxzeHlhNlg3M3NpZXJPdzZiVjF4Wk5zUFZsZ24zeWljczZLMU1UWWstODdHeEVsbk9iUjF1ZEVja2ZXS3JIWDU5enU5VUhtQ2hHanVJbWhQZVU1RkU3NnU2WDNGTzlkVGxUbDFma3NjejEzTDhIWndMZDdjaTZ1NTZEM0FoWklvdVBn?oc=5",
+      "summary": "Pakistan Has Crop Policies. Does It Have An Agricultural Policy? The Friday Times",
+      "date": "2026-12-26 11:28 UTC",
+      "category": "Pakistan",
+      "source": "The Friday Times"
+    },
+    {
+      "title": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWU9SdHllR2gzYkMzNEVLeWRHWklLSUtObmNvWWFxZC1VLS1xR3g3Ull4dWlzSXZWMVZ0eGlndUNkMlpaLW5pNnBKdDBGOUZ6QnR0ZUdjazR5RS1QRkVKNDZwZGg2ZUt0SFdScUZWS0pJT1M3LWJRZWN3eUJZNTFvVHZYNmRCZkpVNUxIdXRXVkFENUhjR3ZlRnNaM1pnUUZOYS01OXFNcnRxUXk5dUJKczRVREZsbE95Z0ZCREF1VTJ1SW5PaDVLbnhtSWVnTHNuQ2REMzVR?oc=5",
+      "summary": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage Internazionale",
+      "date": "2026-12-26 11:27 UTC",
+      "category": "Pakistan",
+      "source": "Internazionale"
+    },
+    {
+      "title": "Pakistan shuts Al Jazeera’s Islamabad bureau after row over Balochistan attack coverage",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORE5rSkxtZUx6Z2syUzJEaDRHWTc2WURkV2hqUWc1QkFsajFiMFhsQkFYcUU0MDdDOFF0X0pWbUVXX2NPZ0x0Rjl1XzBGZThWcDZEN2dIYUhwTFY5a0hQSkFPVW5OVjh0cmROYWxnTzhKODlrTDRJT05lR1NfaTBuMjA0Y3lXcEpMLVNtNkRQWndVSzFrT3pzLTNyZWphR2c2NUxuby1pWDNHXzdRUms1ckpzbFdGdnB2QWJBd3lB0gHDAUFVX3lxTE1aakdodExBRGtPaUdwTDNiNDRiQjB1UVNSamdfaTM2REJjVkxwN2tfLW84S0tDZ3N3WmJkbno1MXVZcnBLdWV6SUxmeFplbFlFVWpBYTQ2dGZkY1ZYLTM3V3VROVpSZ0ZkanlQWnVMN2owMHpvSDhTREJaZGU2T3BsOE9YdUhTenJWNUJZV0lTVlZJcktnZHI5d0RQNGZmVlpOOUNhRlY5VXZ1bnc5eEI1Rmo0d2s5cW42M0U5djhfY3Zlbw?oc=5",
+      "summary": "Pakistan shuts Al Jazeera’s Islamabad bureau after row over Balochistan attack coverage ThePrint",
+      "date": "2026-12-26 11:26 UTC",
+      "category": "Pakistan",
+      "source": "ThePrint"
+    },
+    {
+      "title": "Pakistan begin Davis Cup preparations",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoSWJUWVZmYmRuejl4MmxqUWVTREdhemJvaV81US1rRmJoTkdPM0xCbjExTG9WQ0dDY0I1RjN1UFN0WnZzaHcybUFzWHMweDJfMURVaEZOd1NaRHdSaGVCUFY5V1p2OXZqWXZoN202QmpYc3FzSUNvX2h5c3hFY2_SAZIBQVVfeXFMUGJ0YzJrXzVqenN6bGluOTRObUFRYnVBQzdtRl9ySGZOd1JhNXByVmZBS1djSUtqeXdpRUk4MkNKc2hjMFVZa0llVU9HWU4tSGZoWTg4MUVfZnVRQlRXQlpub19uT0JsOC1sR3dkNmczSUthMXEtcnduN0NMaXg1cm9KalcxSkFfWlI2b2JZMTVDNkE?oc=5",
+      "summary": "Pakistan begin Davis Cup preparations The Express Tribune",
+      "date": "2026-12-26 11:21 UTC",
+      "category": "Pakistan",
+      "source": "The Express Tribune"
+    },
+    {
+      "title": "Sealed Doors in Islamabad: Pakistan’s Move Against Al Jazeera ‎",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcU03MGRjeEZLWWZDOWNfUmVhb09XV2V3R09UWmY5a0pUWjZrckVKNGJtUUFURG9mS2ZrVUJERFNDSldTTDJYQUpDeW8yWDNCMjI4NENOUzZ0bGdxNW5pR1VkcWNjakY4dEZtT09uWHJCbFlmMmJfbTFfNW1raUpKVVNGVmE2MnpLbFZmZk0ycmc4X09XWXBpbTln0gGYAUFVX3lxTE5pY1Qwbk85cGVSNUdHYkxZaGQ0MFFZMmNIZGpMa0s5VlN4cDZVQy1tVUI4X21RTmtWU2huWk9UMU11M2lsYW9tbUhKTHdzUlFMU0dGMjBRakZkbE1WOEJSenR4YXR5ek9xdlhETGRkVzNJSEtScFQ0SWpqNzIyT1RJd0dhSlNtaEhQTElCeDNVcXdzemxqa05a?oc=5",
+      "summary": "Sealed Doors in Islamabad: Pakistan’s Move Against Al Jazeera ‎ Modern Ghana",
+      "date": "2026-12-26 11:13 UTC",
+      "category": "Pakistan",
+      "source": "Modern Ghana"
+    },
+    {
+      "title": "Khyber News taken off air on multiple cable networks",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc3c3VEVQakxlNU85X2xiSGlLMlRCSkQ3VzRGUGttQlpJU21wTjNCSE5FdmpjaTMySXFQcXZXWXhTbTIxUHVOR2hLd2hZRTQ0d29FVnV5QTg4ZV9uemJ3QjhuVi1BY2tRQUE4a1JYaUxOTXdFVWl5azNVZHFhZWQ2X2dlYjNMWnpPNUItREVDdjk?oc=5",
+      "summary": "Khyber News taken off air on multiple cable networks Journalism Pakistan",
+      "date": "2026-12-26 11:12 UTC",
+      "category": "Pakistan",
+      "source": "Journalism Pakistan"
+    },
+    {
+      "title": "Pakistan faces backlash over move to shut Al Jazeera's Islamabad bureau",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaVVUa0Z2bFQ1dnN6SFJQX1J6Y05WNU9iX0NDQmZXaU9sb1oybzk5MFc3eVp6ZFdJNXQtbHFHWGNjMGUwZWtQZ0RUUUtOTzJhR1J4VnVJaF9pUmNrQjAyaUR0NDc0aTVEaHdRSEg2ZFdQRjVEcEtLdjdGc3FWdlVqQWpBdnNEcTU0cE9Pd24tVkxsUVV1T3YyTWFZYTY5US0zaDZtdHlIMXZLNVJVYS1HT2ln0gG3AUFVX3lxTFBaVERLMk9vZ0RlZWdobHhtTUcwQmp6aUc3dl9OakljQ2RrWU9ZUW1Pa1Z0cmlXZnc4NUNDWGJBX2xIMjVCZGF1RFVQa1BLVmV1T0x0bXBRTW9LY3BPSGRYLWR5ZlRFVmNBUkNxcUJKTmNtZC16eWVwN0tVTVpnekF1U0tGeXBVWEpDNzZOUng1MUt0Y1lfRHU0Y3I3UEdUQUpsRHFady1yLVBMeWNaN2xiLTdzU2FKYw?oc=5",
+      "summary": "Pakistan faces backlash over move to shut Al Jazeera's Islamabad bureau Madhyamam",
+      "date": "2026-12-26 11:08 UTC",
+      "category": "Pakistan",
+      "source": "Madhyamam"
+    },
+    {
+      "title": "Pakistan shuts down Al Jazeera’s Islamabad bureau citing regulatory issues",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHBOVzViYk9NVGhTZDUtSldRUHFQOTM4eWZxbXE5NjRJS0g5dXY3MVZ0RkhzcGdnQ0VtaUptekxCSjAydzFrbG9PcGNnSmVwWEdoSHFhZjZUdHZsMnZyS3kycnI1LUVGNXg0NGE5RUhTYVNXMS1vekYwZzFGbFkzMTBkVF9vOV8xNmNBVUFRT1pZS2o1a2prRVY2S1BrTnFXVzdtazhkQVY5ZDZQelpsd0o1eDJmWTZtOXc?oc=5",
+      "summary": "Pakistan shuts down Al Jazeera’s Islamabad bureau citing regulatory issues PressTV",
+      "date": "2026-12-26 11:08 UTC",
+      "category": "Pakistan",
+      "source": "PressTV"
+    },
+    {
+      "title": "Digital dose: How Pakistan is turning social media into a polio-fighting tool",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNEV5b0tUeXpHU2taREI0Y3F2LWJoUmRuLXQ2WWhySDdvM1A0M1ZPdGdEM0x0LV9BVEFudk1BRUttM200SlBJcmFpNXdBU01ERjhKQ2lfZzZVamFvUUo0WHpXYWNlMjNlYjNaMWxNSmxlVUpHdlI1UmZLTDBKblpsX0tadW9fT211Ym1kZ2xDdXAyRGgxV3ZCdEhkSFZ4cDhpYnFaX29uSks5TjB5RnFBOS1GWQ?oc=5",
+      "summary": "Digital dose: How Pakistan is turning social media into a polio-fighting tool Geo News",
+      "date": "2026-12-26 10:59 UTC",
+      "category": "Pakistan",
+      "source": "Geo News"
+    },
+    {
+      "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWDUtc2kwZXF0Tzh6dlFXOEhNTFJaZ3NrdmVpYjhPWFVMbVFYZHVfT2RLSUJJSUFXY1hObFVuOGxmS0x0TDlnR1ozbVhJTFlBd3NlaEFJaHlublJNWFdGcWsxSXp0bm5ocTB2SlZlcXdfay14MGp1dFpmcmp4MVNrRC1LSHRMUHdnTW9TdUoxcENqRTF2U01NblVR?oc=5",
+      "summary": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau The New York Times",
+      "date": "2026-12-26 10:54 UTC",
+      "category": "Pakistan",
+      "source": "The New York Times"
+    },
+    {
+      "title": "Pakistan Govt moves to restrict civil servants’ social media activity, puts 138 officers on notice",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZHhnUTZIS0JvUjhIek1GZkh5QVJvZFJGT1k5RWlCSlQyb05zWGpHdXR0NTdQWmFwYmQxQnZ2ME1pSXBtdHBZUjByRnFVeThpeEFma2lab0cxTG1nall3clBZX2NLS1JOVmpjMkFIeVJvQlMzQW1lNHlBLWROQnhxMmxmdUZHcWNaNzFNWF9xOERoMFJfbldUYXZtZ0l1MWlEX2xxMHJqU0JOV2ZNbUY3SG5ZQUxReW14WmV2TXMtUGpwQWVfanZXTE9HdzNsZ21hVndN0gHXAUFVX3lxTFBwUWRYN2kzWmhzM19HbW5abXRuNW5fVmJqeGtrZTRBQ2ZuYWIwTVpnbHZZUHF4UjhZNHFhR0x6TjI2bWktY0hVOHpxSWZSSzlIWXhwUnR0M3E4ZnlWUGM5cDl5b1ROSnEtWlZPS2QxaVdMcWJqc2dyX3RUTEM0cmR5a0ZxYUQ2ZlhSRTRnaFpNaFNhbFpGR091X1NQSFB1cWVQOGtFbXoycFY4N0lOa2FsclFmV3c0bDJ0aEtUSGQ5YkVJWDlESTVZVGJTNnRrYWVBa09qSWQ0?oc=5",
+      "summary": "Pakistan Govt moves to restrict civil servants’ social media activity, puts 138 officers on notice The Tribune",
+      "date": "2026-12-26 10:52 UTC",
+      "category": "Pakistan",
+      "source": "The Tribune"
+    },
+    {
+      "title": "Pakistan’s Palestine diplomacy and the limits of a ceasefire without sovereignty | Yan Xuetong | MEO",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdEpvSDB1d3pNaXFHTzhIUVQ1UUwzY1o3elgzbm5OdVNGckJodVZNRWFTRlFOd3JILThUMC14SzFUMlpVenVEZjB5cExqR21xU3hwdE82N3ZzcVdtak5ORWYzY3dUbVFxbVU4TE0tTnZDX080ZE0tR0s5VjJjRmxfbHlNUk95VjhsVzlQSE8xQXpLQTU4cHp2eEtwdGlhUjFvYjlEanE1Q0tEX0toRzJyaVZjTQ?oc=5",
+      "summary": "Pakistan’s Palestine diplomacy and the limits of a ceasefire without sovereignty | Yan Xuetong | MEO Middle East Online",
+      "date": "2026-12-26 10:40 UTC",
+      "category": "Pakistan",
+      "source": "Middle East Online"
+    },
+    {
+      "title": "5 of Ukraine's biggest military innovations of 2026",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX1pnempsT2M4Nmx4eHdLTjhCMFd2ZnFqT1E5ajhlUS1FVXN5TUxVcHZnQWpMSlNsUGdOYnV6cTRVX1l1bG9DVFdDNjFXS2VkSHJLRXBoelhZcmFYZ1ZMZ0Zvc253TmJCUlF0ajBhZWdBRlZ3N0JLbGZoWDQ0VEJxbW96dUdUZw?oc=5",
+      "summary": "5 of Ukraine's biggest military innovations of 2026 The Kyiv Independent Zelensky’s ‘Long-Range Kinetic Sanctions’ With an Eye on Victory Kyiv Post Ukraine’s Long-Range Strategy: Pain Plus More Pain Center for European Policy Analysis (CEPA)",
+      "date": "2026-12-26 10:40 UTC",
+      "category": "World",
+      "source": "The Kyiv Independent"
+    },
+    {
+      "title": "Boko Haram attack kills 56 Chadian soldiers, army says; some 200 militia members also died",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wb3pRSkNpTHRJdnAwUmNBU0pmSFBoVUZhZmFWWE9MMUZOSllKZlJHVFhHbUxqdFluQ3dSLTROVXpuVFFSZlJsa1l3QjMwVFlvTjluLTUwdk9PQ2dBd0hEdjd3?oc=5",
+      "summary": "Boko Haram attack kills 56 Chadian soldiers, army says; some 200 militia members also died CBS News Boko Haram kills 56 Chad soldiers near Niger border, army says BBC Chad says 56 soldiers killed in Boko Haram attack Al Jazeera Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence The Guardian Boko Haram attack kills dozens of Chadian soldiers NPR",
+      "date": "2026-12-26 10:36 UTC",
+      "category": "World",
+      "source": "CBS News"
+    },
+    {
+      "title": "Pakistan arrests suspect accused of trafficking citizens to Iran, holding them hostage",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb0x4SERuRTdtQWdRR3BlMF9fcWw1eXFCR3pVR2lwY09ycFhqNmViRTFhcWpUdFg3VnBwS2FyTjZVR19IaGd4RW5kVEtxZWxqMERPVkRUR25oQ1ZNbTVGanlROEtORVhuWGlHb2JGTkYycl8yYjlMVlJ4Vk1OSUJkTDJaRFpyVUJ3ZnF1WUFqWGVTeFF5Zlh4dG1Sa3R2T2gzbmFOY0laRHBBTUU1MjB0d2FmRU13dzl0eG1Cbm5lMkxzMnBk?oc=5",
+      "summary": "Pakistan arrests suspect accused of trafficking citizens to Iran, holding them hostage Arab News PK",
+      "date": "2026-12-26 10:34 UTC",
+      "category": "Pakistan",
+      "source": "Arab News PK"
+    },
+    {
+      "title": "Pakistan bans Al Jazeera as security officials shut down bureau in Islamabad",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSkhlajlNeDVmMHRmX0tOYlFfSmhJOGpicjQ1NlU2RUwzVFE1eGVteUFJV0lqMDlMMWFJVmViQ3BIaEtJcUZsTnNaaE1xS0tIcEU0a1BMN0dfRmhhbVNXdDNnQzNFeEV5eldUeGJnRU83alRwSS1LRTVwcVp3V0NnREZIOTRTd1BLMW1kc3JmMk5MbHR1bzhMTl9Nd1RhOThZUHc?oc=5",
+      "summary": "Pakistan bans Al Jazeera as security officials shut down bureau in Islamabad Middle East Eye",
+      "date": "2026-12-26 10:28 UTC",
+      "category": "Pakistan",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "Pakistan promises mini budget to IMF if tax targets slipFBR committed to collect Rs1,990b by end December",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdjBpd2VrakR4a1F3ZUt5NE1oZEtXZXNPa09wbXFzTWoxLWV3bHpSdmRIN010X0ZDZjJiVndIbDhfUjhxRjdNanZQdjFaMDRzWFRLZDAzc1VYeDdLYzRaanhndXduV0k0RWJZdF9DR1JUME40dlRpWG1xVGEyYm1kcUlpN1RneXVVUTRfUE5jajIybS1LWWZ1aWw3RWZIQ3d6aGgwQjFJQUtYeWk3TndJdUFnSUZrZEd3NHZELXNPQzZrRXVRd1FrTWpVSGpOejhJbUNB?oc=5",
+      "summary": "Pakistan promises mini budget to IMF if tax targets slipFBR committed to collect Rs1,990b by end December Energy Update",
+      "date": "2026-12-26 10:24 UTC",
+      "category": "Pakistan",
+      "source": "Energy Update"
+    },
+    {
+      "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUVNLc3lFNzNoU0FSbTNNWUpoMDFZWkhDSngzbEVkRkJkZDNrc09JVFgyUkg0c3lSQTlJOWVQaU0zd2YwcTZTMlRvQUE0S2hjN2pKMDBSOXExSFVxdF94SWhWNUZjUDA2bFNZT2VNUF93MmswMjZLS0ZGV04yMDZYUEpuVjAtUU1icV95d2o0cWJqUzktY1BXYk1vN3RRbFVBbmxHc3hBNDdDVXB4cTNYUUZjcFVfaFdQeTJmM3ZHOE9TQ1hseGlobktxb3FVdEp4MExsOFl3dnYwVHJS?oc=5",
+      "summary": "Iran designates Australian navy as terrorist organisation in political retaliation The Guardian Iran designates Australian navy as terror group in reciprocal move The Times of Israel Warning after Aus Navy branded ‘terrorists’ Yahoo News Australia Iran designates the Australian Navy as a ‘terrorist organization’ Arab News Iran Designates Royal Australian Navy a ‘Terrorist Organization’ The Defense Post",
+      "date": "2026-12-26 10:24 UTC",
+      "category": "World",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Pakistan’s Rs5.306 Trillion Energy Debt: The Warnings We Ignored And The Sovereignty We Are Losing",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMlpEZ0pkeUlqZWotbDhwTG9xazJoSF9zWWh6X1hRNlNPUnZiMUhwQ0dSczdwMVU3UzJPSFNCU1diNUtrWl9RYV9EOHJsNUlyTzkzSVM3OEJUcmc0d1lfZUg3Q2h5SUVKS3p6bnh3aWdNM0FNVzJNZjJKaEQ1YXc1NkxRbzVOdm1NZDFsd0dHSTlRUWdRdVNLbWFOVkNYdXRQRVA2ZVVTWmNPNDhvOExzWURRYnRqNGcyY1E?oc=5",
+      "summary": "Pakistan’s Rs5.306 Trillion Energy Debt: The Warnings We Ignored And The Sovereignty We Are Losing The Friday Times",
+      "date": "2026-12-26 10:06 UTC",
+      "category": "Pakistan",
+      "source": "The Friday Times"
+    },
+    {
+      "title": "Russians lost 350 troops in 12 hours in pre-Christmas assault they spent month preparing – Azov Corps",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RaW1kcjRyd3Rqb3FBWVJoUE1VcURFZTFHOTdBY3dtZEZ1SlJON1N4c3YyNl9ocWNoQWx5ZzVWN2g2bTZYSS05M0swVWdyM0M3QWRld1pZMGN3cXFoc3pwVmxJRnDSAXBBVV95cUxOcmxfU2x6cDRXdGVzMS04b183OE9ERVZqbU9Bb0V5cEFhLTY3YV9YMjlEVDRiVzJPNm5RbkE1RGROandvUV9lU1VZTFQtQmd1WnpZUEhRT1lqT3dYQ0haN3hGZEZHUU93OG5QR1ptblB4?oc=5",
+      "summary": "Russians lost 350 troops in 12 hours in pre-Christmas assault they spent month preparing – Azov Corps Українська правда Ukraine Repels Major Russian Armored Assault Hours Before Christmas Ceasefire UNITED24 Media Ukrainian forces repel 12-hour Russian assault near Druzhkivka, inflicting 350 casualties Ukrinform ​Ukraine Repels Largest russian Assault Toward Orikhiv, russia Loses at Least 19 Vehicles Defense Express D",
+      "date": "2026-12-26 10:03 UTC",
+      "category": "World",
+      "source": "Українська правда"
+    },
+    {
+      "title": "Police say militant drone attack wounds 3, including cop, in northwest Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUm1JbHVWd2Y3YzFKQVN6VWFkeWNTYm9QNl9aRnVjX2RYQ1FxZUNKYVRKZGc2aFI1dzdSOVV0RjZ1a09hX0NqOTRhOHZ4Y3VzVVd1S1BKUkJ1bkZlcjMwUkYxQVFOWnN1NzY4NkZKT2FxdmN3QU9CN2J1WTRTTjgwRWNRTFBIcGQ3VkFWWUNWOVdPWEhaTGRSNHdPT3owSDNrRkgxNU1VWW1aamZkZDUzYzlVMWRybFVlQWc?oc=5",
+      "summary": "Police say militant drone attack wounds 3, including cop, in northwest Pakistan Arab News PK",
+      "date": "2026-12-26 09:57 UTC",
+      "category": "Pakistan",
+      "source": "Arab News PK"
+    },
+    {
+      "title": "Two militants killed in intelligence-based operation in northwest Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd2swVHY0TVlsQ2o5MWN1TDRKSlRDMjBEd3h3eF9DUHJXRS1yNmhRNnRFVmhCYnJjdE1kdkRoLWJzODVjanVMd1VHZV9pVmF5MXgxaUZqcjFydnFMMmhzV0w4SWs2VWF1RUNCc01RNENuckRaVDJONnJTcmtkQWhhRDJHUWVsdVJXQmlzdExjRzlfRHJHbW5fN1gyalMyTkt5RzJGRERSVFo5MldKQklaUVdEZ3hEcVFFUFVJXzl3WWN1NW56RHlNUlF5OE1KOTc2ZV9YYtIB2wFBVV95cUxPTFU2TVlYeTJvVlZyNlJTNldOZ2R0cTdENDlaejlzMEcySUFETHpXUElmc2E0bkNmWDhHNjRjeTB6NnUtenJMdkQ1UHpHZ3RfTGRyTk1LN1RxSlRCcE04Nlo2YXpHR294UE51UFE0Y0tJcjRLSkRxc3h6dEU5cVM1akFYTUhmc2pQU1dZQVBLTjg1RTJPREVHU0hMdC05M2lMQUtyRndfOHVmOFRyUExtSE9BTV8ybzRZak5malpiMndDdy1FaEVqVnpabVl6U1dkV21qblc0cThKMFE?oc=5",
+      "summary": "Two militants killed in intelligence-based operation in northwest Pakistan The Hindu",
+      "date": "2026-12-26 09:45 UTC",
+      "category": "Pakistan",
+      "source": "The Hindu"
+    },
+    {
+      "title": "Why Does Pakistan Keep Courting Economic Catastrophe?",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR1ozT0w0WXFfMjlpdmZ3M045ZWtjWHVPcmgzblpPQ01kMDBrT1lOOXpFRll3Z0MtV1NodjhXSml5VExZV2VXZjJaS25lODhxZ3FRSTM1Vy1QZ25SbVJSUUF6LThfY1RZVkE5YXdmb1hKMjIyYVF4b3lPUDJoSGxSYkNvSkJwTHRZY1lJWEMzUQ?oc=5",
+      "summary": "Why Does Pakistan Keep Courting Economic Catastrophe? The Friday Times",
+      "date": "2026-12-26 09:21 UTC",
+      "category": "Pakistan",
+      "source": "The Friday Times"
+    },
+    {
+      "title": "Over 75% of Pakistan's development projects delayed, PML-N leader slams government over poor governance",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcHpXeWxzS2U3ZnE4YjJFRzhaX3JKeGdPTXFKX3U4QzNGS19hQ0ZCVDVIQnRrR3RYdmN6VlFMbmYxQlNzWjItamNfRnRYRnlXNnQ4X2xCRmVZSTlFUEJSWU9UeGNXeVR5Vnhjb0gwRnpVeGJVWjg0eVBtWkVUdXl0UWtSOFNGcW5aY1R1VDFKSmQxbVFlUl95Wko5YW8wUGROT21VaXhiU0d3V2hWNkNfMFJ1RlJUSDh3TzBwalRubG9TNURJVVpmbFBIaWd0N3QzRkdTaGpRdlBESHJoWHNlaUFISk9KUmRrd0E?oc=5",
+      "summary": "Over 75% of Pakistan's development projects delayed, PML-N leader slams government over poor governance ANI News",
+      "date": "2026-12-26 09:19 UTC",
+      "category": "Pakistan",
+      "source": "ANI News"
+    },
+    {
+      "title": "Pakistan's Diplomatic Leadership and Responsibility and the Future of Kashmir...Dr. Ghulam Nabi Fai Chairman World Forum for Peace & Justice",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRGZmOXotRE9zQjB0cUsyemd5ZXM4ejdNMnVWQ3l1NVdaUmVtM1l5bGpWZkl6RTVxVzFrT0xIQkt1cnlRcFFoV1haRV9QdzZsQU5pOWQ5Mlkxck83ajJCbjFCaVR6X3NuSzlaa2Y4X0dsOGVHbWNOZmxNbF9wNjZWNlktNlEyWFJ6WVJOOVk5Zm05TWlkdk9GRV9DV0ZzVDRtUm53NUFBZThhQWNNNmhPeDBtal8xUHhNN2ktbl9lcEtRR1J0c0dpTWJMd280UGQ0N2djZDBQVzB5MGFkM2VNLWF5UV80Z2FmNzkydU52UVVOUHVfRW0tRUxhbGZFUE0?oc=5",
+      "summary": "Pakistan's Diplomatic Leadership and Responsibility and the Future of Kashmir...Dr. Ghulam Nabi Fai Chairman World Forum for Peace & Justice sabahnews.net",
+      "date": "2026-12-26 09:10 UTC",
+      "category": "Pakistan",
+      "source": "sabahnews.net"
+    },
+    {
+      "title": "UK warns citizens of arrest risk in Pakistan over overseas political posts",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOTQ3NHBWTkVadEhIaGUwbGdqWGRMMGxycUVaSkVQLXludlFMQzc0ek1DLWtWTWVfYVRpV29Ra2FGdWY5ZkpjMnc0V2VFNGZmUnl3QXRKM3d4Tk5xNmNRZUV1bUJvbGNPTmlWdVNoWXo1NjdqWUNWWG5Da1FEV0wtTW1MWmo5SnlHNkJWd19wNFJZVVdWZkowOHE0TXJMNW0wSmlv?oc=5",
+      "summary": "UK warns citizens of arrest risk in Pakistan over overseas political posts The Nation (Pakistan )",
+      "date": "2026-12-26 09:00 UTC",
+      "category": "Pakistan",
+      "source": "The Nation (Pakistan )"
+    },
+    {
+      "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWE91QlpvX2Jyc3pnOWNlLWE4MTRWMjhKMzJXYTdxN05wMTFnV3J1LWUweTNfbDZuT0pQb1hzSnB4TE5FaGt1d293YnlSeTBaZW8yNjhMbFVBZTlfcl94ZnhOT3kxa3F5cmdMa1k1dEsybnhUVmhXUHg2V29SdlAyeHNfTVJtaVRKMzltS1VKbmpweEZUS1cwc0FvVTRvb1BfU1VmU00zTUFZZm1UVWFLTm1pbkYzTTVzQnc?oc=5",
+      "summary": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau The Business Standard",
+      "date": "2026-12-26 08:50 UTC",
+      "category": "Pakistan",
+      "source": "The Business Standard"
+    },
+    {
+      "title": "Geo Pakistan - 25th December 2026",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYTVadG5oWHBpUExUbVZzTXlWZzR2VVpGejFiaTdHZ1NVcUQ1aEc3MW5YV1E4bnd4TlpNRTMwR1ItN25aVXpLR1lEV0tUOE5vT1dFTkg5TVFHcDR2bGdicUN1YWlpeklsVGhkSzNUU2hBazg2TGhqblM5RlBLRXY1RHNB?oc=5",
+      "summary": "Geo Pakistan - 25th December 2026 Geo News",
+      "date": "2026-12-26 08:42 UTC",
+      "category": "Pakistan",
+      "source": "Geo News"
+    },
+    {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "date": "2026-12-26 08:34 UTC",
+      "category": "World",
+      "source": "BBC News"
+    },
+    {
+      "title": "Largest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8tV0hTanZyQU1TM21WcWZyenJuNHp2Nld1WDlIMXZ5RUR4Ym5qU0Z5NlFkQ1o1M01xZUtjQ0FMMmdsaEJuTFBkMw?oc=5",
+      "summary": "Largest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal Dawn",
+      "date": "2026-12-26 08:32 UTC",
+      "category": "Pakistan",
+      "source": "Dawn"
+    },
+    {
+      "title": "Pakistan bans Al Jazeera from operating in country over coverage of Balochistan attack -",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbjFlX3Z1NDJjTjh5ZlFIY1pwbk9kUHV0RHAzYW5sa2JGZnAtU3U0Y0p6LVJLM2VaYVJSQjBNdnJjdDE4N2hrS3F5NmZILXcyZ0U3Z0VTclkxZnhkVDNNYXJDSmJYU3NQZEZIYTFLRnZfUjljWXFPSF9panVtaE1YcmtkalFjOGlkTmVrUlNNN2FhMTBRMm5kS19tQ25LYnZfd21QMGdEc3RJM25sdFZ1MQ?oc=5",
+      "summary": "Pakistan bans Al Jazeera from operating in country over coverage of Balochistan attack - Millat Times",
+      "date": "2026-12-26 08:24 UTC",
+      "category": "Pakistan",
+      "source": "Millat Times"
+    },
+    {
+      "title": "Pakistan shuts down Al Jazeera’s Islamabad bureau amid coverage row over killing of hostages",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUzM2UmhWUEh4eFRzZkdRdXNmOHVDUE9yelNWUmtCSW42NF9BUS1lZklLZEp0YVVZOGFGQjZPZFZ0OVk2VDJlWjB0SEduM0o2TWtHOUVyUGdmRlFjMWlOclhMdGs3aGZMXzgxTlZXZG5jQjhWRm8zZnBCancyZ0RleUlDajVDU2ttZjJMM2RYQlRzN0M1UWxaY2lCVXBFbUdfeFd6eWhVN1htVFd0UGlQTmFvbElGSnUxNUI0U3BCaGxRYVpHOWNiZ2Z0M1FzNEFXUTgw0gHYAUFVX3lxTE1QaGJjVzh3ZV9yNmlnalZkSkR0LXowdWFlQWNudkJaejFtNmEzQjgzX0FiZmZQcVJtWTV3QXZNWFZsWTFzRWhSRE5lbl9UZTBQVnlxdXhSX2I5YzBpaXNTS19tNU5Qdm9iWjhUT0lCeHdJZUtKaDJmUlpJQmpIeFNVa1VrbWFXY0VxNzlhWXVHMXZfa1NwYjZnZzdYbmgzcjZOdTV6VVdiVHA5YWhvcU5KeDI1MlRpSm52Wjh1dDY5b3djLUx3aThRY19tOUFfRUgzclpVQWFjWQ?oc=5",
+      "summary": "Pakistan shuts down Al Jazeera’s Islamabad bureau amid coverage row over killing of hostages Firstpost",
+      "date": "2026-12-26 08:10 UTC",
+      "category": "Pakistan",
+      "source": "Firstpost"
+    },
+    {
+      "title": "Pakistan closes Al Jazeera’s Islamabad bureau over \"Reko Diq\" dispute",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTDJ4SzR4bHY2dkRXQndMUlZTOE5SYkpBUGZPS3hURmlsZDZsb2lGeEtIV29IUDA0ZWF6NjFGSnpmeXl5NEtoSUprM0xjdW4yd1htVmVKTkZDam9OejY4YlR0V3ZZSUVhTjh6ZDE0SVF4RnFSMlVnLXdXNXhyWGpCVFFlazNTTkJJWGota0hsMTdRLXVLdVlUWWZ6SUUwaTAtNGZmSERqU01Mdk1PUFVROGwtRGpNajFEVWJDWW8wQQ?oc=5",
+      "summary": "Pakistan closes Al Jazeera’s Islamabad bureau over \"Reko Diq\" dispute صوت الإمارات",
+      "date": "2026-12-26 07:47 UTC",
+      "category": "Pakistan",
+      "source": "صوت الإمارات"
+    },
+    {
+      "title": "Pakistan Consulate in Guangzhou Marks 150th birth anniversary of father of Pakistan Quaid-e-Azam M.A.Jinnah",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWmJZWXFDd0lhbmlKTHFrU2VEcFpRYi1Db20wcmVCNlFjNkhjcGZEZlZfOWJUZms0NkpFTE82a0ZpT24zYnhlSldEcFM3MVVMaDZoZ0dScFc2Z0hMNTlzNl9oTWNCOXdmb0tCSkxCazBUVTRaLU1Ud1ZqbmxEdWJzam9PcEpsSjNkVXp1c1FoVFZqYTFNbnd6dlFpRTNiMnFCQy1LdFREWVI4amluYTk0MDJOb0s5M3RXam4tZy1NUW81SUtjSFBETTA0SzBrZWlYbVRKOG5pdw?oc=5",
+      "summary": "Pakistan Consulate in Guangzhou Marks 150th birth anniversary of father of Pakistan Quaid-e-Azam M.A.Jinnah | Associated Press Of Pakistan",
+      "date": "2026-12-26 07:36 UTC",
+      "category": "Pakistan",
+      "source": "| Associated Press Of Pakistan"
+    },
+    {
+      "title": "Pakistan Post issues 15 commemorative stamps to mark Jinnah’s 150th birth anniversary",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWEJOOWM0eGxiZE9jYkJUWWtsaFlQQ090NmxXUTJlelA5ajY1T0hkQmp4Q0cyVlBGUzZkamV4X3o1eC1HdWR3TGI2Yy1wcVowNzlZelVXZ1hpQXpTb1FuMzM3UmViZHo5RjZfSW16SjV6RDQySGliQTRpTHlmcXdRTmh2RW5JWmpWWmh3S2JMNDgtOENLNEticDZNdnRIT0hOeHNWaTE2YkVuVmpRb0x2bVFPZnFDVkNG?oc=5",
+      "summary": "Pakistan Post issues 15 commemorative stamps to mark Jinnah’s 150th birth anniversary | Associated Press Of Pakistan",
+      "date": "2026-12-26 07:29 UTC",
+      "category": "Pakistan",
+      "source": "| Associated Press Of Pakistan"
+    },
+    {
+      "title": "Scientists find new royal sarcophagi at Egypt's Saqqara burial site",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOWduZjNmcHl6cUszNGJxcDY1UmNycjFSQWlhdnBMaWY1M0lXeWRYUkZzYUtjb2lsYUMtYW9wTUhCNnZSOVQ1dzN3NzBETHZzUzA2NXFPZWIydFVnZGNhNnZ2MzhvdWYtZzRndmY5cklkcW16QUlTVmhQVU5XVVpsYV9KdEs1dmJldkpLVnNXQUMzSFZoWGUwZ1dDb2RHcjhEMndsa2oyZ2NzajZoV21aaFI4Q05nSEtnZXp4aUdYd3g5VFhL?oc=5",
+      "summary": "Scientists find new royal sarcophagi at Egypt's Saqqara burial site Euronews.com Coffins of Pharaoh Ramses II’s son and wife found in Saqqara, Egypt Archaeology News Online Magazine Sarcophagi of Long-Lost Son And Queen of Ramses II Discovered in Ancient Egyptian Necropolis ScienceAlert Archaeologists May Have Found the Tomb of Ramses II’s Son—the World’s ‘First Egyptologist’ Gizmodo Archaeologists in Egypt Unearthed",
+      "date": "2026-12-26 07:12 UTC",
+      "category": "World",
+      "source": "Euronews.com"
+    },
+    {
+      "title": "Gold price drops by Rs1,000 per tola in Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN2dhX3l4SHIwZV90MXNITVFRUmJzLWFCYUVBempqRVpRWEhJRHl0ajcwVHN5TlJKd0lXVGV3RFpuYmh6NHZGUTRJYnJGYWp5cGNTZFZWMWZnbl9jUkEzMmRXSmVXeVExYmFwR1E1MUVmOXg1MC0zTTNvcGkyVm83RHFNX2RDc0ZEcmswZnRPMV_SAVZBVV95cUxQZ0N2aUZhTlFrdThzTFZzbm1GNWVDU290R0FnOFlCSVo5MGZ6UG5VQ293amxuQ1N3ZkNWVnl6eXp2YjVCZVlqRVl5SGhEWEU4cElZc21MQQ?oc=5",
+      "summary": "Gold price drops by Rs1,000 per tola in Pakistan Business Recorder",
+      "date": "2026-12-26 07:07 UTC",
+      "category": "Pakistan",
+      "source": "Business Recorder"
+    },
+    {
+      "title": "Gold price per tola drops by Rs1,000 in Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mM05xemRhbVc5TzNQV1BsMW9fMVYtZkpoQTJ3OFQ0NFRudktRWTk0SFpzTVVkQ0xFU2luWWhKRUtaSzVUQXpJSFRtbTFuTDZt0gFWQVVfeXFMUGdDdmlGYU5Ra3U4c0xWc25tRjVlQ1NvdEdBZzhZQklaOTBmelBuVUNvd2psbkNTd2ZDVlZ5enl6dmI1QmVZakVZeUhoRFhFOHBJWXNtTEE?oc=5",
+      "summary": "Gold price per tola drops by Rs1,000 in Pakistan Business Recorder",
+      "date": "2026-12-26 07:07 UTC",
+      "category": "Pakistan",
+      "source": "Business Recorder"
+    },
+    {
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KS0s0TGRNRGRGandRT0tMV1RFNDNxZ2R5QWZpUmtrb3dwZGlnWXU2ckwyX0dhMGFoR0pLNDNuc0xuUGxaOTRKR0VRRUE1d1d1emVmb3dUbUUwcmc?oc=5",
+      "summary": "Al Jazeera network banned from operating in Pakistan BBC",
+      "date": "2026-12-26 07:05 UTC",
+      "category": "Pakistan",
+      "source": "BBC"
+    },
+    {
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+      "date": "2026-12-26 07:05 UTC",
+      "category": "World",
+      "source": "BBC News"
+    },
+    {
+      "title": "Rain, snowfall intensify cold across Pakistan, disrupt power supply and traffic",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVV9GWnkwV2RTR3ROUTJRRU1HVC1uRDZYTzJpbXFfR242eTE3SlZmdmlwVGJneWRUT0FteTBiQVU0ckRNWnE0bWFxMnFOdF9uMldxdjlJMXhnYkNQS2tQeFNwZW9PSF80aDE3enFjYlRaNFZsczRib1RoVHNjbjY4NnpOSGtmWTJkU05rZDc0TFdFZ2tkbl9EbXVtMTdobGxEUFMyZ2JlNW1LUktQTUM4Mw?oc=5",
+      "summary": "Rain, snowfall intensify cold across Pakistan, disrupt power supply and traffic The Nation (Pakistan )",
+      "date": "2026-12-26 06:46 UTC",
+      "category": "Pakistan",
+      "source": "The Nation (Pakistan )"
+    },
+    {
+      "title": "Pakistan High Commission Marks Quaid-e-Azam’s 150th Birth Anniversary with Exhibition in Ottawa",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekpiNDAtNmNDa09USF9VYWZZT0Y0T3dMU1BxUVhHWFBfVHF4azNiSUNlMTNFSWFNR0U5SlNGWVEwRjVweDJCbllzY3B4cF9rVldicmhENzUzSUgxY0xFNWJRbnhJYllUWHRxcU05N0Q1NEN3THFWNVBPLTNiVXMwSjVsbkRTTk03SjdaOUFvRGZkVFhpTkRLMkd1QWJ2OGk3SUE?oc=5",
+      "summary": "Pakistan High Commission Marks Quaid-e-Azam’s 150th Birth Anniversary with Exhibition in Ottawa The Diplomatic Insight",
+      "date": "2026-12-26 06:31 UTC",
+      "category": "Pakistan",
+      "source": "The Diplomatic Insight"
+    },
+    {
+      "title": "Weekly Defence Dispatch: Pakistan Threatens India Over Reko Diq, Bangladesh Buys J 10CE Fighters, IAF Induc...",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRTdnTDdxUDYxeFJMTU5CcXFaSm9Ya09tTkM2V2lZODJnX2JIYkxYWmpRUVZSemRRZDVHc3ExNXdpbU5SUEx0ZlY2SUEzZWxQc1gwVE45MVZSLWl0OVBSbU5TQ29nU0pNRko1cE5nX29HamZKRDF3UUpST1pPRTl4ei1ONWItRXFRMzVLamx3QnZ6UFlMdllidnVGS3I0emxUMHc1TDNJTmdyTXpDX1dTa2JkVUtXcURhWnNwYkVpTVFTNFV6QzVxZG9pN1hmQVB4TnJpa1JxelBzT2hVZUh3LWpkLUl1WEpkaFc4R2FubXhGUVlfcmpkQkc4ZlRNNWfSAYQCQVVfeXFMTXM5YWFVbjhLSjlrNU5vZ2V1OTlWMmFORjZ0ODRsS3JfLUlZMzNmTnkwaDNtbUxZSUc1NkNYWWk3dk1Vcm1ybnJzenlvZktWMGJadmtoSnY4ajZ5UGZrUnVrWFhnSmxfb25NNk1ndlk0VGFNSElieUNqZjJVRXBZazdCWmtvbUdKbWtibmRvLTNhUnBna1EtNVRCY24tQWNJS19iUEI0MlJ1U1BVNEZNcHdUSWx2cXVKQTFzaXhlLTVCaGwtc3cwaGF6a0haUG93R3JiR1BHMGhQbUY2WjQ0eWlFRDgxanZhekZuNlYyaUtrSjF3Y3JJMHVtSXpUMGM4eVRJVnY?oc=5",
+      "summary": "Weekly Defence Dispatch: Pakistan Threatens India Over Reko Diq, Bangladesh Buys J 10CE Fighters, IAF Induc... Firstpost",
+      "date": "2026-12-26 06:09 UTC",
+      "category": "Pakistan",
+      "source": "Firstpost"
+    },
+    {
+      "title": "Pakistan advises caution as dense fog triggers motorway closures in several parts",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUGQ1SHRPSnE4bHpwNHVFcDFUN0t1WEVzNkE0LTZDM3hSLWRQRDNaaWJBNVVzQWhFZDBPUXJvV2ItakFRb0VLdTFPRUQycmhzc0E3M09PSEdvemlFMm5WQWNoTDUtVmJ0ZUkyclNsU2F3VFFydVNZSHV2dXR1cTNFXzVaU3p1M2ZzUFlKRTAzZkZNR2wwLUJBemFXS0s0YjdNNnBCRnVmQXZ1QVpRNy1JOGI5V0xtcTgzYkpESlAwZw?oc=5",
+      "summary": "Pakistan advises caution as dense fog triggers motorway closures in several parts Arab News PK",
+      "date": "2026-12-26 06:02 UTC",
+      "category": "Pakistan",
+      "source": "Arab News PK"
+    },
+    {
+      "title": "Pakistan suspends broadcasts of Khyber News, Khyber TV",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaS1RWXJzRjBUVEFkRFJscW1abWlXckRzaHRGMm9Vc3pRemVKNlBLZTdNTWJGRlAxLW1kRlR6R1NKQVAxS1hvN2pOWGVZZ0JSaW5xMktZbmtoTkdSdlJBam1vVEZSMElyUFhuREhjdVVSNVY3ckFIaVN2dXhTdU9OWDQ5VFZMUkJEN2dUTWZ3?oc=5",
+      "summary": "Pakistan suspends broadcasts of Khyber News, Khyber TV Pajhwok Afghan News",
+      "date": "2026-12-26 05:53 UTC",
+      "category": "Pakistan",
+      "source": "Pajhwok Afghan News"
+    },
+    {
+      "title": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise in the country",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5",
+      "summary": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise in the country AP News Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it Reuters Thousands protest in Bangladesh as ousted PM Hasina plans Monday return Al Jazeera Bangladesh’s ousted leader Hasina plans to end exile in India and return home Saturday, aide says NBC News What to know as ex-PM Hasina defies death sentence",
+      "date": "2026-12-26 05:36 UTC",
+      "category": "World",
+      "source": "AP News"
+    },
+    {
+      "title": "North Korea’s leader attends opening of ski resort with daughter in tow",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmN6OXJqRkc0dHpHeXJrdS03VVpGdm9uSTA3SDBwQnQ2aXVoWTB0ZmlUX1dzOEc4S1A2SWI1RjV0ZzNZeVZUZmNJZ1ZzUEd3b3d0RFBUZER4VkxxNTh3TmxDSG1GNTl0UUx2MFMzN2dDNG5CYlNPWmFGRUFWeWgydl9tSU9mMTNmNXVYNkM2akczLXFERkRBMjFNdjhMY0NpcVVrZm1PUEczd3dQLU9qbVVB0gG3AUFVX3lxTFAtTjZsd0VTQjRZME5wQUZUS3B3SnJZNVpCTllBN3MzQURDLTJZSXFaWmVRSzdXVXFsYkhDdFN1Y2NNRFhqWlBQWk1ESlV5UmRZdWVRb05wbWx4bUJwY0g5X1A1OThFVENFa1U5RjR6b0RTNWFXbENLY29xbHYtYm9CZHdoclphcTJJN3dWaDRfVmJlU0NES3paM0Y5MDI2RFlKY1pxWC0xRzY0dUZRMEozV05FbFVwQQ?oc=5",
+      "summary": "North Korea’s leader attends opening of ski resort with daughter in tow Al Jazeera North Korea's Kim marks ski resort opening as 'revolutionary' success Reuters Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border Fox News Kim Jong Un opens ski resort on China border, a centerpiece of his tourism drive NK News North Korea Releases Another Ski Photo of Kim Ju-ae in Leather Coat 조선일보",
+      "date": "2026-12-26 05:34 UTC",
+      "category": "World",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Pakistan TV Global",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9fTmRPd2ltb055VkJBeHVyT0h6eHhsQW0wMDVXTHBqNG5iWGpnYnVacDVxMzloRzljQXRn?oc=5",
+      "summary": "Pakistan TV Global Howl.link",
+      "date": "2026-12-26 05:25 UTC",
+      "category": "Pakistan",
+      "source": "Howl.link"
+    },
+    {
+      "title": "Pakistan hopes new year will bring 'good news' on Gulf ceasefire",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUJ5Q0dSaUsyQjF1S0U2T3lYOC1fSmM5S2Z3UThBN2ppZzhmWlY5TnpVdzNMeXBlSF80dk9PMlFnMEh1bG9CM3U3dVZFYnUxYkFGbkstaUw2LTl6cFdzMmdkdjhDejdIeU1fRXo5YUVIX2VlUXdUWVRTZXdkek45d3FTci1sOUpoSDR5c2RvLWZRb0VUQ2RZemVpN2s2eEE?oc=5",
-      "summary": "Pakistan hopes new year will bring breakthrough on Gulf ceasefire Geo News",
+      "summary": "Pakistan hopes new year will bring 'good news' on Gulf ceasefire Geo News",
       "date": "2026-12-26 05:16 UTC",
       "category": "Pakistan",
       "source": "Geo News"
     },
     {
-      "title": "Japan's defence minister admits communication failures in soldier's death",
+      "title": "Japan's defence minister admits failures over soldier's death",
       "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
       "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
       "date": "2026-12-26 05:10 UTC",
@@ -42,28 +538,20 @@
       "source": "BBC News"
     },
     {
-      "title": "Al Jazeera ‘condemns’ Pakistan’s decision to close Islamabad bureau",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSXJ2d0RTYTJING1PZkNnU0c2enhhN09obllOOTQwZUlpYlkwNi03ZG5zTUlncWdxQjBqMUpsR2x1VWZ6aV9mM1owZWtDQWNsMUhveDdYNXZyNW5RbU1vUFl6NXUxaEIzVnpoeG1xOXVEOVJnWXRtdE83aDJRWlN0aHVQVTBiejNIZ3piWXo2MWRUeEFHNTFWVXE2dFA?oc=5",
-      "summary": "Al Jazeera ‘condemns’ Pakistan’s decision to close Islamabad bureau Pajhwok Afghan News",
-      "date": "2026-12-26 05:09 UTC",
-      "category": "Pakistan",
-      "source": "Pajhwok Afghan News"
+      "title": "France’s Village Bars Are Closing at Record Rates. Can This One Reopen?",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObDRsZU5yZjR3NzM5eGtKS3VLbVRjUzRhdjRqSEhXek9zVE5wNkh6YjQzckVkUjBRcFFqUlFja1gyc3ZlRC1na1U3NWwyVEtOdThVMnpGcHR4VTJqeDhOaGpqZWQzZW43bU4zeUFnOGF0bUEzSjBGOWlsRkNReVROaGk5dXg?oc=5",
+      "summary": "France’s Village Bars Are Closing at Record Rates. Can This One Reopen? The New York Times",
+      "date": "2026-12-26 05:01 UTC",
+      "category": "World",
+      "source": "The New York Times"
     },
     {
-      "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+      "title": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5",
+      "summary": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia Reuters Serbia’s presidential vote this weekend overshadowed by explosives factory blasts AP News Serbia Heads to Presidential Polls as Vucic’s Once-Dominant Party Boycotts Balkan Insight Serbians to get a new president for Christmas Financial Times The invisible presidential campaign concludes ahead of the election on 27 ",
       "date": "2026-12-26 04:59 UTC",
       "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Real estate emerged as Pakistan’s best-performing asset class in 2026",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZzBIV24xcGd2NHk5TW1majlGUTVwVGczRS1OelFvUzkxeDFaRVgxRTB0dEJRZDUtNl8zRmlVUk9NaWMzV0pIWURORWNCaTlSVUdjWXR0ODcxdTB0UldieVpGdkNHb1p0aFNGWW8xcmhmRjltYmNWUGl1dTlsSGRIVkJGcDREb1JkMUVyR2UzSm9oaDdQX0V5MzNYSFFWdVRfYmRoV0ZUeUxTbWhNcHJHYnpR?oc=5",
-      "summary": "Real estate emerged as Pakistan’s best-performing asset class in 2026 Investify",
-      "date": "2026-12-26 04:44 UTC",
-      "category": "Pakistan",
-      "source": "Investify"
+      "source": "Reuters"
     },
     {
       "title": "Pakistan moves to seal Al Jazeera office in Islamabad over regulatory violations",
@@ -90,44 +578,12 @@
       "source": "Arab News PK"
     },
     {
-      "title": "Pakistan’s weekly inflation rises 0.38% after six-week decline, annual SPI hits 9.29%",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUUZRN21jWTRyLVp2WmlOc0JWX19HRUNlbE44LVlSZWZob3NCYnB5U1g1cFhfTDVHanJOUFN5WVJ5OHplYUVMZUptNG9IVHVLcWltVWIzOGdLQVJmdmt5R0RzdndvU1E3bENXZmkzQkF0Yl9KeVM1VkJKWDJOR2gwSEs3VDJuQnNJWm5Hbk5EZFYyX0IzVmRoWG1LXzk4bHVDc2tnN19XR2lhTHRodTgwRjd0czB6YjRCbHQxU3lXQVVrcEE?oc=5",
-      "summary": "Pakistan’s weekly inflation rises 0.38% after six-week decline, annual SPI hits 9.29% Investify",
-      "date": "2026-12-26 03:42 UTC",
-      "category": "Pakistan",
-      "source": "Investify"
-    },
-    {
-      "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0s3WGEydzMtRzJiRU5Qbk5jRVFaeXctbVBTX2xFS2o3ay1ia0tpbUUyYUV0dkVWSzFBMm1maXJ1bFJsM0lQVnp3a2ExejUwelJENy1YQV9qOHNNb3RDTERyNlpFWllnS0lieGJzYjFpS3lIZmhQQnJwV1RCYTRLd1htcUpPb3pMVjV1S2ZXMVhEb2cwM1JmTkRUWDBpRXkxQ3FzWnpjQklqMDdYc0F3?oc=5",
-      "summary": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues Stamford Advocate",
-      "date": "2026-12-26 03:38 UTC",
-      "category": "Pakistan",
-      "source": "Stamford Advocate"
-    },
-    {
-      "title": "Pakistan Cancels Al Jazeera's Office Permits After Row Over Militant Attack Coverage",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaklmcFNpS1JJeUVZTFVDc2R5OHRXS184Wl9YaFlxTXlnLTFCMlhZT1JQbnRjZ1pNdFBPQjl4Y2l1b29pbGhXbndCeW5rcEQ1WGxCd1BINk5VVXhtc2h1NGdrc0tQTE5QVDBUVDR0UlhQRm5hNnp5WklQVndCNGNjVHJ2bU5sZXowUVdndk5GSzk1bHVPNjFlWm10YlB2OFU4VndLenNtSUVLR01VdVhNMG1vaFJ1MmdiM1RZU05wbDZDUkE?oc=5",
-      "summary": "Pakistan Cancels Al Jazeera's Office Permits After Row Over Militant Attack Coverage NDTV Profit",
-      "date": "2026-12-26 03:06 UTC",
-      "category": "Pakistan",
-      "source": "NDTV Profit"
-    },
-    {
-      "title": "At least 27 killed in Pakistan funeral suicide bombing",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVnlGbjhacmlOZXJoM21OWXVpaFFjY2ZRSWctb1EyLUNRanN4VHZZR1JMaVJzLUZBQXZTN2NyWnNpdHBMd1QxeFZ4UEliZjIxeExsNWNMN0RVa0VmMlhrUS1HcTMxN1B0MkRKNmp3ajdVb09LV3pRSzJkTGZtczhqb0JXTFYzaHJMVVpnbURLX1ZUV09ObGo1MnhuU0NEcmtGdGhrcnVmT015Zw?oc=5",
-      "summary": "At least 27 killed in Pakistan funeral suicide bombing 巴士的報",
-      "date": "2026-12-26 02:58 UTC",
-      "category": "Pakistan",
-      "source": "巴士的報"
-    },
-    {
-      "title": "Pakistan closes Al Jazeera's Islamabad bureau, network condemns move",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLTN6ckg4NmNYVy1TNkJDVVY4VEZSS1k2V2RuSzNJM1BrQlVIR2dHMTZ0WC1LbHRHUGNKZTFZQVFiUU8wanpHOW9sZ0ZJRGhSVFdqTTM0UE02aDdvS1NkYkpLSlVydDhaY196bjJod0ExLVVKTWRjaUxseEdiTV92bDNoRXdWZGlEaEcwSEt0S1BFRWxFRTY5UzN6NGJrX0N2VVVjb1pkQ1cxTDVGSWNNUWRMYkREQQ?oc=5",
-      "summary": "Pakistan closes Al Jazeera's Islamabad bureau, network condemns move The Business Standard",
-      "date": "2026-12-26 02:50 UTC",
-      "category": "Pakistan",
-      "source": "The Business Standard"
+      "title": "Turkey could rebuild Syria's air defenses, Israeli researchers warn",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91S1hRam5Fb0VsNDZQb0xhNVZKem5qemdTSHhmZV9iSlJuR25RSWgxMDlWaWdUN21reGZYZ1NHdGJ2TmE4dUtqZFFZdklTazVOWS1iSVlhUy1sMWtP?oc=5",
+      "summary": "Turkey could rebuild Syria's air defenses, Israeli researchers warn The Jerusalem Post Opinion | Turkey’s Neo-Ottoman Risk WSJ Special Report: The Syrian Air Defense Array: Survivability, Operability, and Restoration Potential Alma Research and Education Center Turkish air defence systems in Syria could challenge Israel’s air superiority, study warns Daijiworld Turkey's entry into Syrian air defense could threaten Is",
+      "date": "2026-12-26 03:24 UTC",
+      "category": "World",
+      "source": "The Jerusalem Post"
     },
     {
       "title": "Cockroaches, memes and cricket: What got India talking in 2026",
@@ -138,588 +594,132 @@
       "source": "BBC News"
     },
     {
-      "title": "Heavy snowfall cuts off parts of Gilgit-Baltistan",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWVdsTjNqbmhobWlzdXRZYmlva3A1T05ocjBTb2dWM0V6NUZRelVldE5LclZpMGVsT2pkd2dBa1hGbnZXb0pfQTZoam5HUHNOZHNBUUNWczR3aFdOZS1QTkRYRHpCclRtU3dQQTRmeW80VWxNUnk1d1Z3aUtnblZmNVEwNXNzMXBLQzJJ?oc=5",
-      "summary": "Heavy snowfall cuts off parts of Gilgit-Baltistan Dawn",
-      "date": "2026-12-26 02:43 UTC",
+      "title": "Slow recovery",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43NEEwbkxuRXNmZ0NkemJ1ajJYdHNrMXMtYjBCMUdHT2l3QktILTczM0tJSDRUUGMteTl5Z2Vwdnc0UUFWRG1tUQ?oc=5",
+      "summary": "Slow recovery Dawn",
+      "date": "2026-12-26 02:44 UTC",
       "category": "Pakistan",
       "source": "Dawn"
     },
     {
-      "title": "Christian community’s role in Pakistan lauded on Christmas",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT21tMHRvTzgtVXBNNm9UZ09yc3BMdHNxWFNQQkhiM19SN05TQnRzVHZ4M0xuSlRmTmE4OVd2Zy05TDdhYm93djlMZjFqbk9lMFh6X1dod1ZzajFhend6RnF3dzZ6SmtBMnltOFp4bXFoam94YVdjSEhJX2R1NHY1b2txOHFNLXNQTkFYUEJHWk5oaU1FYlE?oc=5",
-      "summary": "Christian community’s role in Pakistan lauded on Christmas Dawn",
-      "date": "2026-12-26 02:38 UTC",
+      "title": "150th birth anniversary of Quaid-i-Azam celebrated across Sindh",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FenNzMnpYTU5NOWJ5aTRJZVBVWEhNMXJiYkRjZUdrTTBkeDZjdHZlMEc5elBFMmtQQmt4REp0eFc1QWdqb1kyTg?oc=5",
+      "summary": "150th birth anniversary of Quaid-i-Azam celebrated across Sindh Dawn",
+      "date": "2026-12-26 02:42 UTC",
       "category": "Pakistan",
       "source": "Dawn"
     },
     {
-      "title": "JUI-F protests in Balochistan over Fazl’s detention",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTFE1Nzlpc2RuV0MxQ3diZmNuZkhHNG1NaUphXzh2NDBKcWV1eUVYWndxdUVfbjJMZERIMDZ0enBaSDdlY0o1ZGFzMkdZM0dpRzQwM20ySW02WngwaTlMSDBlVWp0Smt1SnpXRE5KYjVOZGZJeTByMWY1a1lBaU5tSWM4QllKRG9SaFhyRg?oc=5",
-      "summary": "JUI-F protests in Balochistan over Fazl’s detention Dawn",
+      "title": "Maryam urges youth to recognise Pakistan’s achievements",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuNzR1U2FfcnlMYWhkQXpCN1I0VDF6Q0VJV1pvSGc4ckhkRDMxSDFqU2RFTm1nZVVzV3VhWFM0UFByRUhnQ1NqUA?oc=5",
+      "summary": "Maryam urges youth to recognise Pakistan’s achievements Dawn",
+      "date": "2026-12-26 02:42 UTC",
+      "category": "Pakistan",
+      "source": "Dawn"
+    },
+    {
+      "title": "Promises and lies",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE13SFN3TmF1ZFpnVG14ZXByTU5FS1o4NHU3ZnptNEo0RkxDd3JHY2hPamY5SXp2QnNCR3kxaHEwaXlUR2lVUkljRA?oc=5",
+      "summary": "Promises and lies Dawn",
+      "date": "2026-12-26 02:41 UTC",
+      "category": "Pakistan",
+      "source": "Dawn"
+    },
+    {
+      "title": "Nikahnama reforms enter final stage of review",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBncU9hbFFRTzlLdkJVSDY1YngxM1RJbXhXbGlSMk9Cb0ktSDlHcWp3THA1WjlWOEc4NTl0NkNoX0dOaTlidGxfRw?oc=5",
+      "summary": "Nikahnama reforms enter final stage of review Dawn",
       "date": "2026-12-26 02:38 UTC",
       "category": "Pakistan",
       "source": "Dawn"
     },
     {
       "title": "World rallies behind Pakistan after deadly KP bombing",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOekxiOE1SXzM2MGljU2RJdldfbXpiZXh4cjBJLUxFYnVUX1dLc3hpMFFybDhwaGtKMmVwaHd1VTBtS3VoTDNhcXoxOVNJN1NBNlJKTGt3X1dvbHhYMW5MM3Q4TmpiMV92emh0eGRkcE1LU001V1R1bmlNX1VZN2tlRXFjODB0V0cxcDVGYmh3VUE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91Y1R5U2dyN1g0UGZ0aVRXTkpDekRlb2FvMldWSUZHb0wwNVRlVnRBYWdmZ20wenN6LVZWYk5BeXdSOHZvZldleQ?oc=5",
       "summary": "World rallies behind Pakistan after deadly KP bombing Dawn",
       "date": "2026-12-26 02:36 UTC",
       "category": "Pakistan",
       "source": "Dawn"
     },
     {
-      "title": "The ME crisis: a missed opportunity for Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbUpVN0xVSXpHblVDZmotWm9ZNEV1ZU9tZmpIVEdzbXo5Yy1PMUpseFQyeWRwcmVwc1FkOWpsZTV3OUN4SG94cVkxdW90eDExT1FMbERjUjQtSmcybGt3SS1PM1RMaWNiNDhPQ2tQQkU5MU1vVTMtbGh0RWFyY3VndWl1U1NRbWlEX0NMMjQ2b2HSAVZBVV95cUxNUklZQjh5VnY1cG1RVnpranhhbWJ3V1RFc1ZuSzgtT3N2bGluUU9XRTRwaU45RU9nRUNtYlRPaW8zalQwOGhuSjFwQWV5TmwyMnRCZXdKdw?oc=5",
-      "summary": "The ME crisis: a missed opportunity for Pakistan Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
+      "title": "\"JD Vance Tried To Call Trump During A Rally And Got Sent To Voicemail\": 47 Funny, Funny, FUNNY Moments From This Year In Politics That Had Everyone SERIOUSLY Cackling",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YWHZzSU9IMDdHdnQxZ1hEYWxUWWtvOXlWUm54YkFpMXBNYy15TUxXS0I3MDJVSGxRY1htU3ZiRlNFYlhGUTBtYUk2LXQ0Z1B0RnN4R0c4X3hkVmxMa1lJMHlYb2VtME8yVFBXdFprWFJoOGxyUk95R0phYw?oc=5",
+      "summary": "\"JD Vance Tried To Call Trump During A Rally And Got Sent To Voicemail\": 47 Funny, Funny, FUNNY Moments From This Year In Politics That Had Everyone SERIOUSLY Cackling BuzzFeed 2026 in headlines: What were some of the top news stories in 2026? WXLV 26 standout moments from a rollercoaster 2026 The Telegraph 2026 in photos: Headlines from the year that captured the nation USA Today The 2026 Approval Matrix: We Had a B",
+      "date": "2026-12-26 02:32 UTC",
+      "category": "World",
+      "source": "BuzzFeed"
+    },
+    {
+      "title": "Greene on 2028 race: Trump is ‘last endorsement’ Republican candidate would want",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYkxGeVF1aW5ENnhCTVRFZW0zWFVRdl9jSUJ2TVRpeVd2VXZEM2p4SWthbWczNXZ5N0pZU1VqejVzeUhITnQyc3FuV1FwX1lzUlNzWmlwOHgwbFQ2Nld2VnJhVmJ4UFZCNkVncEJodEtJOFZwcFdmS0g0eDdNN2J1cGs1Ty1feXPSAYwBQVVfeXFMTnZwRmQ2R3l1SHJDZkxRWFFOT3FDZ3VxcmN5cnZ0X0tIZk9TV2FLTXo0SzlKUlFBQVphT3JkZ0dqMzJWS3ozdm9kTFh3RTJITnRzaWZjTzJPaWpDSmp0V2JuWVFLa3B0bVhzQXVHaGJwbER6VjJRQUxSZmUybDV0V0tscmF1NmM4ZGhjX0M?oc=5",
+      "summary": "Greene on 2028 race: Trump is ‘last endorsement’ Republican candidate would want The Hill Greene warns Trump could hurt Republican candidates in 2028 Tippah News",
+      "date": "2026-12-26 01:50 UTC",
+      "category": "World",
+      "source": "The Hill"
+    },
+    {
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5",
+      "summary": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message AP News See more headlines & perspectives on Google News",
+      "date": "2026-12-26 01:32 UTC",
+      "category": "World",
+      "source": "AP News"
+    },
+    {
+      "title": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ09idXJwemc0WEYtc29Jc2RPZGN5M1JjSWdoZThpd0hobWtHdEUzZzZtTHZNZ0V2OHpXcVhkMG44b0JFTi1Qcld0c21oSEhNWWM0a0U4OXU3ODhLWDdEbUtXaWNqVUw2T2hqT05TMUp6SmtaLVVBckEtb3dMVUJORmwydzYyc0ZMZlBoMlI2bnJoVGZBX19COGdEWXZibFFGQzVZc0UtWlZxNlhfSjIw?oc=5",
+      "summary": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession AP News See more headlines & perspectives on Google News",
+      "date": "2026-12-26 01:31 UTC",
+      "category": "World",
+      "source": "AP News"
     },
     {
       "title": "Made in Pakistan, delayed in Islamabad",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTlp0NGhvZTFOdHYzWXEzTkJYeEhwRzlmak9jbk5ESDU3bXJSRjNoLWJnYWVsTEJ2QW1RVkpLNzVhSWJOSTVST0kzMWNxeWxOWjBkT2ltaWdsZnNYajVjY1ZRb1JibXU2YmVOakxXOUJrSG9yRWtOMTFtUTFKWUtHR2RFRdIBVkFVX3lxTFBCU0ZxOVc5bzJ6dTlpcVZFZURETEwwWHd2VVNUdlg2alUzQnJTS0FhbkJsZVFaNllsUVF2VTdwUDZkOXhTd1cyTC1TdG51QWV5dUFsMjVB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJUkpEN1NBSFBhYXVYVW9COHdEVWxvLXJqNXBCdE9vdGViQ3lpay04a1ZIVEFtbm5pM2t0UzdtVnpmSUpjQ0xlMk95X3U4djZZ0gFWQVVfeXFMUEJTRnE5VzlvMnp1OWlxVkVlRERMTDBYd3ZVU1R2WDZqVTNCclNLQWFuQmxlUVo2WWxRUXZVN3BQNmQ5eFN3VzJMLVN0bnVBZXl1QWwyNUE?oc=5",
       "summary": "Made in Pakistan, delayed in Islamabad Business Recorder",
       "date": "2026-12-26 00:16 UTC",
       "category": "Pakistan",
       "source": "Business Recorder"
     },
     {
-      "title": "Quaid’s vision, democratic struggle made Pakistan a reality, says Governor",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR013V0hLWHRFd3E1UTFvT0FGUTA1ei02T3NpdFJmUmM2alhkb2lBVUdBWDEzdVIxaERBOFNSb1pBZ28ycnFtZjRiUHFja0JWWjByajRJWm5JWExMTWl0UXhvVm5UUll4WFJXU2oySXU5NEhSWmJDeklIU1U0YnJSbFAxelhiMzdhTkgyZWlLTDd3M0R5ckZkVWo2ZTVDdXBIUTloS0dTWWotLWlucmRCWdIBVkFVX3lxTFBhcEZHZ3pLeDBRcXV4cTFtS3dZXzlXVE9rOWdUUVlIX21VWm1SUWZPQmg4U283Ynk2cFZiTHl1U2pBNXBnYWVnellUdjJQNGxmd3EyVWZR?oc=5",
-      "summary": "Quaid’s vision, democratic struggle made Pakistan a reality, says Governor Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
+      "title": "West Bank Christians celebrate Christmas amid attacks on homes and churches",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcDBzUDhzdDk4MFR4TTJ6QTloaUt1d1dwd1JDQkN3TktKMGVleWZhTjFmc1pESHNFV3c1SXJsTWhlRVFLOHdJRHdxdlZsTVJkVEY1TW1LaGlIZk9tdl93N3dfQVNoejJhcURuS2ZNZ1UxSFgwSUlKVWFwckNHd0p2Q2o2V3g1aGM0YkJVQUgxWGVHQkJDYVJzcXQySFZ2NE8xa0NjalFvVWtwX0J3OHc?oc=5",
+      "summary": "West Bank Christians celebrate Christmas amid attacks on homes and churches PBS The road to Bethlehem Al Jazeera Palestinian Christians share what Christmas is like in Israeli occupied West Bank NPR Thousands gather for Christmas in Bethlehem with cautious hope Politico Bethlehem celebrates Christmas with hopes for post-war turnaround AFP.com",
+      "date": "2026-12-25 23:40 UTC",
+      "category": "World",
+      "source": "PBS"
     },
     {
-      "title": "CM vows to build Pakistan in line with Quaid’s vision",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRmJuQUVJUC1MVXVJR2NiQnNZby0tQjJ2X0ZXMGp6NkhQcnFtSUMyVTgxdi1vd2ZGZUdsN05Nb25iRm1VaVhNWjVHWmNyNm9GSFF0TFJhbS12WVkyRGR5OURHV2F1eXM5Vjl0MWJJZkVEZ1R6ejV0UV9JNkx1Y3dVeVhTMVpMSEVIQnRQSk15VTBiazNTR3A40gFWQVVfeXFMUGhneVk0a0tuTjN5ZF9Ra1RqVTNiZHZFb0owOVdDTlFsVzdIQS1CQzFkQkQweFUyVkNIaXRFTjQyY183WkY1a2l2NVE4T1doU1JKdFQtWUE?oc=5",
-      "summary": "CM vows to build Pakistan in line with Quaid’s vision Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
+      "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXQyMTF6NktEM2NBZWF6cjZPV01ZUFkyUHBSNUJZVEVBbGxzR0dqaTE1ZEprMXRWaW9MX2dvZXdQcG1lMDF4Q0wySGtvMTNxS3JqaWJkTFNmYUtnamMtRGZpaGdYZTQyMmkxSmJtVjd1SEdYNjFIZUlfbUt3TFdVb0llSlJ6bmlqVy1qQ3o4UXpVSDFIS3NQNU0taFZ0UEdnWnY3VWhfVXFmeHNIZWJiS0Y3MHVWd9IBuwFBVV95cUxOX0ZmNk9EY3BWX0xCS1V1U2FmREV6eFJaT0dfbVlzWmdxbkszNHFuajVhVnh4VmRON1BrTWpTSjFsWHdkQ1FjTm1TcW4tMEVHR2lUSktlbVpFSl9VRm5pQjlEd1kyVmZZeWNQSXRCbHAxdmt1X2N4czYyS3VqS19VWURFdUVlZ1JLLVV6SmhWR2xsMFdCVU1qRVJfXzBvQ2tENnNQNkFmd3hzVkRKQ2E3SXdESEJ6OEhLQXE4?oc=5",
+      "summary": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report Fox News Putin signs decree to conscript 286,000 Russians for military service in 2027 Українська правда Russia to Draft 286,000 Men Aged 18 to 30 Under Putin’s New Presidential Decree UNITED24 Media Putin Orders Conscription of 286,000 New Recruits in 2027 The Moscow Times Putin raises Russia’s military draft target by",
+      "date": "2026-12-25 23:22 UTC",
+      "category": "World",
+      "source": "Fox News"
     },
     {
-      "title": "Pakistan’s strength lies in diversity: CDF",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPenpjTGpLcUJzRExsNUhtSVhSZTBQZl9xTDhjYko3Y1hxcTc1NDB3dGE2azhLR1l5ZEZqZDQyUEZnNEhYM2lZcVRHS3FfSTEwZ3gxTUdxcmlObFN0NlBhVXRxeGgxM3JhRkxtXzNjSEFQZHFqTVR6UHFTbTF0RjJqN25VODRMYzDSAVZBVV95cUxQRzl3dEEtWkpURVdCdkhqZkEzckhpZFhIYy1WTjBTckpIQXBxR3liWUJWMl9WVXJhSnhYdEdXOVllMVBjM25fWmNlSVY2UVhwajNEUVU5Zw?oc=5",
-      "summary": "Pakistan’s strength lies in diversity: CDF Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
+      "title": "Trump Admin Offers US Tourists Consular Help Over Maldives Christmas Ban",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTVZGaF9QalhDYnJvRk1yUEpVeDRSa21HQWZ0Q2FfOFVGeTQtQXNRYWVIQkZ3bWhWLUVKQ01oRGxTVjRKZW0yOVR3cjFvSE1Ydy0xTEx1VlNEQmpCMFNPelUybXVRbzZIeTBTaXhEMzlDYXFvMk1rbE9LcUFFemFaMkpSX3NSeWJPY2VSMG9hVm9fM2trdjlGSDhLb3lxOGFaTXdjY3pBRjZ0UQ?oc=5",
+      "summary": "Trump Admin Offers US Tourists Consular Help Over Maldives Christmas Ban Newsweek ‘Contrary to Islamic faith’: Maldives orders Christmas festivities shut down EWTN News ‘Contrary to Islamic beliefs’: Maldives bans Christmas celebrations nationwide The New Indian Express EXPLAINED | Did the Maldives Ban Christmas? Why Was Its Official Tourism Website Still Advertising Santa Claus? Open Magazine \"Issued Without Approva",
+      "date": "2026-12-25 23:18 UTC",
+      "category": "World",
+      "source": "Newsweek"
     },
     {
-      "title": "Pakistan has earned great recognition globally: CM",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWmZFMVBpTV8xUm9SeXlyODdOQl9NRWZIa2ljVy1SMFlTSFpULTVTVVM2NFhxOGd5eUhHQ2ppS19XN05oeExIYUZJUURCZmRobHBscFBSMFBReDAtRU4xUWx5X1o4dnBPMkFkQjhfczZnNWh2VUdFWTlzdUNlaDNWUTBlcXMwREo0czBQMmUwVnhscWfSAVZBVV95cUxQblZqMC1BYl9qWFJCWWZZOEZ0U0lORTZURFIwbXIza3JQQ0NuaWUxOFQ4bUIxYUE4UlNNcWxXOGhGQU4wanptcGU3cEhTOTlkQlpnSFYtQQ?oc=5",
-      "summary": "Pakistan has earned great recognition globally: CM Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "‘Christian community plays a positive role in Pakistan’s development, service’",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTXN4ampoR3F6OUhZQmhqZWVoaHlhSDJMbmJnV19IeW1iSWhpTzl2OTRZWnpXN05LQWFHRlgtS19GZW5iVURKbWZUY1puZC1EX1Zld1h6ZHdZUFVDc04yRGt0aTl2V1c5Q3VvV3FpSC15YVBaRGJ1bllWV3ppRmQ2TzhUY0lzc29zc19XQVhxWlpsZVlhanRTUmNHdFF0Wk03NnRBYUpNRW51T05xcW5ILVZ2cnrSAVZBVV95cUxPNDZQUmVjQW1ndnhodHMzeXNhWjZtOXoxWV9qN3lFN0ZHcXFYR0NrTlBJNF9xandQeThqS1dyRzNOem0tZzF3WEJVeTJQeUxhV2RXRlFqUQ?oc=5",
-      "summary": "‘Christian community plays a positive role in Pakistan’s development, service’ Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "ISPR releases promo of documentary on Quaid-e-Azam’s life",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNazhIbDNrMDFCV2p2RUkwOVFDZFFGZnlPMDYwd01tSEpZWEN6eHpPdExTM0FhN1hWR0xLWEc4WUNhV3RhdUV3TzdKTzRka2dkeUJvcGhCUnZwdUxzakJhVEZUTDNtWF9raWUyTDhGd3pxa2JDZE9WdG1iY0YxVkEteWp6YVZHalFLQW5TRWxZenFNQTc2cVB1WjRMMGrSAVZBVV95cUxOR0JhVGxiVFZMWS0tY3FaMVpYMlZIM1dKSnZFVnZBUVcwdm9xNy1mN1A0NjBRVE1NdFZPaE9LN05fenZuU3ozcEVEamN2UzJPZnlGLXo0Zw?oc=5",
-      "summary": "ISPR releases promo of documentary on Quaid-e-Azam’s life Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "PM reaffirms commitment to empowering youth",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbjBZMGI2bjBvSzNBT285WTFocy1HYmVVQjRqeExtcFhMUkF5bUpRYzdqbzdJUVJFUzJadzdpU1RWNUhSV0dTd091QWZJRkQ2THhiN3VwZEdnRlVmdjZEZlJVVVV4VFVFMnFGVlQyVFA4djR2WnNnOFllVjBkOExWYU9Ga0I1RkVOQ2U00gFWQVVfeXFMTVJzY05WNFJkdTY1TjlyV0huMVF5Rmpoa0NlNVg5dW5WWl9xQWs3VGRwV2lleGVoajZpTFVJMXBEU29uMkRZcmY1S1IzSklVa2dnZ0dKdFE?oc=5",
-      "summary": "PM reaffirms commitment to empowering youth Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "Speaker PA calls for national unity against terrorism",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVkQzMFRUZjVxcVlsYmpEUzRpOVRjM0R2Xy05aGk5T2VQTjhFQjJ3MExJQURldlNITnF0emVRV0Y0WUVOMGRSX2J2Y3JLWWM3ODFTY1E4blBfdEVXLXItckJwbFpiMEdraDlUZ0s0R3puT2w2b3lWWnI4TFBPb0NPN3V4dzBGc3NUN2tHUF9CNGo2c1V6NkMza9IBVkFVX3lxTE9paGVKWDdIVWgzenU5VUgyVnpoSnJqVHlmOVBPMy1Wc1JxVXc4RlBkMGFveUV5X3libXlEMlVPSHRISVJ5SW9pRW5VaTdnX0x2V0RrZ1hB?oc=5",
-      "summary": "Speaker PA calls for national unity against terrorism Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "Action taken against Al Jazeera over liaison office violations: Tarar",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR3RqRDZCcjlTMGF0d0ZLbG9jSW1OTE9MWW94THZXTlB5WTZTckJyVmVSc05ULS1XODVQSTFzdnpyanhOVmwzM3dIQzZQaUpuc1JCVHk0aHgzenBMYU9tNHVlUzBaVlFNVUdmTks3bTVNMG1tUEJOSUM4WUM0ejI2cktyRnA2QV9HQk1SS1l2ZzllWlg1R3ZOcU9BdWVkcTZmazNKTHVfdXdJc1E30gFWQVVfeXFMTlJ2aEVXYlotOXJWOW1lcHltZ3RiUlhJZTJqNHY1TnBNSTRKVW5yUEI5YkMwSE40OUhVbTRNOHEzcFhuUzdueVdlVEpLTUl3QjhFcUxwN0E?oc=5",
-      "summary": "Action taken against Al Jazeera over liaison office violations: Tarar Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "Nasir pays tribute to Quaid-e-Azam",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnSWpWZ01kOUFZUFo2aWQ2dGxjZ2FuamdSeHpBR0FVbUN6NnRwQm4zYWhncmJIX1N5NkhNbktqSVpYXzVER2oxb0dTUHUyTnpEeFFZdFlNSExIQjdtZE9JLWI1WHFuc1ZfVjRxdTVNaVhoUElUS0JBZDR1aEpOWnfSAVZBVV95cUxOcUtmWm43VWJFbE15WkdyNnZ5emk3cVFSVDJKLVVDM1RiUXRJVHFzZkc0MF85b25MR3hfRENKN0oyMk1feC1ieGIyZ1g4ZkE2dHBJTENvdw?oc=5",
-      "summary": "Nasir pays tribute to Quaid-e-Azam Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "Karachi flour prices defy official rates, says PTI leader",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeDJMQ1U3S3puYTNkc2ZHUTRaQ1pzM0xvS2FXZWh5MTFfc18wVkxhNDhYMmZwRnZpNzZfcUlVdjJYWjdtZS1wN3ZqdElRVzU1cTZQUDdaUFhKZVc2SmhzUE1PVDdkRzl4dEpkUzNWZWtjblEwdW9hQzNJRFo5RElQU3hHSVlRYWJDdzN6bGhaY3g3UnNtNFFjaDhTckXSAVZBVV95cUxObUUwUnp0ek1nYWlZaWtFZEdLUElGMWh6M0FJTzNRRFEzVVBEbFRfczhJaFBJalVoMTFNUU94cEJfbjdmQTRNMndZR0ZRQ1Z3NUVZZUVXQQ?oc=5",
-      "summary": "Karachi flour prices defy official rates, says PTI leader Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "Aurangzeb calls for upholding Quaid’s guiding principles",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ3Y0NWdGTXhYREFTa1J3S2l6R3BITl92dUNraVJXcm11SFl1OG9wT09MOUZGQ0hYY2xGTjVmc1hYcThNUFVXbm1LbVdNWm9YRk42cFBSTDFGWm1OTkdjTm1NRXZFVWdJQkE5aXRVQXZqdUFYMTlMaWNEY3BWX3Q4S2haNTk1ajM3cVl5TVZKT0hRQnh4NFhQd0czMNIBVkFVX3lxTE92ZnZ6RzRaaHJ6U0RSckhpMmhRdjZXSjR1TGpSaV9TbnZfdjlOdUt1aTExS29vOEl0aXRIOW5FSHl4cjRCQ3dwTGRBdG9DNEFUd19jYmtB?oc=5",
-      "summary": "Aurangzeb calls for upholding Quaid’s guiding principles Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "EU condemns KP suicide bomb blast",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9paDBXRUtVT3NJbWc4UjdESmY5SGc1UnZZczZibVJ5SktiUnpmOUZSV1dDTHZXM0VQSGZCVjUzMGRzay1zOEl3eFJvcVNWLV9pdzJ5NzFGOWRUWmlsNWNTWkRCQkZiLWFXS1dEbEV3TzVSTlUzdlVpT2JCOXRFZ9IBVkFVX3lxTFBSXzRIWHRXbllXWFI5cmo4M05uVUl4U3dkYnNlVnN6OFZoYkk2Q2p1NEljRjYwSVg2R0J5LTh6X0piTXl1YUd3WV9XSEZTOW40X2d2RHZR?oc=5",
-      "summary": "EU condemns KP suicide bomb blast Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "Fish harbour protest enters sixth day",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUXhQTXY3OHRxTVRYenZlbEtrdTN1NzctdjBKaEVBNms2SXRTZHNzMHB5bVR0dXBQdFJ4ZTFGcUtVanh5MWRVWXVaRXJaTTVKczFVRm12NmQxb3BLVE40WlI1SVdCRnJyRmlXZ28zcEg1UGRnUzZLcERVcHMwMkdNenkyWdIBVkFVX3lxTFB0eURlZjRHcFJBOHpuV2t0ck1uMWhXekxZRGdaMDRoWjJQRGxZeU1oOFpKWFl4a1daX2tZR0xQdEhrLU8yaDRjRHlGSURQa2ZsSE5YUmRR?oc=5",
-      "summary": "Fish harbour protest enters sixth day Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "Regional Directorate Office of HAS: Flag-hoisting, cake-cutting ceremony held",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd3d3VC1KdUNUNGtfa1E1Wk9reHlzLWIyWWsxRXhFbmVqLUhUeW5zSzRwZXRoLUhhcDZMeEZtWC00MW14SFlkdHQyYVRJNHV5WVhIUnoyUWJWdmFHZEpRLUo5d2tkTmYwSFRGRWRwYllZdmJ6bk1YalR1NDRxcW1URjF2eGVnal9fWkUxMUJhbTZOTWxZOVZSVEd1UklWRXdQY0I3RkJncnhUOTc0TVQ3a0xNZ2Q4d9IBVkFVX3lxTE94QmJ4YmVkUHVsYS1kYVphOEVqMzZkM1N0ZC1BMUdsZ2k1WTFPT0ZWOGJXeTFJcGJnU3dwZzh6cnptX29SYmNRRXppbkFCV09MWEVpRHJB?oc=5",
-      "summary": "Regional Directorate Office of HAS: Flag-hoisting, cake-cutting ceremony held Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "The Weather",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByWEJZUklCRndudHozMFhKRXMwVmpUUTdyVmpnZGtYZzdhUzkzbHMzSUNfeHFmQms1TWRhSmlESFNEcS1xVUNXN01zSWIwYzNTUzlHSTViN3FZNjkzUFhsNtIBVkFVX3lxTE83VkptU3ZoTUhQcGllMGFtSHpfZHpxMWU2TnFXUDh5ekR6aEMtbHN6TFpVN2ItYmhGeG1ROW0tZ2dzZXhienNWTGtNd1U1OHlZMzNWV29R?oc=5",
-      "summary": "The Weather Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "Punjab illuminated with lights, colours, and Christmas festivities",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT0UxYWdlUWxuem02dUcySWVfUE1ucG9oc2wzbkhubVZacXhJcTl1akdYX2Z1LVhETmRaMDAzT0Q5NTNoWnQ4QUtXMmdaSzA3SDI1UkdmTDk1UTB4ZmhVaUwxaXN4bEZFM0pybVhYWFE4dHhsR280a3dDVFAyOWhTMFh4T0huVlZCcVphZm5VbVVKQUxGaDJ0Q3pWNUxHcVg2YnBmWGswWdIBVkFVX3lxTE1ZNmpHSTNTRHpMWklHUHhselIwMU9VZlJYMWZBUzBpLURFZTYxdWVqbTM2MUs5REFpT0xLQUFZR0lTT2NfZjhUMWdzUXpyb1dKQ3haVEhn?oc=5",
-      "summary": "Punjab illuminated with lights, colours, and Christmas festivities Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "Severe cold wave grips Balochistan",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyWHBDZms5VFBvblc4aVJFOHQ3OGJKNmxrT19UbjU0b090YWcyWWNoWHphaHFDMGJSblAwcW0td3dlY3dmeHgzempNaEZ1VmZySDRGbEp2cWpsUnBkZFFiSHhZeFpKVDVFa19DV1FLVDA1eS0xQzkyQlRLLU02N3fSAVZBVV95cUxNYWJMeEs5OXFwbXZBcmZIWHktaGVJWnZEWm9Qc3lkQ3hMRnBzYWF3TXktQ1BMWnVFVE5PclM4OEpTT2E5Nlk0akMtQlpQYUpmTDJDTkRUZw?oc=5",
-      "summary": "Severe cold wave grips Balochistan Business Recorder",
-      "date": "2026-12-26 00:16 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "Pakistan orders Al Jazeera’s Islamabad office closed as network condemns move",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNakJNZGc2Mm5waEY4bUw4cGxIS0xWNGxIT1lUdlR3SFhyRXEzYXJKUHlndlcyanRLLVhjZUpRNmt1a19FeGllR0toUDNla3JSYTVwSTJYQ29aOUFCWjB0Uk1ia25ZR2NBNGJhWHN0Sy00S3FPbE95c1V5aWhSZzZ5dS14NWNsNk41ZjZOaHFkajI2LXdrT2tkY2ROQnE?oc=5",
-      "summary": "Pakistan orders Al Jazeera’s Islamabad office closed as network condemns move dukagjini.com",
-      "date": "2026-12-25 23:05 UTC",
-      "category": "Pakistan",
-      "source": "dukagjini.com"
-    },
-    {
-      "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUm9mWTg4VFpZdnVJYkJDMzlqdnY5Umo0eWhmbXpkZm5nVzc0SE5aSkRTSlFyTXI4UTROazlsV2R0bmM4aC1FRlIwdzJvaEpDaHFjZzVKdHBteFNFZDVhT2FTRmNaQkhQYmx0R0NzUjMwVDNsN1NSVkN4SkhEYWJDNkE2bmhKSzc1T19IamlDeWVkUVY0cTNQZTgtTS1mVTFMdG5IVndPSHQ1ZDM1QmpRWFdUQUQ5XzBIOWpXUlp3UUJyYTB6MVFTTGZucm05bXd6WjFV?oc=5",
-      "summary": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban France 24",
-      "date": "2026-12-25 22:07 UTC",
-      "category": "Pakistan",
-      "source": "France 24"
-    },
-    {
-      "title": "Pakistan invalidates Al Jazeera office permits",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdU5weGlGVjlDc0hGd3R1LVBnWVlKX0xFUVZ6NzZVaFFLMWtqME1oVnYwVjlFQXR0TmgzU0xDVFhYR0tyQS16UThVSDJ0eUJIeFNobmR0ZXVEcVBkbTJFV1JnamVFVEpkQjIxSjJwUmZnM2QzdGJpM2tlbWU1dm9lejE4YXR0ZE1EYS1N0gGTAUFVX3lxTE90MFVuVkFzMjZxS25sX21qSHRQSENiZ2RiNVVFUS1fenBpaXZ3b1V3YTZ0cDdKOXIwNlV0eDljTkZVVnBiNU5PMVJVaTQ2dThsdDJsSmZuQUJBbVg3c2RjdjE3U3dFQVlFMzdmeDZqempEYklxSEItbHo4Y0QxeHVkZVFmTVJOLWx4WkIzSmRadkNtUQ?oc=5",
-      "summary": "Pakistan invalidates Al Jazeera office permits The Express Tribune",
-      "date": "2026-12-25 22:07 UTC",
-      "category": "Pakistan",
-      "source": "The Express Tribune"
-    },
-    {
-      "title": "Building Quaid's Pakistan a shared responsibility: PM",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVm5ZMTZlaG56cVpmS19xbHFDSU1Kc1N2UGtXaXRCZXB6bGpYSl81QVVZREcyTzVjdDlNTGdGMGFGNHdlVVdudmdNRWFoYlNwZ1ZScXZOdmtndWNOYW1US2FRV01FeWlrOTNiR1p6VmlKY0dqdFZhUE12Qk9rSGZiaTZjbndNSmk3eW96TUNTNXYwZ9IBmgFBVV95cUxNOE1LUTZhOVo2c0o2Z3ZNRWRaektRS0R0R2NtazMzYXlTdFVFSU1ranJDdFlZc3NGN01KYVlNY0ZJOU1lYThyelZHa0lJMXg0dFR1UXQteVkxZWZfd3V2RF9aVXU4aDFDZDRPcDRyeW11Unc3WjJkRTNfalFJY1hvaHhzX2MxS1o2S040QkJhQ25FbW00TmhvN1pn?oc=5",
-      "summary": "Building Quaid's Pakistan a shared responsibility: PM The Express Tribune",
-      "date": "2026-12-25 22:07 UTC",
-      "category": "Pakistan",
-      "source": "The Express Tribune"
-    },
-    {
-      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc3lKa2V5eGprOUFwUnVyMXBmSWhmUzBvRXV5bWFlb1VvbmRUWWhqTDVFQW1wcVk4bjU2XzdtRGNwNnBkTTA0Uk54Y0p5cC1LazJpSTBFTnlmUW01TGlxMkVhOFdpZkltTm5WS0JDRnFTQ05FcVYtVzBTUTlYdElGamlRNzBRa2hMbWZFQkJZVHNxZVpWWjhtdDFhbUJVaEhNWWRkTTBFY9IBrAFBVV95cUxQWFRadW0tZ3haQWVsNnJqOUliZVdpdU51Mnh5ZUd2MDlqYWdVMHcyMFJvYTI5b25td1RXQi1GYkNZOW9MNDFoeVl4MjR4VjhXWVUxMU1JUzUyUlJ0TDJ5bl8tYTAwY1ZQNzI5NTl0eFBkU2JiLUpnR3pGSE13OHFvYkxreTZiclJrOUZWQThmQ3dMU2FuQTBMSi1CVGZtNmh6RC1Sb0NVMG0wV3p3?oc=5",
-      "summary": "Analyst criticises closure of Al Jazeera in Pakistan Al Jazeera",
-      "date": "2026-12-25 22:06 UTC",
-      "category": "Pakistan",
+      "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNkJWV3cwanc0bl9JQnVhN21BSlNpR0FZRy00ZWFWeTRQbTRDV0UxVVlDZVdVOHZRT2FJdm5DeElqMWlTN2JVcTFyeEw5czFNQ2xsa1NfY0g1a0VlejVHOTQwM0g2bGlWbDg0MnNkM19odVRZc1lGUTRIb05mTWw5VS0zNXRQdUtXVTBnRDRQall1dFZ6T1NEbHVBN0dkb2NqQ1JoTmN3RmFURlFFOXfSAbMBQVVfeXFMUDZmQzF0UGVtSThuWVgtM3I2Qk5BaDFKbEp0QS1FSWdiVXoyN3V4Zy05b3I4THZjNjVoMnJseWI0RGIzbFdJc2liQTVzbzZEMTl5aDJIQ0xHMzh6RnNVZWRIdnI3OWZYSWFwUFJ2RDFqUmR2aHZOWGpNa0RkRFlUN05JcnVxQjN0cmpWVzlQOW1aSndKYlhCTnpEUHNyS2Z1OUxNaFBUczRYX25ERlJsbjNNNmM?oc=5",
+      "summary": "Brazil swelters on Christmas Day as Rio hits its highest heat alert Al Jazeera Brazil's Rio issues highest-level heat alert as temperatures soar Reuters Brazil swelters under intense Christmas Day heat wave Yahoo Rio de Janeiro activates first level-5 heat alert, over 41,000 homes without power Euronews.com Intensification and expansion of heatwaves across Brazil since 1979 Nature",
+      "date": "2026-12-25 23:15 UTC",
+      "category": "World",
       "source": "Al Jazeera"
     },
     {
-      "title": "Pakistan shuts Al Jazeera office over coverage of Reko Diq mine attack in Balochistan",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZG1IX1FDWWktMGhEZ2pHUEVWTnV5NlZGUGVBckdkaUhIeV9vZm02UEloQTRKaWxSS0dzdEcxLXBZUjZUbFB6Mmc1bXZQaGJUNlFKTVFrbFZPZy0wSzVfR2hqLVBua2xKZVJIampMTzdiVWwta3F0MTVpejQ4WVIzalNaS2ZwQVo1QU1lTmZZR2F6SUtlT25EN2ltZFc3OFIzeVR5aVhRUHU2MVZkVkhyYjBsc214b1A5MjVNQnJWbjcyVFdna2RFZzhiS1FZNTIwVEdxTzdwaUttNXZqbmo0LS1PalBFTlhuSzJfcFZZTC14SUJU0gH6AUFVX3lxTE5YOFczWEV4OXVURUR2OW1ZUWFSZ2FvOGNEaG14dWhENlJIUjN0OFhWWnFzZ2l2OEk4UV9UYmJCMEEyZTh1ank0NUtDRDN6NEZLVFdHRXNtV1FtUlMwTkhsNkt1Nm1MWVl1bFZRcWZWaUtsR3dkX3hpNm5uSUlzZ3hTOHdDRkpYbno1bXZQV3FBTDRCWUNkYTg1cEVhUXRGcUpYTGpKS20xYU9qM0EtYVRBUTZ3VVNhWFRTMGFZXy1TZ2VWalNHQ0otdkxRNndHclhIMDM3YU80VjB5NjdrbHIyMWdIMjBxSnl1NjJCemxJT3d0X3JaSkJzc2c?oc=5",
-      "summary": "Pakistan shuts Al Jazeera office over coverage of Reko Diq mine attack in Balochistan The Times of India",
-      "date": "2026-12-25 21:55 UTC",
-      "category": "Pakistan",
-      "source": "The Times of India"
-    },
-    {
-      "title": "Mushahid announces Allama Iqbal forums across Pakistan ahead of 150th birth anniversary",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRGVVTGpiQW5Jd1RWS1M1NHZ4YjdKV2NCMGk3YUxZekYyTlJxMWdaZm5UaE5pNTNiRzB4SEF1dnNlNWF4T0dQTEFsR2o5RGw5VkdtYUliTmd5ZzlPdHZOODA4YnJCN3hudXRCS2pyNTEyNVUyTDh5UU43V2x5Tnc5VGpTSmtOMGdkWmZuRjVIc09RbFlXRVVIX00wOWhpMURyUzJjVHRvc2NTZVVUekQ5WjNXUmRzRkI2cVo4Mkc0Y1pEQdIBygFBVV95cUxPOHVsM3E4TWg4Q0NnbzAwMDkzcUhHMFVoM1o2VzFYSF9KSHhDQTlrdW5tMHZzTDZ6S2tFdmh3NGNJU254REw0bTRLWFJKTzdLSWpBOVozU3ZuaWRjWTBXUnhCeUR0alFfMjZZc0l6bFVxSDdGbjkwOWJzNGtfbkJ5RnZWSnF2THpkb2xoYkI5bzlGY1dKTktRR0x1c25HVzRoMFYxcXpabXhPZVdxU3d2WFo3ZzBiX1I3MV85Z3FaODhiUW5JTFBkM1F3?oc=5",
-      "summary": "Mushahid announces Allama Iqbal forums across Pakistan ahead of 150th birth anniversary The Express Tribune",
-      "date": "2026-12-25 21:48 UTC",
-      "category": "Pakistan",
-      "source": "The Express Tribune"
-    },
-    {
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "date": "2026-12-25 21:15 UTC",
+      "title": "Maldives permanently bans Israelis under new immigration law",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYkhrZWVrRTVQdUZWbFJlWG1VaFA5enEzaVRRRnBFV1g3VVJoV05lRndSRm10aFRpZy1fWE5jZEJqa0FpX2ZEaTRLSFI4S2dfX0lFTFBCd3l2NWZ5U0FPekNNRldSb0hHd1RLYnJiNFBmY1RtQWl2THAzVWdSMVV1VUdBbmp6dDVJYVVlWTBuZDdRX3pjQ2dEQURCckh4ejBfLWotMQ?oc=5",
+      "summary": "Maldives permanently bans Israelis under new immigration law New York Post This Asian country has permanently banned Israeli passport holders The Current Maldives makes Israeli entry ban permanent under new law The Siasat Daily Maldives permanently bars Israeli settlers from entering country PressTV Maldives immigration law: indefinite entry ban for Israeli passport holders and updated travel rules KarloBag.eu",
+      "date": "2026-12-25 22:43 UTC",
       "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDQ4VDNBTkw3WGNVU2UzRVpaVHBEbWp6QzNLVVB4M3FZQXNTYk41V0pwT3dNdjRfTHJFV0NXMm9YWVlUNVZsdndiTldjRy1uQnVrZmgzR21Qems1NlU3T0sxcVozZUkyTkM1RVlCMzgyMF9hZTVWdk1iOTdET1d1T2ZlOFkxR3BIZHVST00xRml2QVdNX1dHT2FhQzZsRjRzdTBEcDlWaFAzMjFWQnfSAbMBQVVfeXFMUHZTNmMwcDBDcVJlb3k5LWktNFhhZV9LLVhYeG1melBsbVVSRVRxenFQSDVmV1BRaDhud3hVYUxnS2NYYjJFX0JraXVCb2Y0TU9COGFIdTJWTFFQR2FMZ1ZfZThhbTZLSW94VjVLVl8zVVE0RFhJeFh3V0todHphTE5HRGNHendadHB1X1hjNjNwYnBocGZ6MEdiVVhMMGxWREg3Yy0yaFJURUJlQkhqTF9pb3M?oc=5",
-      "summary": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau Al Jazeera Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues AP News Al Jazeera says Pakistan office closure ‘serious escalation,’ urges Islamabad to reverse decision Arab News PK",
-      "date": "2026-12-25 21:09 UTC",
-      "category": "Pakistan",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Terrorists must be called terrorists, Pakistan shuts Al Jazeera’s office",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcnRqRURZOElzbWNEblplc0JFUkRLUnhMdG1iWGFFckR4bncwRmc3LTAzWjd3SjFmS0RDNkZKaXQ5UmdIcDJwanF5VnZVMUJOU1E4Z2JHeWRSbk1EaEliUTRXMWhfRHh2Sk13ajBQM2kxclFYN2pxYVB3Wjh0c0FTQk84dUU5VndnMGlTUjNRVnozV1ZHVEUxSlotMGxnT3ZJR2UwSFhyQXR0Zw?oc=5",
-      "summary": "Terrorists must be called terrorists, Pakistan shuts Al Jazeera’s office The Nation (Pakistan )",
-      "date": "2026-12-25 21:04 UTC",
-      "category": "Pakistan",
-      "source": "The Nation (Pakistan )"
-    },
-    {
-      "title": "Pakistan shuts Al Jazeera’s Islamabad bureau after Balochistan coverage dispute",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yYkNmZF9neVJRalU4UU03cFFKRVExaXZ2bnVkRjlzMjNLbzRTaGtuQk5ONVIyc0djclhqc1J0cGUtb3lPaHVJSHBqdmt6VzkwdHhoQ3Jsb19UTmtnRGFMTnJ0VGZUNGdZeHprV0dqeHp1bjcxYm5n?oc=5",
-      "summary": "Pakistan shuts Al Jazeera’s Islamabad bureau after Balochistan coverage dispute Khaama Press",
-      "date": "2026-12-25 20:52 UTC",
-      "category": "Pakistan",
-      "source": "Khaama Press"
-    },
-    {
-      "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb2g3eDh4NHVqNTU2VUxvbGhfQ21XeldSMXA5RDc1bVdJT0UwV3JtNldSODhlSWJudHBXSnVwZHZ5TW0wRlRRSHpKODNhZHRyWGtRZV9TaS1PaWFEN3k2ajNQNWVrZEJmQV8xeUo5Yl9hSnFMX2NoajdjdDJxTklWZ19fVExVUVF4T3lIM1dkV1VDTmdMU2t3aHlBUmVGYjgwX25Ja0s1YXY1cUhnV3pCcXRjOVg3aktNX1FzdmwxUk5aMThLc1hjRjNNQzVqU01hSnlza2lNSkJFdDc3RFdESEN3?oc=5",
-      "summary": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues The Washington Post",
-      "date": "2026-12-25 20:27 UTC",
-      "category": "Pakistan",
-      "source": "The Washington Post"
-    },
-    {
-      "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOek5rV1ZZWGVvc2dPdzU5ejFoNG5HSEJYMlpkTXhmal9xU092YmtSejFHMnhxclhrUVV2MWFKekZvYzA2OFVzX0ZXaDUwU0k4SWpZUjB6VTA2d3hHX2JHZzhlTDhYakdQR2ZMc1ZQbERsX0NUTmtkNF9tbmZpbWlhUkE3b3VveDhSZ0RRbDRlMy1Ub2pvbHVMaGo4M0ZObHU2eS1SV0JQcFk1RFJhcVBnc2VfQlFnTU11VHYwczl3dXVDN2RfY3NZNm5KcWhYVGVYNWo5ZlJHaTJaUXFYa0taSEhrN2N1OEY0RjhzWTRaRFZQRlF5eGtLZkJmOTd6WmRRaG0tYzl3?oc=5",
-      "summary": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues Bozeman Daily Chronicle",
-      "date": "2026-12-25 20:13 UTC",
-      "category": "Pakistan",
-      "source": "Bozeman Daily Chronicle"
-    },
-    {
-      "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTFZHdXpRNEFoMnpZX1BkbDBhdW5BVmNKWlZPTjNpRG9Ia0ZXdXh2ZzNmUkJOSFNLRXFRam9yS2UxVVlpNFFJNmlZNGlEdnRVcXA2d25FekYzdmRsWnlPQmoxNU5malVPVHJ1TEtNRHAxaEdTdWx4Nmc5QlM5Zl9NRExNQ1VrcmtRZS14YWRQc08tWWdDWklveXJ1VG9EX3dBRnN0eUdubHhFbV9mT1hodjA4R2RTMWc1R0xjNno4Tkx4Sk530gHKAUFVX3lxTFBSR3g2NVlXTnplNUExTjlFQldJaEFWLVNVUVU2djctX1htaVBOdEJkdDJHNXlSMElSLUQzck9zN3VDWDJaMFhpWGFHeUIyb3ZlNTZMT2o5dmtpUzJmLTdPc01hbWo1X2IyS2dPQmZ2VmtJUWNHRmhQSnhkZjRzNHpXeGxWMFM3djE5b0wtWG1XT3VtLUpQdzR3SEFZTmhVeG1BWUVxNjRoaGtTVmZSSkN6THBGZ3hLZUdZMzhpdWFEZHEtQXdiWkhycEE?oc=5",
-      "summary": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues ABC4 Utah",
-      "date": "2026-12-25 20:13 UTC",
-      "category": "Pakistan",
-      "source": "ABC4 Utah"
-    },
-    {
-      "title": "Pakistan Closes Al Jazeera Islamabad Office After Reko Diq Row",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQm00ckFQcmVvazNFczNMd0NES1JrVFJpTkhWR2dGNUNTcGxhQXotY2xHZ3Flb2NzbU9Qak4zS19oOEx5bC1zWC1nWGNKaGxpVkxHM3ZTMGhmamhDblNSTTZQVlhHMEhmN21Eb1lwUW5MMHdzU09KRFc1Vzc5Zmg5STlxYUxOa0xlY1dySTlfT3NORmg2c3ljcldGYlg4MENXUmx0VUhJdE8xUXFXNE5xS0NaXzJ5aExieDlwN0RURm0wZw?oc=5",
-      "summary": "Pakistan Closes Al Jazeera Islamabad Office After Reko Diq Row ClashReport",
-      "date": "2026-12-25 20:06 UTC",
-      "category": "Pakistan",
-      "source": "ClashReport"
-    },
-    {
-      "title": "Al Jazeera Slams Pakistan Ban As \"Serious Escalation\"",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN3lJRFA0bE9mYjZNc25yejV6U1pkT3dwQnVKZ2hqVjEwQlBwRG00Nm1vdGhyMkkzTEQ1UUlfN0FaeWVnRW41bU50UzQ5Wm12SmpRTDJLTGZ6TmFvNUpEN0EtU2tUQUpBbFFrY3AtNHBQTUd6akZ1WWhWUzc4Um03OFB1cW9tU0VqM2tCSnAxNDNYc2piX01N0gGfAUFVX3lxTE1kSFVJaW5EcjdNR0I4QjBXQ0dNaGtvRmtNVUlNZ0hLTF9KMnZLeF9Ec0tlYnNvWGFoZU5HTGplLVNwQ0k3Qkw5dTVINlpDd3lEbF9zVXFjX25jZGVvTzJlV1daU09QZzM5REdRSjZteF9fMEJTNDhxWEk4SlRRSmVMc08wTmE5WG0zckJFVTVUbUhfMS1SMlJOdmhZTkRKcw?oc=5",
-      "summary": "Al Jazeera Slams Pakistan Ban As \"Serious Escalation\" NDTV",
-      "date": "2026-12-25 20:04 UTC",
-      "category": "Pakistan",
-      "source": "NDTV"
-    },
-    {
-      "title": "Pakistan shuts Al Jazeera’s Islamabad bureau, network condemns move",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM0JmOWlNWmhTZHhvV1dTenhTQ2txWXkzdndabVBYYjNSZWtiR1JSTC1Xa3Q5ZU44NTdjU2VfQ1lvSXdvZDNTSjJMTEN6RlpQdU1CcktjVTdPM3Q4TzZ4Nkd3dVAzTHRpTUI0ZEJ5S0kyT0MxMWx2M1BDTEQ1dEpieFI4bkxmcHAyYVlIeTdOcUR6Y3dGZGtuTFRJdkx6RldWMTUxUVR3N0xwd3hs?oc=5",
-      "summary": "Pakistan shuts Al Jazeera’s Islamabad bureau, network condemns move Anadolu Ajansı",
-      "date": "2026-12-25 20:00 UTC",
-      "category": "Pakistan",
-      "source": "Anadolu Ajansı"
-    },
-    {
-      "title": "Pakistan: shining or grieving?",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UMzdMSDdBY0dTbWk5bExhRktMbU95dERsSXIzLXBGakxHd2xuV1hpTW1GQlR4THJ6ZlE3ek4tZzRwZkFOTWNFUVZWTkpPYTR3UmZIWFQzTTNpMUtxWHg5TV9ReHlWWGtpRXI3aW9IUW1rV1XSAXtBVV95cUxQUFlTaE1DUnQ4TFRSOU5xQUI0WGhYYlJ6cjBTLU9taGo5cGY2MExyS0NMRXdjeklDUlRZaFU2MEhHb2NKWU5za3lCdy1hYklBR1R4NW0ySUlDM1JwX1lrWnFuM3RjZV9CaW5hdThOZkJRM1FhVmVNSFp5ak0?oc=5",
-      "summary": "Pakistan: shining or grieving? The Express Tribune",
-      "date": "2026-12-25 19:57 UTC",
-      "category": "Pakistan",
-      "source": "The Express Tribune"
-    },
-    {
-      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMHNyVm8xenk1dm9vWEtVdDIxRmYybmpGdUQ1ejJSYlRIRDc2bC1EVTdnY1dBNkNiZno2MUZIZmx3NTMzTnJDQXBVQ0VBRi1HWkhmXzQ1b2psZS1qX3NHQmYtdVVBOUtHRjYyZGdReGNtYThRX2NQLUF5SVJZcWlUVTRjZ01LbFd6TjZvU2Z3Nk1Ib29kSE1xT3FNZ184UdIBowFBVV95cUxOWG13Y3phdDlRZVQycm1xU19rQm53TDZRam1YWGp4SmJkMHktRE1jTUdxSEFJZmNoNkV5Zm51UzV6Q1RJNDIyR0M1NjFhTTJWeFVCd0U3bE8ySVBFQzZBY282bHF5SVBVQkxKQzB1SUVtTFdRcXozeTU5bllPNTdHMGdoNUdpeEROanhMVVNHZGZLYlp5X2F6UFFXNFUwU0d4SlBJ?oc=5",
-      "summary": "Pakistan shuts Al Jazeera bureau in Islamabad Al Jazeera",
-      "date": "2026-12-25 19:46 UTC",
-      "category": "Pakistan",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-      "date": "2026-12-25 19:26 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "138 officials served notices over social media activity",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9xNnpxNTlZNzY2eXhrLURJQ0xfMEV4Z0xQRzFOTGE2U3ZLZG56Q0ZWNW5rb01CX1RReUdUVDhtNFZ5WkhsbVByTA?oc=5",
-      "summary": "138 officials served notices over social media activity Dawn",
-      "date": "2026-12-25 18:46 UTC",
-      "category": "Pakistan",
-      "source": "Dawn"
-    },
-    {
-      "title": "Pakistan withdraws Al Jazeera's permission to operate in the country",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmRfWEZ1Q1VRLTJibnVHU1NvQXBLVmtaeHROc3ZqZTF4YVNwYU1hTTBmLWJKWnZWc3Y1SjAzOFRjaVJGSFJZb05IeWs4dDZCT1J5emEzUU41R21GZWVjLW4xd3dRQUFfT0EwLVBoR3FFTS15NjN4azZuSWdPajRoMFBqcDJYWmt0M19IWm1DYlpYY0ItZnVMVHIwcm1NM0JoXzJJUFctaWduelhHN094X3Fac2E5ODRqWUhaaNIB0gFBVV95cUxQYWpWcUwtLTl5M01fQVl0eXRza0JIQXZPb1djTkFyY1Z6OTNMd3QwUXFheXZaVTZ2Rkd1dE1UdkNRRHFxekhvY1hlR2sxUS1rXzllYmhXRnFCRUpjSkpaNFV0dk1kakM4bmZ3dkFiMHVKTHk3Y181V1V3OEZWRk1tdFpPMGo5bEtWMnBFUHVOal9yN3NNUC1nRzVlZ1gwVVpvVVRnaWFUVERsR25FSkFoOGJBc0lOSjlsVnpfa3FnSTJZdkMtSlBIbUsyYjNtaGZfTmc?oc=5",
-      "summary": "Pakistan withdraws Al Jazeera's permission to operate in the country Gulf News",
-      "date": "2026-12-25 18:42 UTC",
-      "category": "Pakistan",
-      "source": "Gulf News"
-    },
-    {
-      "title": "Pakistan Revokes Al Jazeera Office Permits Over Coverage Of Balochistan Mine Attack",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPamtYYzhtb1RSUjJmMl9OcUFfVnlBbTZuLV9zT2d2alNSemRIQWFqcmVOc3pqTWNhZHNZcG50ZkRBRFlvS09IUVc0cEUtS1pSQk1JX010RmZwZUNoWTZnOHMtZlRiLU1GSnE2eVlERk14dS1jdG9WQmVuNDdwN2wxM0xabEJZT21leGt3M0FiUmlTZjh2aWU0UTQ5RF94UHB2eDM1VFNvaXFQanVMWVB2NWZUOFhDNlNoWnd0SUFRcXdyd9IBygFBVV95cUxNRkxzNnZhOG1EbkNjMVFBU25jeGRaa0VzM2R3SFphY1VWc3NhZHBsNnJwajVHZ2ZBOGlDRWZlNGxLOGoxN3VDU2ZXdEhHR2VPTjd0dm1WWXRmZ0dZbmpPdGtzUUdqRm9TZEsxbFZKcTZVQkk5aGxUSEw1M3l3T01sOHpzTy0zQ1J5cVFjczZuSW1PUmgxd1hCbXNkaUVCV0FHSlBzVWtmV2oyQlBBbU1GUjZPUUZCTGlVTFZXM3EyaDMyUUxPRFRVdE9B?oc=5",
-      "summary": "Pakistan Revokes Al Jazeera Office Permits Over Coverage Of Balochistan Mine Attack NDTV",
-      "date": "2026-12-25 18:39 UTC",
-      "category": "Pakistan",
-      "source": "NDTV"
-    },
-    {
-      "title": "Al Jazeera Condemns Closure of Its Bureau in Pakistan and Calls for Immediate Reversal",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNU44WHRyYkxqV0dVWVk0dU1WX2c0ckJQb1lfazIxYVkwVm9ldm9odVU5d0dINWZCYWprTzBRTVp2SkpiWmdjenBCZnJ2dEw1eVJQSUw4TXRCR2VfNzh1aU1DbEJvMXpBUkY1Q05DcTZHRmRQMXB6MU9FcVFlS1hyX1BteGh4bDNYdmFYWHhqZUxZTjJvM2FZZkRLaENiTV84b01VNXF4M0ZQaGNsUktNYmxoamhVRUZYU3BZZTFfZU5UQQ?oc=5",
-      "summary": "Al Jazeera Condemns Closure of Its Bureau in Pakistan and Calls for Immediate Reversal Al Jazeera Media Network",
-      "date": "2026-12-25 18:05 UTC",
-      "category": "Pakistan",
-      "source": "Al Jazeera Media Network"
-    },
-    {
-      "title": "Pakistan withdraws Al Jazeera's permission to operate in country",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VbXpiY3JEcUxfN2tQWEJRRUtsNDF5Z0JoZ0tSZksxQWhYejZremNNXzM5SVhRdU9KSDltZURBQ3YyaFFxOVBObkt2RzRaRE1SZGZqYnJQMG8?oc=5",
-      "summary": "Pakistan withdraws Al Jazeera's permission to operate in country TRT World",
-      "date": "2026-12-25 17:54 UTC",
-      "category": "Pakistan",
-      "source": "TRT World"
-    },
-    {
-      "title": "Govt withdraws Al Jazeera's operating permission over regulatory non-compliance",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kdnJlZTA4RjRvWENuMXlPWXRscl9ZbVBxYkxCaWFsTEhfcWVUZHczdHN5dWh5RVo1dnNIc1RCN1ZhekxMNzBCQQ?oc=5",
-      "summary": "Govt withdraws Al Jazeera's operating permission over regulatory non-compliance Dawn",
-      "date": "2026-12-25 17:42 UTC",
-      "category": "Pakistan",
-      "source": "Dawn"
-    },
-    {
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "date": "2026-12-25 17:42 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Al Jazeera slams Pakistan ban as ‘serious escalation’",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdG5Ja01MQnJva25JZ0pHMkJxR0FxQVBJN3NTVzh2TE5JY3J6SnZKVGo3ZVV0aTVQdVRpQ3NrN0hkbl9KbWtMdXdDSWp2cGFMS1hNek00VDh5WmlZZHhWZWhpbDl5WUZ6enJMOEZxTDJrWGM2d0VhMXUxOWhlZHF5d2xfUDF3OGlHa2kzMUZBcUxTNG9GUW85Q1BhdTRqZXZ0VFJHeHM1WWtwX3haM2tGWWViOVptcllkdklURA?oc=5",
-      "summary": "Al Jazeera slams Pakistan ban as ‘serious escalation’ The Straits Times",
-      "date": "2026-12-25 17:37 UTC",
-      "category": "Pakistan",
-      "source": "The Straits Times"
-    },
-    {
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-      "date": "2026-12-25 16:09 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Fault Lines at Reko Diq: Pakistan’s Unresolved Balochistan Crisis",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUEs5RFFrcGp0VkNrWWdtRWJJV3hNaUd2SlF1YzhkZVNJdkJ0S1h1b1VoWTRwWnotbHdRS0ZVWi1NeE0tTHlTR0NrMV9tR1NkUXFXLUJQQlJYUWRibHgwQlh3SC1kX1JBZUp2cXc1ZWNyX2tJMmJxcElabTh4UFlxR0phNm1mcy1XcUxKWlJ4V3MxZ2trNlBESVJGSlBUQW03TEs0bXh3?oc=5",
-      "summary": "Fault Lines at Reko Diq: Pakistan’s Unresolved Balochistan Crisis orfonline.org",
-      "date": "2026-12-25 15:49 UTC",
-      "category": "Pakistan",
-      "source": "orfonline.org"
-    },
-    {
-      "title": "Book by ex-RAW officer traces Munir’s rise to power, his growing influence in Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZVZsSWlnUVBFd2FDeVQ1Z1hXLVhHR0x5Mk93WHZHU1c0WENWLUVadU1xN1JybEZvYU1JR3pRdWpxTHNCbC04ZjczM3BScWg2OTJQdGZJZ0VPT1huelBYRDRUSjZkVWp6Y0o1TjBRNjExOXptZEdVY2hjOTRWSzhiX1J3bWJsYkxiYUdla2gxUEtpWUpJR0w0TUZyc1VpbmpiZWVzWFZ6QXM2SGxUY2wtdVVHdHJCM0ljSGZsbGFmay1ROXNZcnZvX3UxNGdyOFI50gHXAUFVX3lxTFBLOXhaczNWNkRyM2hBSndiTmZqZDc5U2tSeThWQWRqamhLZC05a1V0TzJXWUxRZW9CWVpKa3E5eWpYbS1QYUx5OGJmcFdFdWp4cUFDSGNZOVFBWlhqXzFnd01jNnVyZENJWGVmdmt2YmNCRlh5anRjWFhqSktOTWRtdjFSUmMxdUtUTlptNVJCRnlwUzVjTk1Edlk1WWtQdnJudzBxeU9zZEp4aXBKWE9lcF91bFZoQlBwZWxLZlJuVlhReTNWUmM4anltaVh6Y29nQVM0WFZV?oc=5",
-      "summary": "Book by ex-RAW officer traces Munir’s rise to power, his growing influence in Pakistan The Hindu",
-      "date": "2026-12-25 15:07 UTC",
-      "category": "Pakistan",
-      "source": "The Hindu"
-    },
-    {
-      "title": "Pakistan honors founding father Jinnah’s 150th birth anniversary in Ankara | Daily Sabah",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeFdsQTh1bkprTUM2bUpaaWNuOXB3TjFmbUhzVlNNcGV5ZnlkeEVPNDZsMVM1UDY5dkJjbFBFYU10ZWRnOEptamljUWxnWHdDdlJzS0ktZ1FjV0RDSmdRNnhuUy1ZX0x3NGZsSVVPRzIxbkFleWNOSzZSSDBHaHI2cnFFTXIzZTJfbE5KX25NVzAwVnVLeXJfWVVnX1BUYXo0a0lMUWtJX0xfSzMzS3N6Nml4aVbSAboBQVVfeXFMUFlPUXFtT1hDeVNsLVV5Wkc2U3I0YVVUN0IwTUlyTFBfc0lzcmdoZ0JzMElmTTNmelVxSU1ENkYwb1lCV3g0WE9WNjdfSENFWDBYNllTX0ZhMElPRnlLVkJkU1IyLWVRcFFWTXNMT2hCNDBkdUFlYnVGVlhtRzBDRkE1UFAtelBrNExtc282aVJTcFJpOGlrNF9ua1ZUSFVNTFRDcEtDcVhKNHR0blpFY0RUWXZaRUdfTTlB?oc=5",
-      "summary": "Pakistan honors founding father Jinnah’s 150th birth anniversary in Ankara | Daily Sabah Daily Sabah",
-      "date": "2026-12-25 14:59 UTC",
-      "category": "Pakistan",
-      "source": "Daily Sabah"
-    },
-    {
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "date": "2026-12-25 14:55 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Iran Condemns Deadly Terrorist Attack in Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbTBQQlh1WHc2OFBuZ3ZBZ1M1MFBrZmVfT2Q1ZEtBdzk4RVRhYUdxQWxqWUx6emZialJDV3ZPbkdVUkNsYjVMWWU3NllicFFpajRpd0hhX1BfLUxTNGF2bm1OVl9Nd0RWcnQ3UUlnOTBLeV92bEdhdGdSM0FVZDUzaFBEUGktZk5JQ3pNVm4yYjE2Tm1UMmxIbEg0b2phZVVTcnBTMdIBqgFBVV95cUxPc3FCbmpBNHlOeE1DZ294cnk1S2l6LUFjTnh2ajVsdkpGTFVjUXF4d1ZlYWRHZFVvN2tMT080VlpkOHJlYUFDUFlmbDU3dVRYYVB3LWZ2T2k5X1VKaklnSXlJQUwta3ZEZmhOQnFha3F4WEJHMng4WEZPOXZaVzFpVHBQQ2ZIN3I4R2tiV2s0RHp4NGxGRUp6NWliUVZGb1p2aXRzWUNWYmh5UQ?oc=5",
-      "summary": "Iran Condemns Deadly Terrorist Attack in Pakistan Tasnim",
-      "date": "2026-12-25 14:37 UTC",
-      "category": "Pakistan",
-      "source": "Tasnim"
-    },
-    {
-      "title": "China warns of global economic chaos over US chip law",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "date": "2026-12-25 14:01 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Pakistan closes Al Jazeera’s office over failure to obtain ‘necessary approval’ to continue operating",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ2NKNXFveklXUzZQRV8wVmNqSDFfVnJrN05RSFN3VGFUX1VjOFROZXJGYWZVVzgwaVhFTjJQeDdKbG5RVUhXRTg5d2tfLUswUlRyOW80aUVYdFBmQ2UtUzRuTTAwWXlxU0ZISElxbHVYLXlnWVVQZUFHNVFDc0E1WC14LUc0cFd3b1loMkd2Vzl4LVVWcUtMcnZDTHZiODJ1WGU0S3hwNWNIWk43WnBvMFhKYnptd3doRmRlLXllenhtd0FGY0IzblFNYzFmQ2VjdFpnLW1R?oc=5",
-      "summary": "Pakistan closes Al Jazeera’s office over failure to obtain ‘necessary approval’ to continue operating Arab News PK",
-      "date": "2026-12-25 13:22 UTC",
-      "category": "Pakistan",
-      "source": "Arab News PK"
-    },
-    {
-      "title": "24 Heroin Consignments, 2 Cops And A Pakistan-Linked Drug Syndicate",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNEpxXzZwcGk1TUo2Tm5CM040NTctMEtXSkI0MTVvU21RTXlZaFN0MkFmeDF4T05RWGpESEdyallmMnFhRmdQVVR4dVQ5aXJVQUhCTFE5MmlSbWc2WkZSLTQxanVFY05kZEFWeEdOMFZYVk5EYXdEc2FILVJzYkU0YXNsZVFaeWJOdDMzMk5KNk0yR3hEQ2lmc19hWnFmN2ItMV9yMnN4VS11Nzk5eVAyT2F5eXhxYW_SAb8BQVVfeXFMUC1HbWVSVFFjNm5sREdaMzhXVDlQdnhxVnBJR1RzVzFkajZGTm44TXNRNFJfaHlOVWZhNEpqMklvTnJuclRCQ1RQRzlYMmt4WDNGRWNSLWg3X3VGY3ZlR2RTX01pMnUwWjlfQk5oZnVybUQyVnlCSVhINS1SR2pkdFJzWGRDQzJxY2dzTGVsMmdralFnbE1BT3pqWGRBdVZIM1ZzZEJGT01lNGNtYzlEM3M5N1A0dEQxazZtR3NiUzg?oc=5",
-      "summary": "24 Heroin Consignments, 2 Cops And A Pakistan-Linked Drug Syndicate NDTV",
-      "date": "2026-12-25 12:38 UTC",
-      "category": "Pakistan",
-      "source": "NDTV"
-    },
-    {
-      "title": "In pictures: Churches across Pakistan mark Christmas with special services",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5oNGx6ZVhGa29BNXNmX3FqSVZQelJ0am5DS0loYW9pNmpYRlFydkJiVmMyUDd1eEQtU19ydlRKbFByX2VFRzRlTw?oc=5",
-      "summary": "In pictures: Churches across Pakistan mark Christmas with special services Dawn",
-      "date": "2026-12-25 12:30 UTC",
-      "category": "Pakistan",
-      "source": "Dawn"
-    },
-    {
-      "title": "President, PM praise Christian community's contributions to Pakistan's development in Christmas messages",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZbVBlaWdfVm5oMXJNc0lVZVpVSDkyYkQ2NkpIejYxOC1ESEk3NlpqU1BlaDZ5MzBhdW9kSTg1bWpIMnRLX2dTNQ?oc=5",
-      "summary": "President, PM praise Christian community's contributions to Pakistan's development in Christmas messages Dawn",
-      "date": "2026-12-25 11:18 UTC",
-      "category": "Pakistan",
-      "source": "Dawn"
-    },
-    {
-      "title": "'Operation Sindoor still ongoing': Bilawal Bhutto warns Pakistan against divisions",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUW5FcUdreVVSd2JncUx5dnZaRFdrUFZXWnlTV0tQb0pyXzdMRnF6Y3QweWFaSENQaTFyVWJwTFA2QjVFbEtfanNnbGM4cWpQNVFsVjk3RFVybHRNeHA4LUVISlg5eVloUUVjbzExTWZoZzZVT1lrZnBTQk1tSmRmWGlxV3EtTjZqNjRZaThVLXJXYmZSS2NtZjBaTkhNWGVDd3BGVUU0eGo2cGhhd016Tm9FSmt3TDVDRGpfU1dkTG5fV1A0bGh1ZnNod3QtdjM2dTF4MlN6RG0zR083eTMxUmwyTm9oXzNZalhPMdIB8gFBVV95cUxQZHVWMGx2MndOdVNRLXdoUk50YUpMc1JUMHRHczN4RUtTeUxnZjdPWjBDeHpQZmZoTEJzZFQ0Z1NiamE5SmtONEVWNVlfUXRuc05IODRpYjhCSzFiV1U1TWxzcWpnNXZlZDZzbC15bUZkXzV6NjRKakR6UlVNWEE4YTFXTDhYclQyMTUtSlhoV2plSTcyUTNlZE5sU0xaNmhBS2NnUzlSTG1mNkI2ZEtkbFAzYUhEN25yM3lYS2NZaklpeEdWTlI1NGFVWUJUcDN2LTQ1ZTQ3WVg5WElPNDVfRThtdjhyZ0lWUlBMYlNRZy1mdw?oc=5",
-      "summary": "'Operation Sindoor still ongoing': Bilawal Bhutto warns Pakistan against divisions The Times of India",
-      "date": "2026-12-25 07:28 UTC",
-      "category": "Pakistan",
-      "source": "The Times of India"
-    },
-    {
-      "title": "Jinnah still steers Pakistan’s foreign policy",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fb2drYnFzeE56WWpIbUNNaTFHYnlrZEYzQXZGUFh6TGcxanlaRnE5MG9IOWk2R1lUc3J1NlVjd2gxVWZmc01kVA?oc=5",
-      "summary": "Jinnah still steers Pakistan’s foreign policy Dawn",
-      "date": "2026-12-25 01:38 UTC",
-      "category": "Pakistan",
-      "source": "Dawn"
-    },
-    {
-      "title": "Pakistan fines US, British dual nationals over social media posts",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZGo0elRQTUJDSkxlOU81WW94bk9fWlJXV3ZzU0MwXzFBV2xsaHpzbjRLdjN5UlM0ZlpscUdpS00xZE0ybzZLNlhaS19xei03a1VBRkdYRVFKeWZFUHo1WFdCRGVyR2s4NjJKTUN1MlRkUDVfalJFTzF0TExTenNNZ2c1eDY5cE5fNjZ3dWwxQ2xOWThMTjBEdkUwM2FzLUJZU1g0enlFMEU?oc=5",
-      "summary": "Pakistan fines US, British dual nationals over social media posts Arab News PK",
-      "date": "2026-12-25 01:37 UTC",
-      "category": "Pakistan",
-      "source": "Arab News PK"
-    },
-    {
-      "title": "India and Pakistan close 2026 with old rows, new accusations",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2luVmtRN1loX0FSSUxvNmg4MkNsYkM1Y0ZxYkhnVDBlVHBDbGo4TXUwSkRNQlRic25xem5vc1NPbTBOUnprbHlIVmtCR28wYmZDY3NCS3BldldzUWxWc3NNZEZSM3NxS2Q0VFlRSEhhTmlGUlF6SWQtbGlJWjdqTWtYR2RuaUdadWc4QW1SX1Y4cVViWDZN0gGXAUFVX3lxTE15SG00dzFqV1BGVUFPVzlyMG85NjZubVJiczN2OXlDLVFMRWY1TVA0NmtZYXUyVEJJMUFYVnV4OHBXanBuSXAyU2J6XzB6VEI3cDVpOERwTnhFVXBFVjZCSVh3Tjl1aUZVZk02TDlJQ0JQMmotcmd4RnowMVNpU1FFRkwyekxfdTEzRzBhbU9qTDF3ZkMzQVk?oc=5",
-      "summary": "India and Pakistan close 2026 with old rows, new accusations DW.com",
-      "date": "2026-12-25 01:15 UTC",
-      "category": "Pakistan",
-      "source": "DW.com"
-    },
-    {
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-      "date": "2026-12-25 00:22 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "The Nairobi roundabout home to 50 churches",
-      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-      "date": "2026-12-25 00:09 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
-      "date": "2026-12-25 00:02 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-      "date": "2026-12-24 23:14 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-      "date": "2026-12-24 22:55 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "date": "2026-12-24 20:54 UTC",
-      "category": "World",
-      "source": "BBC News"
+      "source": "New York Post"
     }
   ]
 }
