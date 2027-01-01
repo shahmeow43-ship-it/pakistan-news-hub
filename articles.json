@@ -1,13 +1,517 @@
 {
-  "updated": "2027-01-01T00:39:13+00:00",
+  "updated": "2027-01-01T08:23:29+00:00",
   "articles": [
+    {
+      "title": "India and Pakistan exchange list of Nuclear Installations",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDFaUWo3UXpfRlROZXp0MDJJd1JHdHV6WXlwSlU2d3JXX1NoT1JrTFRqLWtlMThUelphcjhteWVVREh4QzdDdVlBaGduUl9vRDdOUnEwM0c5N1QtdHhGMzJRbFJ1YlZYMDl1aFpvVy1sd1RUNkxiM2wybzUwSHpZVEpfby01OURfT3lwQWVTSEp3blU2NmVBOFdhVkNrRERDU0JjVnFOTms?oc=5",
+      "summary": "India and Pakistan exchange list of Nuclear Installations Ministry of External Affairs",
+      "date": "2027-01-01 08:03 UTC",
+      "category": "Pakistan",
+      "source": "Ministry of External Affairs"
+    },
+    {
+      "title": "Exchange of list of prisoners between India and Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN25WV3gtTTZyb3Y4M2s0Z0J2eUt1YmR3RFJFRE1WWVI1TE5JTVBmMS1OWkhRYXVIaU9fTlVpLUtrZzBScGJJVUNyVFFqYzFaVUlTT2ZJS1N0bVpVellOS25waTRvVXNhS3RtNkJpYm9RMmJsam5iQUtIYnNvNU9US2JBbEVERThIVWRNTWs1cURfMjNsS2NJX052cjhTZVBzOFhrNHIxSQ?oc=5",
+      "summary": "Exchange of list of prisoners between India and Pakistan Ministry of External Affairs",
+      "date": "2027-01-01 08:03 UTC",
+      "category": "Pakistan",
+      "source": "Ministry of External Affairs"
+    },
+    {
+      "title": "Iran to host foreign ministers of Pakistan, Saudi Arabia, 3 other nations for security talks this week",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOFZ6WGUxUjFUQzBMdFlBbWpVb3lWSEZoa2JGQzJpZkN2YlpRQUx2LS1RNDNjWGZpSC1oOFAwMGdrcFFIR1E0cHo0U0Q4VXViOU5FR2dUbnBqMnd2NnAzY3RWRWNYd04zS0VVZ3VkWjNLZGdFanhHZDdQRi1haHdjR2t3bFVfbWZUcWhzRm9hNFhkMzZwYjhYLVItSlpabVlreVpWbGFPNURPYmtYZ0FMb2k3LUprdWo2NkdSMk8zU3JvTDEyc0hxVW9DeHVBLXRGSDN1czF0c3Y?oc=5",
+      "summary": "Iran to host foreign ministers of Pakistan, Saudi Arabia, 3 other nations for security talks this week Arab News PK",
+      "date": "2027-01-01 07:50 UTC",
+      "category": "Pakistan",
+      "source": "Arab News PK"
+    },
+    {
+      "title": "Geo Pakistan | 01 January 2027",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VZnVzc3NCUnpZcTBHb2xKTlowSzJ6MEZBclA1dGY1MkVxT1VkVWhMcEpTR3pKME5seExPVl9lRE9JMkpaMDhmRGZiV1BRWmc3Q0o3ckFqTUZpREpKUzJ2ZnlXVTRNQWhpb1F6UzNxU1dONXF3T3RLUE02aTBIUQ?oc=5",
+      "summary": "Geo Pakistan | 01 January 2027 Geo News",
+      "date": "2027-01-01 07:50 UTC",
+      "category": "Pakistan",
+      "source": "Geo News"
+    },
+    {
+      "title": "Pak ID app: passport, Nadra, visa services go online – The Pakistan Daily",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9KbVBBbTVPeXVDbURTRXR5Q2lybW5tMEN6VzFxelg0Wkw2bGFTUHNkLTI3YUJrUF9KVzFn?oc=5",
+      "summary": "Pak ID app: passport, Nadra, visa services go online – The Pakistan Daily Howl.Link",
+      "date": "2027-01-01 07:50 UTC",
+      "category": "Pakistan",
+      "source": "Howl.Link"
+    },
+    {
+      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "date": "2027-01-01 07:50 UTC",
+      "category": "World",
+      "source": "BBC News"
+    },
+    {
+      "title": "CPEC 2.0 must drive Pakistan’s economic competitiveness: Ahsan Iqbal",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ3Z0TzRweGJpNVlfY0RURmE3WVlQM0tzNzVxN3hObjlDS2IwakRTaUZXWmY5a2VQeDdFMktfc1VTdXhtSkh0N3JBNkgtbzlFR3ZCVTc3bTFFNng4TVVoOFFKMEg0TmM4U3RINlBxSi1lcjFXeDlOWUU0MEZwWURsSHJFZ0pZX19MVmJWOXBUNXpId2dWM0c2dGdlYjRVV09Q?oc=5",
+      "summary": "CPEC 2.0 must drive Pakistan’s economic competitiveness: Ahsan Iqbal | Associated Press Of Pakistan",
+      "date": "2027-01-01 07:49 UTC",
+      "category": "Pakistan",
+      "source": "| Associated Press Of Pakistan"
+    },
+    {
+      "title": "Farhan’s big ambitions rewarded with top Rankings spot",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY0hFcXdrVWp4cFpXM3BvczVyYkQ1VndjVndQRHhjeDItWDZ5Q1VvcWpoTGpfODVoNkdobG15VWYyZng1Nmtya0xOc2hoUUVnVkRWM0xTRkdjc0RHYnN2QTNDRkV1UDBFM3dycDBDQWxKQ1RRbHVWak84Z0U1UURsTFByb2MwM09aYTI2WDROY1k?oc=5",
+      "summary": "Farhan’s big ambitions rewarded with top Rankings spot ICC",
+      "date": "2027-01-01 07:46 UTC",
+      "category": "Pakistan",
+      "source": "ICC"
+    },
+    {
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "date": "2027-01-01 07:43 UTC",
+      "category": "World",
+      "source": "BBC News"
+    },
+    {
+      "title": "20 districts account for nearly 75% of 2026 attacks",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcTdfdWt5aXdINmFPUWFLLWpBa29lXzREV29ITVVFUjFrdzZEYWNkakhWQkFaX1U1QW13Q3dSRkxIakROR2haX3phZnBfLWFucGR0Sk9td2JtX19HcGJIV3ZtZzdIcXBoQUNqdlRpdkVtSHA0UjE1M014dm04dTJMcGtn?oc=5",
+      "summary": "20 districts account for nearly 75% of 2026 attacks PICSS",
+      "date": "2027-01-01 07:19 UTC",
+      "category": "Pakistan",
+      "source": "PICSS"
+    },
+    {
+      "title": "AI-driven cyber threats expose Pakistan's banking sector vulnerabilities, expert warns",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWXdGWS1KS1g4RjcwV3VfY1QxOV9NQU9mT3pjZ1RQLVhiSV9NTldXdUVDQ2N3czR5NkROR3NfLURYY2s4ZzAzODNJQWUwZUZiZmZVSHI4QUxPQnJXZmJiVGx0OW5BaG0zZk1fRUpQY2xRY0FlZ2ZJTDNDc3NyRXl1Q3NhSC15bG9EOFN6d2YxQ2VzcEotMXpvN3hMeThtUHNNOHpRbVZaZmR1QjVFNGw0UGp0MWpXNDM4UUF2T19oLS00UdIBVkFVX3lxTFBoMEtNdk9uZDNtQy1ZdGlxMk1hVTU3U1lTVGlpN0c1UE5KdWc2Z0JSU19HdUhmSi1SS202RG1JYVZvLTNrY2lvVGV1cC04Y2cxVl8xak1B?oc=5",
+      "summary": "AI-driven cyber threats expose Pakistan's banking sector vulnerabilities, expert warns Business Recorder",
+      "date": "2027-01-01 07:02 UTC",
+      "category": "Pakistan",
+      "source": "Business Recorder"
+    },
+    {
+      "title": "Foreign Ministers of Pakistan, Turkey, Egypt, Saudi Arabia, Qatar to Visit Tehran",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWXVTeDB1SmpjdGpxRHBUNmhGTGxhYnBBektQQ21vZHNrZ2hLd09tcWdHalRwVThSNjZzZ01RV1NpRDRJcXlrMFlGQ01XSlFlUUhXazllTWpJZF9jdnI2cVdRLWFrbG9IV2Q5RE8wdWR3SVZyeUFsNV93YUd0NjFWS2lXczRRWVFhVkUyNTBOb3ljcjRrVV9WcUdIcTRnUQ?oc=5",
+      "summary": "Foreign Ministers of Pakistan, Turkey, Egypt, Saudi Arabia, Qatar to Visit Tehran WANA News Agency",
+      "date": "2027-01-01 06:37 UTC",
+      "category": "Pakistan",
+      "source": "WANA News Agency"
+    },
+    {
+      "title": "Pakistan Misses IMF Tax Collection Target by Rs490 Billion in First Half of FY2026-27",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYXI3MWk2UXMwLTh6ZWwwMV9KaEdkOXFOWGJsQWE2U2VNOVZBbkRWdVo3WVlXMjRUYk5RbzZSRXQyVGt5ZEEtZDlvZm1zRDZMM3Z4UUx4akVIbFZOajFKV2VRSFRXMzE5eHR0X25yYkpMdTRuYTY3cllkMlJWRy01VEhxOGpyLWZRTGFlbXpuSjJiZmFvODdBcXNYc3pfYmhwcUJZZ1VzSHVoVmlmeFVINkg2b3hjU3RUcGxMN2xtWUVyajZKeC0tMk5WcEdSZw?oc=5",
+      "summary": "Pakistan Misses IMF Tax Collection Target by Rs490 Billion in First Half of FY2026-27 SUCH TV",
+      "date": "2027-01-01 06:34 UTC",
+      "category": "Pakistan",
+      "source": "SUCH TV"
+    },
+    {
+      "title": "€732m at Stake: Can Pakistan Retain GSP+?",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ycmQ4MER3R0VkQ2ZqRzk2UHp5RG1KeFhZN0t6M29sZFlOcTBwckpPUm9OY1luUUw0SUlaZ2FjSlh2aUxidlA1OHI5VXRWbkl5TWpMcHdxeHJfYnZOV0JkVEZWbnJheU1YYWtZTkdZeGxKVDNyU3FPcDRIa0c?oc=5",
+      "summary": "€732m at Stake: Can Pakistan Retain GSP+? The Diplomatic Insight",
+      "date": "2027-01-01 06:31 UTC",
+      "category": "Pakistan",
+      "source": "The Diplomatic Insight"
+    },
+    {
+      "title": "Pakistan’s industry faces up to 67% cost disadvantage against regional competitors, proposed policy reveals",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQenB5Ui1CTndZZGtDZV9SaTFWRUlQMThQdTY5SmZLZUlsYWdyeHlwdy15TzZTVk1VMjR0Z2RsSXhQSmxzSk9rWC05ZXcyajhNcjRoT2J6V2p4UEVNSHNfT1RuUkdmMVUyaFc0U1U3WEN6cGhHamp4OGlnc09kTkRuNi1ELUt0V2xLYnBBcmpKaDdRZ1hNNzJPR3BUek5lY0JqMU02UXhweUZQUHJTVWU3aXVPVmVSMWVOaVdXaHgydVlMd0tvTGctbWlnYlIxUQ?oc=5",
+      "summary": "Pakistan’s industry faces up to 67% cost disadvantage against regional competitors, proposed policy reveals Investify",
+      "date": "2027-01-01 06:30 UTC",
+      "category": "Pakistan",
+      "source": "Investify"
+    },
+    {
+      "title": "Chinese Ambassador reaffirms support for Pakistan, pledges deeper cooperation under CPEC 2.0",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaF91RC1rR2hqSXloOUpycFpNWVVHMnphaXZoM3RBbE9IdU9FTU1CSEVZVkN3MGtUV0YzMEJwdkpqS3JuZDREa01JWGNjcGdMcUw1TTlKZVZtc2FkMUFKTURsWENicmNkdmRRS2hPRHhkYU94amFxS0E3SzhacFVEUjZEcVlxMUdPcDZzTl82UWtfcG8yUWIxX3V4aEU4QUJzOUtuN3JfNkdDb25URm9WTEZIdw?oc=5",
+      "summary": "Chinese Ambassador reaffirms support for Pakistan, pledges deeper cooperation under CPEC 2.0 https://cpecinfo.com/",
+      "date": "2027-01-01 06:20 UTC",
+      "category": "Pakistan",
+      "source": "https://cpecinfo.com/"
+    },
+    {
+      "title": "Iran likely to host Pakistan, Qatar, Egypt, Saudi Arabia and Turkiye FMs for 'security talks'",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZm80Rmpac3JCd3NRWUJ5TUl1N2VZUDVlNXFEWmFsNmdvaG5KZEM5MExGbmgtd1dxc3BDRDFwODdoZXhCV0JWaktrZWh0SFp0UmtBYmh3U1FyNGw4dWlPTUN1X2F4YTFhYjB0ZmxxNG1ZOWUwX3VOR3hqelZObTRmbXljdzVVLTBaSWNQRWR1MXZTeEhNTlBuNDR5NGkyaFlrRG9RNF9Nd1M?oc=5",
+      "summary": "Iran likely to host Pakistan, Qatar, Egypt, Saudi Arabia and Turkiye FMs for 'security talks' Geo News",
+      "date": "2027-01-01 06:18 UTC",
+      "category": "Pakistan",
+      "source": "Geo News"
+    },
+    {
+      "title": "Redmi A8 Pro 5G Launch Date Confirmed: Expected Price and Release Timeline in Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUHNObkdVTWJuMXdMT3pFU29wR1l1emdadHBGc2QxYlhVMFY5TVVKblY4N3lneVk2MU85T0lKMFEzb2prYXllazQ5OFhMd01RaE5lbGFYbTdQdmRSUWJOeDcyU28yWUdpeUlxQkpRMmt3MzgyakpsYW1TZkNVLVVKMzFwaw?oc=5",
+      "summary": "Redmi A8 Pro 5G Launch Date Confirmed: Expected Price and Release Timeline in Pakistan PhoneWorld",
+      "date": "2027-01-01 06:17 UTC",
+      "category": "Pakistan",
+      "source": "PhoneWorld"
+    },
+    {
+      "title": "Pakistanis welcome 2027 with music and fireworks across Karachi, Lahore",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlktS29TUUNBQ1NJTExpWUFCcFVhQ2VseUVPYmdmaDd3VmtCTkRHN3d4bGNkNkN6MThxMHNSRVNZcDF5enZDbzlHY0tMYkRJcm1pOV9KS1BJdXBpVzg2NktaZnF1VHZ5WVl4a0JfV0hBZ2FoSHBCV1c1X1JPeXRKYXVtQmpCTXBWZC01VWFaX1RMN1JXN1gwMV9NSWo0bldremdyOVhHNV9ZZTVhTHJuNg?oc=5",
+      "summary": "Pakistanis welcome 2027 with music and fireworks across Karachi, Lahore Arab News PK",
+      "date": "2027-01-01 06:16 UTC",
+      "category": "Pakistan",
+      "source": "Arab News PK"
+    },
+    {
+      "title": "Pakistan expresses grief as avalanche kills dozens in Indian-administered Kashmir",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTG1fMTMxX2VKSDdRSHVjOFYyQzRMcW41d2hrM05HYXAyX2tneTZJYWl4aE5oY1Y1RkxhMURJMzdpcXhjeDlZT2dld0RMN1JXMmFjZ2llNVU5VFpXbm8xYlppa3hkRlU0MGdvZ2Zyb0l5ZHVBUkYyRHhCRExSbnd3QXFPNHBtaFBQRmRUQlVpdzhvQ3gtSnFwS1VGR0htLVVpcjkyVW5mWS1jOG5NWU96ZlJIRUJSd01xUVdRcm5mVQ?oc=5",
+      "summary": "Pakistan expresses grief as avalanche kills dozens in Indian-administered Kashmir Arab News PK",
+      "date": "2027-01-01 06:03 UTC",
+      "category": "Pakistan",
+      "source": "Arab News PK"
+    },
+    {
+      "title": "Pakistan PM offers condolences to Türkiye after bus crash kills 23",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX0RCR1g2bGd5T0JJSTlSdFF0R0ZNdXhneHZWblFwd1pLTjNFQ3pTZ3NoR1M2NjVPcDBJMW5HSGRUS0ZWSmJnTm0zUWpmY0xCeUxmTkZoSXdPTDA3amZDSEd2UUgwaVloR3hhZ01oWENKYzdQeDg3Q3U4SnlUVGxjMG1OVzJSWWhJVXMyM3lvalFJOGc5MVkzMGpaN3NPbGdMSXVMMjU0UExXNVVSelNlVUdn?oc=5",
+      "summary": "Pakistan PM offers condolences to Türkiye after bus crash kills 23 Arab News PK",
+      "date": "2027-01-01 06:03 UTC",
+      "category": "Pakistan",
+      "source": "Arab News PK"
+    },
+    {
+      "title": "Easypaisa Denies Closure Rumours, Confirms Operations Will Continue in Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVDRrdjAwZjU4YjhBSXJZLXpaaE03ZV83OU1YRFQzMWFfaUhvcWsxc1RrQ1Z1ZW9TWW94ZVdYV0Vyc2xCNm1veEdLeGNJV1dTTEhXeFh4UVMxa0hQWlhkVHVaUDlETzQ2TW1jcTFUNXlYelZoNjFYVUVBX2RwZnRqN1pEdkw2NUxETXRpVjR0S0RBY0xwMHIxQmt4b19fRHBQVER4V3FtY0pMNndzUGM5TmxzN1Y3QWhVbFVLbDkzcE94a3VQ?oc=5",
+      "summary": "Easypaisa Denies Closure Rumours, Confirms Operations Will Continue in Pakistan SUCH TV",
+      "date": "2027-01-01 05:32 UTC",
+      "category": "Pakistan",
+      "source": "SUCH TV"
+    },
+    {
+      "title": "Pakistan among 8 teams to contest LA28 Olympic cricket qualifier in 2028",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU1pTWHVGLUlOZTN1TktnY2hkNThDR1QtRHpjbFc2YmpuMUJDb0VQWHNOS2wtdVg0UVpxaEh4VjlYcXk0YmlfY1hGdjMxWU9yQXQ0LXVIZHFqNEotV3N1LXlYM1VxQklLOTc3cmtsYldvM1dVcGpoUE1FZE1HbHRPWFowdmcyLVpZTlk0R0F0Ym1wUkotal9hYjJpd2xNbkZhUjRzdEpSQWJuTHRPVmdmSkt3NA?oc=5",
+      "summary": "Pakistan among 8 teams to contest LA28 Olympic cricket qualifier in 2028 Arab News PK",
+      "date": "2027-01-01 05:26 UTC",
+      "category": "Pakistan",
+      "source": "Arab News PK"
+    },
+    {
+      "title": "Russian Embassy in Pakistan Highlights Eurasian Cooperation at New Year Reception",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSTA5cFNnRUFmMVhkNkRKWWh2enZuY2FHMjR2Q1kwSVVlWjV0ek1oWlRoeGRLLUJYVVNBR0JoZjB3b2R1NTItYU1NQ3g4UTZqbVY5OEtTNGlYa1lVVXhOUVFBcFVlNF90MU9Yc2pTXzlSU1YxLXViek8yb3BleUxhUVc2aE1YRlZyTi05Z1RReEpPd0cxWFpBODE0cEstcnk2Z3JHTTlHQlBmS2tVOEFYWms1TWcxdw?oc=5",
+      "summary": "Russian Embassy in Pakistan Highlights Eurasian Cooperation at New Year Reception The Diplomatic Insight",
+      "date": "2027-01-01 05:07 UTC",
+      "category": "Pakistan",
+      "source": "The Diplomatic Insight"
+    },
+    {
+      "title": "Police in Pakistan warn against aerial firing, reckless driving on New Year’s Eve",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcVZZRWpJMHFKWkdNMGJfTVlmakpzT3VwT0RWWkFUWWRFSmZSNmp2cUppaVhmWElxZ3ZZXzEzckxkLXkyUF9KeUlGZFI5a29PY29SbzRjWDVKaTg5Vjl4N0JQNzlraVJ6eDJrLU1wRndTWG1HWmlEMzhkay1DNWVFUlZiT2czYU12Smgza0JmWkZ5TXVXRi1mVjNLbUh2T3JXZlE4V2xXLUJ3SGJQTzNkY0drV040bGZZcl9iWQ?oc=5",
+      "summary": "Police in Pakistan warn against aerial firing, reckless driving on New Year’s Eve Arab News PK",
+      "date": "2027-01-01 05:03 UTC",
+      "category": "Pakistan",
+      "source": "Arab News PK"
+    },
+    {
+      "title": "Pakistan rejects India’s allegations linking it to militant attacks, espionage as ‘baseless’",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTmozcS1SZFltbkM1VEc0RG5iTUp0aTZQVnd2bXVEcnloQUZTdVk5TmtaNTRBNnduWG91d1hTbTMwTFNPN3owNWRfZlF2NWtYdE92amZXVXc4UDg3YXJBc0NuSVFsc2hrTi1hS1IyMVREdG9KTDNIYjJGYVlSLXVpOEpCZmFaZXZzNzh0Tk1jVzQxam1UTnFYdHl6eHBKQWpDM1R6a2hJZU5LM05LTTNaUGk1WWVnOXdWQk9uRkowcmRvcVppdGVBTg?oc=5",
+      "summary": "Pakistan rejects India’s allegations linking it to militant attacks, espionage as ‘baseless’ Arab News PK",
+      "date": "2027-01-01 04:42 UTC",
+      "category": "Pakistan",
+      "source": "Arab News PK"
+    },
+    {
+      "title": "23 Pakistani soldiers killed in attacks in Balochistan, Khyber Pakhtunkhwa, says military",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTWdHWFdEN05ELTdmb0xZbjNJS0dHR3c0cVdSclJQcE9TeXk3Vk0zb2I0VF9MNFRSNkIyUlFxUV80SUxIM0ZTaEtnOWxteEt6bkFXTTV0V3BZMFhLZm82dWJHbGx0b2stcjJIOU55bS1LUnl3bDNLM2hJX1RXc2V5TEtKcTRKWVVWQzR2T2tUUm1fWWZSWkJSeFp2MWZCXzVGbTRhWExELVVqRndaZkloR2dyNDhXeEJkaEthU2VPNi03QjduSEYxcDBnMm0yaUnSAdQBQVVfeXFMUEFka2xBdXhsSzBSdlhHUTdaaXh6UlBFTFVYNWZUZWhSN1dNVkoteXJoWl96VWRfY2owNUFxWXVyMUJ3Z2tnc3prS3ZpTWgtT2x4SzM0c2stOVRmUXpubDNsZnlTRW9JQmZPazFBMWZjVTFhUzFwZjZDU2d6bjFySUdxSmY5YXY5b284dGxtU212QzlFZnhfMWcxQUl3Y0ZkTi1oVkZPOFBUNGhyZHhPenpfR2gtakZPZDlKTnQydFJWX2l6ek5icE5LVXVnSm10cjNBT18?oc=5",
+      "summary": "23 Pakistani soldiers killed in attacks in Balochistan, Khyber Pakhtunkhwa, says military Firstpost",
+      "date": "2027-01-01 04:40 UTC",
+      "category": "Pakistan",
+      "source": "Firstpost"
+    },
+    {
+      "title": "Video | Pakistan Says 45 Militants, 23 Soldiers Killed In Two Separate Clashes",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdF9WVFlVU3M4UWlkcUt3TWlfbldRX01PU1h4REMxOUxCcTRybExaR2NRUXVUVm14XzVDeGh4Qm1uQjlfaHBQMXZ1dWRoS2lBSDMxYWZjVjJPWXo0ZkFmRjlGajBTWWJqc0xma1gzcXJiYm1jZW5ad1dzNHpRVl9EQ2pUNUVEXzdQTzdZZm1lZGY2SEdnVnRGdGRfdlpaVTBXTFFNX0U0bw?oc=5",
+      "summary": "Video | Pakistan Says 45 Militants, 23 Soldiers Killed In Two Separate Clashes NDTV",
+      "date": "2027-01-01 04:27 UTC",
+      "category": "Pakistan",
+      "source": "NDTV"
+    },
+    {
+      "title": "Pakistan Says Drone-Backed Militant Assault Left 18 Soldiers Dead in Balochistan",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMFhQYW9SVzR1a2cwMzJqaURsMm9VU3hMbWNYRmxRM2dxcXhqQ0ZYSklLM0VTM0cxaVBfN0ZKcjhseTVjR09xSlhWalNxc28ybVNGaHJ3RzJJWnRlRlIwTENqbGo3bG5Ob3l6aVJCakwtNWVzLWtCSW1Ba3FfMEpYQXJPcjRyX3lELXFMQWxEWWhpVi0zdjBpUmxqYVJXcEw1SHpFSVkteHJ1UXRzYlVrNlBjU0RJdWtyNmR3?oc=5",
+      "summary": "Pakistan Says Drone-Backed Militant Assault Left 18 Soldiers Dead in Balochistan The Defense Post",
+      "date": "2027-01-01 04:20 UTC",
+      "category": "Pakistan",
+      "source": "The Defense Post"
+    },
+    {
+      "title": "Pakistan's short-term FX liabilities near $25bn in November 2026",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU2dVX1JGbDhZUlIzNXZKVFR4N0dIN3FvTWtPdmxzQXhOT0wzQkJyTGNyOERaUms1ZjRUcEJfUlcxX2NJSDJNWnZVZ2diLXd0b2xUNnBGcmxnaVVIdXpKaHVIR2FqV1g5bGFHeTBNSlJHSlRtV1dEaXY3Z0R5TVIyYnI2WUZMOUozZVU0YmNkV2RQTnJrRjViN0Jn?oc=5",
+      "summary": "Pakistan's short-term FX liabilities near $25bn in November 2026 Mettis Global",
+      "date": "2027-01-01 04:16 UTC",
+      "category": "Pakistan",
+      "source": "Mettis Global"
+    },
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "date": "2026-12-31 23:49 UTC",
+      "date": "2027-01-01 04:10 UTC",
       "category": "World",
       "source": "BBC News"
+    },
+    {
+      "title": "Remains of American detained in Afghanistan to be returned in January—Pakistan envoy",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbmZ5emxkTE83WVQzYjdsMFZkS1JoWmRELVhKNml4aFAycXp2M1JDaHU5QkZTV2JLTGxwSVV5YlMxVmd5YUg1NVRoLWtpazl6eEJxSmtLZHFPSTZNTnJtT3RrRkx5T1QzOG1JcFJNUXNnOTRVeXR5Y3ViZjNRd2tCT0dwQ0hWOGpMbjNHYjJBLUoyS0toV2RucWxPWXFlQlhXeEJPUGpDamprYk13cUxPQ2ZMNmhPRnVpbnBHYXRHQmJEQQ?oc=5",
+      "summary": "Remains of American detained in Afghanistan to be returned in January—Pakistan envoy Arab News PK",
+      "date": "2027-01-01 03:35 UTC",
+      "category": "Pakistan",
+      "source": "Arab News PK"
+    },
+    {
+      "title": "Pakistan still trying to destabilise western front; LAC stable but needs constant vigil: Ministry of Defence",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTXl2V3JKTUsyMElOZlBJWTJNRlpXVFhCV2ZkcUIxRFVVQ0hWOGFkRTJUVW1jRy1rQUFpMWFSbjRvMlVuVGR0bWtZUndNMDQzbEtOaFdQZGY1YjA3aEg5UmpHT3JpekprUTlRX0FseHBrYWxNSENnT2lSenVWWTZTN2RyWEJJdFdMbmNFQW5Rem5qOWtJNUlkNkNwLWpZNFVTTTZwN25vNng3aUxDOWxUZFZ4Z1VxMDhZY3VUendrQ3FpRXFXbFZIMzhFMlN0SFFtb25sWTFaUnoxbUJ1R0NCOWNGMNIB5wFBVV95cUxQVTF5WUVIQUs5dkpMbkJ5a1UxMnlwZHpoWkFHTm9HR3RiYmxmNXhzMHQzVkFBVjJjelp0cUxfcWJIUzg0RzFCME5CbnJOZndNUWhuSHdXRGZnVW90VjRJSVhpSnJRbWtLZ2prRG9aMGJIRlhlaEltUC1LMmcwUWcta2VEQzRnWnVZQkhKRlFnM1NXSlZrTW9SSEJNdGdOUENXMFBSeks5LUlqZHdFY09vNzU3NUFiVWJpeHJEYnplbmppZnFJbHh1RnhDNjFZcHJCYmFESkJjZDRMcW01NlF0NURIekNuOWs?oc=5",
+      "summary": "Pakistan still trying to destabilise western front; LAC stable but needs constant vigil: Ministry of Defence The Tribune",
+      "date": "2027-01-01 03:22 UTC",
+      "category": "Pakistan",
+      "source": "The Tribune"
+    },
+    {
+      "title": "Chinese firm warns of factory closure in Pakistan over donkey-meat export suspension",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZEZhZHN4c19uNmdFb0dQcVU4SnVjblVlcWxGN3p3ZTdKVHVicUF2VnpPaFhMdk4xQ0poa3llSm5sVUhDU3JiMVBuRWVfd0h0b01kaG91V1d3eTRpSUh5cXZlb3ZzMllBSHFSYUF3Z0ZQdTVnVVNUdTRDOG1pVXc0Z2R1U1Z0RG1XVUhYaEw2WXU2cDJiclhGRFppNXdlVERmOF94c1k5YWcxRmRUQmhUX2lDellwZm91Q1ZuMTRFQXQzWDA?oc=5",
+      "summary": "Chinese firm warns of factory closure in Pakistan over donkey-meat export suspension Arab News PK",
+      "date": "2027-01-01 03:18 UTC",
+      "category": "Pakistan",
+      "source": "Arab News PK"
+    },
+    {
+      "title": "Pakistan concludes two-year term on UN Security Council",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaERpeEFHSlM1OUJsQ1NDcnFLZ0Raekxwd1A3dF9pdjM0Zy1UWkJxOTI3OVU3bzJMeF94eUVsbjF1M2dsZzBYWnJ3bkxfTmI1UVhTRG9Jd2VwY0lWTXp0NWEtTEhqN3dqV0FfeUpoNFo2blhPNm1KVGR2eXNhaUhPcTd5WWlPU2ljdko3dm95XzdsX1ly?oc=5",
+      "summary": "Pakistan concludes two-year term on UN Security Council The Nation (Pakistan )",
+      "date": "2027-01-01 03:00 UTC",
+      "category": "Pakistan",
+      "source": "The Nation (Pakistan )"
+    },
+    {
+      "title": "January 2, 2027: Pakistan Television vs Markhor IT Solutions Cricket Prediction Market",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm5pcGxzVkUwUTdpaHNMUFZrNWt4WDNSdy03VENJWVcyOFpIUGxwZC1BckdjaGtNLW5FRzJ3OHE5Skk5V1lEZ2dYX1R3QlVhWDJ1U1JZWjlNMkswNVh1eENiaUFHM242Y0ZCR3ZFTVA3VmVTaFoxdTV2YzJ1U29oYzkwUzNzaUNmTUVoOE9UempHMjZlQlJIS3VtazdlOEhVdHJockNsczN1M1otUmdHRjNMQ191SUtMZWc?oc=5",
+      "summary": "January 2, 2027: Pakistan Television vs Markhor IT Solutions Cricket Prediction Market Robinhood",
+      "date": "2027-01-01 02:53 UTC",
+      "category": "Pakistan",
+      "source": "Robinhood"
+    },
+    {
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "date": "2027-01-01 02:52 UTC",
+      "category": "World",
+      "source": "BBC News"
+    },
+    {
+      "title": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
+      "summary": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce Reuters Russian Offensive Campaign Assessment, December 30, 2026 Institute for the Study of War Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce The New York Times World in Brief: Another holiday truce between Russia and Ukraine; Trump considers fresh strikes on Iran The Economist Russia and Ukraine begin 48-hour Ne",
+      "date": "2027-01-01 02:45 UTC",
+      "category": "World",
+      "source": "Reuters"
+    },
+    {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "date": "2027-01-01 02:43 UTC",
+      "category": "World",
+      "source": "BBC News"
+    },
+    {
+      "title": "Pakistan punches above weight amid crisis",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOazZ0b3YxZzQ3X2UxallGVnpJZFdoZ1JBUFNhU0NkLVQwODZzblBmcElyOWlpZExIVEhxcEg5cnVsc3FYRzMwdGJGbDB6T0lTV2ppZkJLZHVNZWp0OFV2a1djSTFnNkd1NDFsNHkzSmdSWVJXS1VoeUhzMWh3a3NOaXQ3QTbSAYwBQVVfeXFMTmNfMVgzWGd0Mnl5bVd0X01JQmM5eHRWaHJUVVp4T1MxWjA5QmcwWVlPQVFEUlVlaDBMR181WlpzWURrVVZEaVJibkcyZXhLb005Tmx4SDNGdXFIanNEMmltY2FZVmFST01LU1BmQ0x4ZDVrYkV5MTZPdkhPX2lOUm56Q1dJOHJKV2VfQWE?oc=5",
+      "summary": "Pakistan punches above weight amid crisis The Express Tribune",
+      "date": "2027-01-01 02:41 UTC",
+      "category": "Pakistan",
+      "source": "The Express Tribune"
+    },
+    {
+      "title": "Rain, snow herald 2027 in Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9EblBLZmFjc3ZHZHFKWlJWSVlJcEtIc1k0N1RqWm1LNmY4NmFEMDJzWEpSOUJNbmlYUE5Kd1l3Z2hDMWo3dHVDZHhiUlVKQlRoc1ItajI1dFNQN1dQdXZ5RVpMbGd0eTlQRjNkOURnLUhzakROa196LXV3?oc=5",
+      "summary": "Rain, snow herald 2027 in Pakistan The Express Tribune",
+      "date": "2027-01-01 02:40 UTC",
+      "category": "Pakistan",
+      "source": "The Express Tribune"
+    },
+    {
+      "title": "Pakistan’s Political Year",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qMHdzNjRtUFUwZUZqVEF2NHM5UUctX3lzWlVIblZ3QXE3OUlzaGhMN3BjNGxvYVZFN2tVMEFsNWVwcHp4MDUxVmpPbHBqZnNRWVVndURaYmUyN2MxaDd3dE0wdHlNLTFLLUZ4bHdoaUc?oc=5",
+      "summary": "Pakistan’s Political Year The Nation (Pakistan )",
+      "date": "2027-01-01 02:23 UTC",
+      "category": "Pakistan",
+      "source": "The Nation (Pakistan )"
+    },
+    {
+      "title": "Combined Maritime Forces: 47 Navies, No Fixed Mandate, and Pakistan at the Helm 25 Times",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ2J1TFEtei1EXy1QLU9KN19hLVpYbHVuRVRXY082S0lISEcxX2ItT0U2T2ZpZmJYZkluZWFtNTMxcmdGR1FFbmVTanBMaHNmYWwzWVNkNUVzQlgtcEt3QUxuTEVjYnhfU21QXzVPVnlUOWpGZng0V1Fia0s4My1tWXp1RFJDQ0ZRU1F1SlRiNFRCMDVyLVo3bGlxRl9TMkdwazAyZlRjNFY5aVBiVzMwQVhZUV93U1RFa1JNN1UzS2YzQQ?oc=5",
+      "summary": "Combined Maritime Forces: 47 Navies, No Fixed Mandate, and Pakistan at the Helm 25 Times The Defense Post",
+      "date": "2027-01-01 02:21 UTC",
+      "category": "Pakistan",
+      "source": "The Defense Post"
+    },
+    {
+      "title": "Pakistan, India urged to release jailed fishermen",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOelNaTVZfSzI1R3g2cGVvbmMxS1NoTlZQN290M3VzUjViR284MGU4cjZDSkR1MTd1R1dHa012QUFsWEhiRVRaQ0txUTl4ZUhRVjZneWhDdUFESXdoSW5UVWstUkp3ZF9YdlJ0TUh5Q2NRazFLeEZsMmt6bHVBMkNpNERLUElYbUZ2YjRYUUxhaGRld9IBVkFVX3lxTE5neXpqU0x2ZngyYTFsSzlnNnZPR1QwOXB1U1R3VnVfVnd2S2M0MWlDRDR6a0E4VHFwLTBJbU5aNUxfemdDSWhmcmxyck9VZjg3Q2dQVDJ3?oc=5",
+      "summary": "Pakistan, India urged to release jailed fishermen Business Recorder",
+      "date": "2027-01-01 02:18 UTC",
+      "category": "Pakistan",
+      "source": "Business Recorder"
+    },
+    {
+      "title": "Pakistan rejects India allegations",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80Z2tzcWhmQVNFa0ZGOFM3N0tMcmVuOUJQYkt3OEhBVEU5c0tUSlVyLTJSOTdnMjlsMVFldlZ6bnVDbDlqTlJQYkZ0NlUwWWExY242Z1lfbWgwajRRSjR4WHIxWkJiNEprYzAtZE1fZ183cHJIUS1uWl9BdzNzQmfSAVZBVV95cUxONGJudkphQ25nZXFzVFlhdkZiWnZUei1GNS0yOWRURzVqbXpCNmRiTnVuamdERy16bHZ6WkVPQmM4cU1nOG5rTkJRTl9qVFVrVlRKU21RZw?oc=5",
+      "summary": "Pakistan rejects India allegations Business Recorder",
+      "date": "2027-01-01 02:10 UTC",
+      "category": "Pakistan",
+      "source": "Business Recorder"
+    },
+    {
+      "title": "Cover Story: Moments In The Sun",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9lWEpqQTdPV3FCaU5zcHg2UmJxSGlhTHF5RU9ua3ZTa2hYVmkzN1hvN0Z4eEJIM3VMMTg0ZGdXT1ItQWM0X0FRUw?oc=5",
+      "summary": "Cover Story: Moments In The Sun Dawn",
+      "date": "2027-01-01 02:06 UTC",
+      "category": "Pakistan",
+      "source": "Dawn"
+    },
+    {
+      "title": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ0g1OXZJRWtrRHhEZVpkdU82MHIzZHR1RzFQQkpyWVJ4MU5TdlFodmE2WGdYWVZXNzBQb3htNFp1OXNrVmVMZDBPZU0zWGcwUWl5WGo5MV9YQjA1ZWRQcDhORTBsaTNFbkNPd1RGYktIUXVDS1otWEZHZGZYeXRiYXJ1Qk1lR0o5X3NhOC1PdkkzeUEyWjQxaHp1SDNxZFo2a09mVW5pVExJeURKNGc?oc=5",
+      "summary": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan The Federal",
+      "date": "2027-01-01 01:58 UTC",
+      "category": "Pakistan",
+      "source": "The Federal"
+    },
+    {
+      "title": "Economic Fallout: The Great Energy Shock",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Db3NDYTc4OGpfY2stT2tmempuNVJZZUpSbXZ3RXJpZnNDS2ZHSlZIa2lINmtWZG1KV2NPYi1mdjJhMWd6Vlp6cg?oc=5",
+      "summary": "Economic Fallout: The Great Energy Shock Dawn",
+      "date": "2027-01-01 01:57 UTC",
+      "category": "Pakistan",
+      "source": "Dawn"
+    },
+    {
+      "title": "Kashmir avalanche: More than 30 dead and dozens missing after avalanche buries Gurez village",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBNTdWZnJPejYyNi02TEtUV2h6LWR2TFdsN3g1VS1TaE9mRGhIUVdVZXdBNnFSWC1sVjcxRlpJeF9KejdwSkR4RUNUNUUxMDZaTDRyLTF6a2VLQ2s?oc=5",
+      "summary": "Kashmir avalanche: More than 30 dead and dozens missing after avalanche buries Gurez village BBC Hostile Weather Slows Kashmir Avalanche Rescue as Toll Climbs Bloomberg.com At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades Reuters Dozens dead after avalanche sweeps into village in India-administered Kashmir The Washington Post Rescuers search for survivors after avalanche buries village i",
+      "date": "2027-01-01 01:43 UTC",
+      "category": "World",
+      "source": "BBC"
+    },
+    {
+      "title": "Carlson’s claim Trump watches ‘graphic war pornography’ draws president’s ire",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVExqckFRdDU5R0E1bmFzN1JXVjlhNmZ4bVBxYVBLMWVNbnZNS0ExSEV0b2pyU1lqQ1FWUU5GRkQ2bzAtbW5xWnpWWmZ2R3FNZ00tOU1UZEkzd082djQyZmdoTWNDVmk4Z29yd2RGSFRFd0pXX2dUYi1tX1VyM2xLT1k4b3paUUFmUWNOcXIxZDJUOWw20gGaAUFVX3lxTE5jVzBzSzJ2SWRydDhPckREV201LUpGcDlpa0wzQ0xYNkVUdFBFSl9VQzhkeTBBMXRfdjF4bWdEMG1WdHZyZmJ2eWR3enhnRzI1OGUySDY5cFItdW8wSDRrVDlzVV9OaW42UDlMS29qUV9HN0phanRuM2o1MlJHSlJPS3JOTXM2NnJ6Vk9HLVNkeGljVGJZUlhuMFE?oc=5",
+      "summary": "Carlson’s claim Trump watches ‘graphic war pornography’ draws president’s ire The Hill 'I'd be repulsed': Trump denies receiving graphic war videos to spur Iran strikes The Times of India ‘All options are open’: Cuba invasion on table The Mercury Trump Rips Tucker Carlson’s Claim That Hegseth Supplies Him With ‘Graphic War Pornography:’ ‘FAKE NEWS!’ Mediaite Trump denies receiving graphic war videos | Tap to know mor",
+      "date": "2027-01-01 01:35 UTC",
+      "category": "World",
+      "source": "The Hill"
+    },
+    {
+      "title": "Pakistan completes eighth term on UN Security Council",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKeEJmMEhOc250Y01MWlM1cE9yY05ueGV0b0xKY3Q5UEYxckJQM1FrUU5yUWNTdVlhT2ZvVHpBQi1mbmVFMURvYg?oc=5",
+      "summary": "Pakistan completes eighth term on UN Security Council Dawn",
+      "date": "2027-01-01 01:09 UTC",
+      "category": "Pakistan",
+      "source": "Dawn"
+    },
+    {
+      "title": "Cuban drones could reach Mar-a-Lago, Trump says",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYTMxdFVxdzYxM3dHZ0RISF9rXzczaTJEZUMwWUR3aTRwTWprNEptb2FaTjNfMklwZEp3S2hEZi1vM1QzTWRmeWNOd3JaQWgzQk5IY3NfalVGMWtuV3R4dGtXNnFaN2otcmNQX0tENTBRZk5kQVduV0IwaTZrNnMxZkhCT1dSRXJXXzRFLXV3OGR0UmVaN2lCYzlBRWg0eE830gGmAUFVX3lxTE5zbGVHRExZSUNINVc1OXBzSjFFR2JKMFp1YzllUkgwYTZUQTJwcWY3SFhacHRBbmMzdTZOOHViLU5qcVJVVFRkVkZCX2tQOFgwaEhfODdnOFJqM0JSdTM4ZEFrQXRUdmk1UzltVHRDNW1zUGJfWmNOck11RWJ6aXo3ak1kbmlWcXVlSDhoV3BYT2JiZFJzbTRpRDRjSVEybzQ2TkhTT1E?oc=5",
+      "summary": "Cuban drones could reach Mar-a-Lago, Trump says The Hill Trump confirms he was briefed that Cuban drones could target Mar-a-Lago NBC News EXCLUSIVE: Trump was briefed on Israeli intelligence suggesting Cuba threat, sources say Reuters Trump Family Member Hawks Crackpot Excuse for Latest War Yahoo IRGC maintains limited presence in Cuba, role in drone program unclear – CNN Iran International",
+      "date": "2027-01-01 01:09 UTC",
+      "category": "World",
+      "source": "The Hill"
+    },
+    {
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "date": "2027-01-01 01:08 UTC",
+      "category": "World",
+      "source": "BBC News"
+    },
+    {
+      "title": "PPP, ANP agree to protect provincial autonomy",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQUZmLVZBbHhhdm8yNDdkWkpsSURaZnpEb0RGNTFRcERMMkdnR3FvaWxCUTBYT3ZJaXZfZVhVajNydVc4TnJUcnRvNXVSbGtwOTBSR2ltTXZYOWptckFuR3Z6QVdXV3lZRmIyTGo5MURjdXpBVkxqbmFiSFNIdVhrWGFESVU?oc=5",
+      "summary": "PPP, ANP agree to protect provincial autonomy Dawn",
+      "date": "2027-01-01 00:58 UTC",
+      "category": "Pakistan",
+      "source": "Dawn"
+    },
+    {
+      "title": "Navigating 2027",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTTC05VlNEOFR5QU5MMTkzbnV0WXR5OEJuWHVVRG91UlFpaTBfZ2dwRWhvSG5KTVA5akx1RFp6TWNLOFRVMDRaVw?oc=5",
+      "summary": "Navigating 2027 Dawn",
+      "date": "2027-01-01 00:57 UTC",
+      "category": "Pakistan",
+      "source": "Dawn"
+    },
+    {
+      "title": "Railways reports 100 accidents in 2026, highest figure since 2019",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5RY196X1ZUUWdwYTc3Q2ZqUnM2M0N1dkVPSzk4a2h6MjM0S0QySjJ2ZVFiRDN2T21DWmNsd2hVZnVEakc3cXpwcA?oc=5",
+      "summary": "Railways reports 100 accidents in 2026, highest figure since 2019 Dawn",
+      "date": "2027-01-01 00:57 UTC",
+      "category": "Pakistan",
+      "source": "Dawn"
+    },
+    {
+      "title": "PTI slams govt’s performance on economic, security fronts in 2026",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd1kxYml2aGhwMFpzR3JmaTdRX0tIOG9Gbnd2bmk4N3NKdnRfX1pVWkJPV1BzaFpGSS0zaDViVU1odlZfc0JBazZoVlhka2o1MU9EX1l2WFI3Tl9xOWlLeWZNM0tzT3Jzc3RsTmxBZTAxVmMwQjZHNTJRUDliTWNIbDlpVGZhaHhWY1dtQTFvcWt4aFNzOUViUFhOZWdfdw?oc=5",
+      "summary": "PTI slams govt’s performance on economic, security fronts in 2026 Dawn",
+      "date": "2027-01-01 00:56 UTC",
+      "category": "Pakistan",
+      "source": "Dawn"
+    },
+    {
+      "title": "Ministry of Defence Pakistan: History, Responsibilities and Public Information",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR0pfY0FyM29CQ2NuN2lZeC0zeG14bXRvOWtkd1NNREtGZm1xWThDY0RiWXUyZEg1aFNKUWJ0eVB0VDVfcXFvb2cwUnBqYkNiSTRzVFpyb0lGOHlyclVYT0hvc3YxWThUNXRoNUwxMmZYOG0tbzFqc3U2d0J0UDJuSWx1MmVnQ2xwYkhN?oc=5",
+      "summary": "Ministry of Defence Pakistan: History, Responsibilities and Public Information Envanter Medya",
+      "date": "2027-01-01 00:50 UTC",
+      "category": "Pakistan",
+      "source": "Envanter Medya"
+    },
+    {
+      "title": "The rooftop rebellion: how Pakistan’s citizens bypassing a broken power grid",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORzNzQjNmMjh4QUV6bUltaXJEOW1tdnpVQlZCRDNIY2hudEh4cVlXX2NDZmpwdlZxeVQzUTB1SHZoaU92cVduejZXQklRdXBUTkVaV0V3TG53RGJKWk81QUpHN09OY2gzSEpPNXdzY2FVdWxCNW5Pb0NkYWhGWGY2NFA3V1ZxZDM4MmI3WUdEd0cyZFJaYVhCbUVQVDc4NVpXQVl4Qk01Ync1R2QwMlQ1dVpBMEHSAVZBVV95cUxQNVUwY0lpYm5jc2dTNjhrWHdrNzQwMXI3SkJzRU5CRjlnSm84X3hrMnBtQmJzVkRtVFlwU2UzRVlGNXNoNTVzTUk1eC12eml6UnFFQjhVdw?oc=5",
+      "summary": "The rooftop rebellion: how Pakistan’s citizens bypassing a broken power grid Business Recorder",
+      "date": "2027-01-01 00:38 UTC",
+      "category": "Pakistan",
+      "source": "Business Recorder"
+    },
+    {
+      "title": "Ahsan terms ‘Uraan Pakistan’ a roadmap for achieving uplift goals",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTDVXNHBWUnBlYXdjcFlORlAwdDhxMWNvZWpQS1drOERGR1JCM0tTWERHSGVmOFBFSjNySUhxU0lCMjFCT1d5TzBRYVpOM2xvdENJMXA3b0hqd0lpbWpCZjRDcjd6QWEtYWhwNXRmeUo1RFVnSUVZQ0NPOXV6bEdjdy15VGRqQUJaTmNPV3N4RjY1Wk43RUFfZW0zNHBMSEtHU2I4QUN30gFWQVVfeXFMUHRjNGpWaGRUSTNKTjgwb0FVNXNJY0kzSlppaHR1dGI5b1ZsdWQ4MjhfblhBYjZ1MmpUMFhBMXB4Zk5PeHZPbFRDb1JCNWxsTDN4RTFGd2c?oc=5",
+      "summary": "Ahsan terms ‘Uraan Pakistan’ a roadmap for achieving uplift goals Business Recorder",
+      "date": "2027-01-01 00:38 UTC",
+      "category": "Pakistan",
+      "source": "Business Recorder"
+    },
+    {
+      "title": "GCC-Pakistan FTA: CM hails progress",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mUUo3MUdrU21rNHl2bURPOElDY0pkMlctRXZQZG9WSThOT21DMmg5eTY0QWNDNHRGQWZnYzRjLWlaTW9UbVFVY0FXNHhieDVtajk3TV9tZnNpN3hReW05TXZDMXhtQTJDYlVJLWJta19Vb0h2OTNGZDhXNjF2S0nSAVZBVV95cUxNbi0xd2JaYllYR2pRRXBVcmpLS3h5bTVxUlNTek5BTU10UlRFZ3RyQ0VXZ0ZzcVAxWWpoWUlVYTBzTkVZZWxCcF9JVTRId2RTVG5qQXR0Zw?oc=5",
+      "summary": "GCC-Pakistan FTA: CM hails progress Business Recorder",
+      "date": "2027-01-01 00:38 UTC",
+      "category": "Pakistan",
+      "source": "Business Recorder"
+    },
+    {
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+      "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+      "date": "2027-01-01 00:38 UTC",
+      "category": "World",
+      "source": "BBC News"
+    },
+    {
+      "title": "China pledges deeper Pakistan security ties",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazFWUmJBQXU5NElNS0REdDBRY1Y4QzNQRG5uaWtHSXlROXNsTmJST1RQZ0V0N1RtWmlpWjhEYlRuSDk5akRPREttcUVSNlpsekl4c1U2ajB1aFctUXJYR2dsakpJMFgxVzdGWGxaV0VJa2dDRE9mUHlBeFVvODVCczlRaGxtTW_SAY8BQVVfeXFMUFRxWUtYZk1xOEdUTF80NFlXVWZCRHpJZ2J6Z25haEdyT0VQVGJrMVJoMkwtYnhLWW45QmRqS0poSFpQVkNEcXhxQVV1TS1oTVlTekRYQWRmU3lpanNubkgzd0h2b0E3a0FpRVpNelh3Q3hoWTlhMnh4NHMtbXhlVkdJSmMxQWFZX3VHNnNuUEk?oc=5",
+      "summary": "China pledges deeper Pakistan security ties The Express Tribune",
+      "date": "2027-01-01 00:35 UTC",
+      "category": "Pakistan",
+      "source": "The Express Tribune"
+    },
+    {
+      "title": "Pakistan ends eighth UNSC term",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrZnRPRGlkdkQ5dnpUNUNGbXNaVHJUWlhDVmJBUTFXTzd3ZmF2U0RnS3M1YzZvYXc0ck9RS1A2bDF3OGJvM3lHV3ZEbHdWQmQxVU5zVy11YUZQUkxzU2Y5SnJDQ2hsM2VFUXh0VElsRmpzbE1DRkHSAX5BVV95cUxPY3QtMGtYd25JQ1RSWks2dWN2RTNaUWVfVThPR3Rib3lQU2x5T2d4YXRxbTNMSlVNRVdkTlJFZHV5cGNBdzlfb1docHVIVk1JM2E0THdYbHVnTURNUUNXMV9WOGdHMUlYdmtrZU1HZmNpSmx3NWhPVUJ3dVJ2TEE?oc=5",
+      "summary": "Pakistan ends eighth UNSC term The Express Tribune",
+      "date": "2027-01-01 00:13 UTC",
+      "category": "Pakistan",
+      "source": "The Express Tribune"
     },
     {
       "title": "The dragon awakens in Pakistan",
@@ -18,20 +522,28 @@
       "source": "The Express Tribune"
     },
     {
-      "title": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWXRKTTRpVFFYdzlRb25ha29Jd1ZTRGQ5ZVdJUUxFQ0ZrNndoWUJqNVpFblpYblVLeDRwVXh3Z0pkVkJzWHZYakU3ZzJ0ejFvU3ZWWGpyVEZYM2NYQVRMRVlQRjZiRGZDM2hFZ2JRNDl5cEcyTlA2YzFGTnVUbVZtMEVSR3ZZbzhhYU5mSnNid21hNVQ3NFBTcDJJMzNSWEE?oc=5",
-      "summary": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago NBC News EXCLUSIVE: Trump was briefed on Israeli intelligence suggesting Cuba threat, sources say Reuters Trump Family Member Hawks Crackpot Excuse for Latest War Yahoo IRGC maintains limited presence in Cuba, role in drone program unclear – CNN Iran International Trump says Cuba could have obtained weapons from Iran during Shield of the Americas",
-      "date": "2026-12-31 22:56 UTC",
+      "title": "Glamorous Russian hacker, 23, wanted for supermarket freezer attack that spoiled millions worth of food",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVGJRTXJoMnBxbnVsbDJ3bVBubGxsWTA0eVRkRkZKbHExWmRiZDhGNEgyOXJZWHhpcXRiN0Jpc1dsVjJmTGpBZlBqRzlIRVh5V1Y4UzdNa0ZoY3BERXkzaEVvcVJjZWhFb0hSX3hKRUtDU2RKVE4tTE1xdURpX0ZNWTZ3TXc3SVlBTXAxOFhHTngyZzNGYzU2WHBWWC1rRXJBaFF5R3BXRDU4d2RDNzVFUzRHRW5VcVVUVUhub3FiR19XbUpSOV9CZjNjbzE4SlB4cVE0?oc=5",
+      "summary": "Glamorous Russian hacker, 23, wanted for supermarket freezer attack that spoiled millions worth of food New York Post Urgent hunt for Russian ‘hacker’, 23, behind notorious European cyber gang The Sun Russian woman, 23, wanted over supermarket freezer hacks The Times Germany's BKA Hunts Five Suspected Members of Pro-Russian Hacker Group NoName057(16) upday News Urgent hunt for Russian hacker behind 'NoName057(16)' gr",
+      "date": "2026-12-31 23:39 UTC",
       "category": "World",
-      "source": "NBC News"
+      "source": "New York Post"
     },
     {
-      "title": "'Germany sticks together' says Chancellor Friedrich Merz in New Year's address",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYnpkYjI2RnZVUGZHanFrVlhfbGlVMVdaQkRVLTF0TFVZRjlUR1pMc0dOWkpoeFYxLXhVUjhFRmJiM1ZIaF9sWmFfUUpKajFFbm5fTDA5cWlQbm9TckU5c2lTbUZtZ0tXQ3hVdDM2a1FrWU1PSFZhX1hxSHZJOGM1bFNtZGFEWDl5TjZKUVJ5ZUHSAZABQVVfeXFMTjhNd2Eyd0wtQlRNNTFtLTlmWlhlblhVcUk3NjhNTTZtWTdIeUlkZl9KYVJoUDgyUy02b0Y0TDNBU0RlQ2VBYXBia3h1OFNSa1AyTjNnRUJxVkhCbGtVWlVXSnloMHNSRk43aW5TT05JMl9nSmREbGxzRm5JTmI3bkJGTWZpT1NETDNQSTY4Mjlr?oc=5",
-      "summary": "'Germany sticks together' says Chancellor Friedrich Merz in New Year's address DW.com See more headlines & perspectives on Google News",
-      "date": "2026-12-31 22:53 UTC",
+      "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa0hJakI5MElkTTZYMzBkbkhob1VLSmV3OUlkSjg0Z0dlSk5VVU9PVWpNdTI5OEFfaHZzMm1ZanRYTXNGTnYzTHg3Y0VjN3hBN1E4bkV3cU4wR1l4S18zX2lHc1RSU1NyMTkyNVlLS05ud3BjTGd2V3NsR3JkUmdjRFRkV1RXakZpMlFfWU5JQQ?oc=5",
+      "summary": "Indian farmers ask for permission to kill themselves after El Niño ruins crops The Guardian Drought-hit farmers demand permission for euthanasia Down To Earth Indian farmers threaten mass suicide over El Nino drought The Telegraph Impoverished Indian Farmers Ask to Be Euthanized: Why Not? National Review Don’t die, take away CM’s chair: Dipke tells Hingoli farmers The Times of India",
+      "date": "2026-12-31 23:17 UTC",
       "category": "World",
-      "source": "DW.com"
+      "source": "The Guardian"
+    },
+    {
+      "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUxoWUU4UFlJYWtVdTFsWmtSZ1VZT0JWdElKWmZ5NGd4dVNqdjlaSGF0RXlPUldHR1Y0WmpRLUxjTU1zbWo3XzFvRnJmYTdFbmFMUFAzWnJsQlV4WktTTUJoRE1JdlNEVW1zaGtMOEQ3VXF1XzJMOFZsSDZJYVdNSldxYi1lQklKZnpWVkNPX2NmdnBo?oc=5",
+      "summary": "Britain enacts groundbreaking law to create a smoke-free generation AP News UK law bans sale of cigarettes and tobacco to under-18s from today BBC What to Know About the UK’s New Smoking Ban, And Who It Affects The New York Times Millions of Britons banned from ever buying tobacco from today Sky News Law creating 'smoke-free generation' enters force in UK Le Monde.fr",
+      "date": "2026-12-31 23:05 UTC",
+      "category": "World",
+      "source": "AP News"
     },
     {
       "title": "Nine cents: reigniting Pakistan's industrial engine",
@@ -40,6 +552,14 @@
       "date": "2026-12-31 22:39 UTC",
       "category": "Pakistan",
       "source": "The Express Tribune"
+    },
+    {
+      "title": "New Year's Eve celebrations ring in 2027 around the world. See the photos.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95aXV5TFlwR2NjbTJTbUhGenRJQWl0QTJvX0hMS0JYcVJobU0zQktWcTVSRDlheUN2cllKbU9mSEppM0ViWnRtVnpKVzI1MlhQOHpwNUZydTYtWXF5ZkZEMmdJdTI4ZWZrSi14YmlOeENBM2JzRjNUWDZKREowQm8?oc=5",
+      "summary": "New Year's Eve celebrations ring in 2027 around the world. See the photos. CBS News New Year’s celebrations around the world, in pictures CNN World rings in 2027 after a year of new wars, political upheaval and AI threats NBC News From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace WBAL-TV Photos: World welcomes 2027 with fireworks, music and tradition Al Jazeera",
+      "date": "2026-12-31 22:36 UTC",
+      "category": "World",
+      "source": "CBS News"
     },
     {
       "title": "Pakistan says dozens killed in Balochistan clashes and northwestern raids",
@@ -52,10 +572,18 @@
     {
       "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
       "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+      "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
       "date": "2026-12-31 22:01 UTC",
       "category": "World",
       "source": "BBC News"
+    },
+    {
+      "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaklsTHZmblBmcG00Q0lEYUxzd1UxOVdENE1UOUlpWUpRdzFVTVJfUFF5NEQ1aG10NkprdExjNmtOdl9KdnJCdGVMQjFRVDd3MXFBYkJNOTBfai1EeFhVa3Y0cFdhUHRBRlZYV0hMRDVXQ080T1pod2tMeV94aUNEQjlPT1BzNExYM3ZwckM0b0I5cTjSAZMBQVVfeXFMTmNoQjl4ZWFMTjlpSk1uSFNqU2xMWnB4MTlWR3dhQ0t2bV9wVjItZXJ3d1RoSV9uLVppTVcybVNmVUl3X01ZemxHZklPZjhRbFBBaTBLRm5PUDhtVTNRYVlEMm12RC03NDNZNzM2LUllV3lCTTIwYWs3WWo0SFk0amRnc1ljcXJReXRoMUVXM1BIdVA4?oc=5",
+      "summary": "Pakistan: Dozens killed as Baloch rebels target army post DW.com",
+      "date": "2026-12-31 21:50 UTC",
+      "category": "Pakistan",
+      "source": "DW.com"
     },
     {
       "title": "Saudi-Pakistan Defense Pact: The Nuclear Question Riyadh and Islamabad Leave Open",
@@ -66,12 +594,12 @@
       "source": "The Defense Post"
     },
     {
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "date": "2026-12-31 21:46 UTC",
-      "category": "World",
-      "source": "BBC News"
+      "title": "2026: A year of mixed fortunes for Pakistan cricket",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUTlGT0h0SU5ETXgzeTNOMGZ6TmRTOW1Cb0FfcjB5SHpPdTVjVWpJeHd4c1lVc2xjbTZNWmViQWVteGxXaGhrT0hMMUlicE1YVGllN09JVjRmQmNkdWxiTzlHT0Fyb1FfNl8tZ0RpcW1wT1VxTmZBbHIxRF9zUmVvUWJWYlo2dw?oc=5",
+      "summary": "2026: A year of mixed fortunes for Pakistan cricket The Nation (Pakistan )",
+      "date": "2026-12-31 21:14 UTC",
+      "category": "Pakistan",
+      "source": "The Nation (Pakistan )"
     },
     {
       "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
@@ -82,12 +610,12 @@
       "source": "BBC News"
     },
     {
-      "title": "Pakistan wraps up its eighth UNSC tenure after advancing dip",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc2NlX0R1bXp2eG9mQV9uOWJoZDYwZmJEV2I4WGpkUVpIQ2xsalJKWGoxeXo4aHZ6Wld3V1U0bVAxckw0OTFCaldWbzROMW82ZmRuNGcwaXZweXpJR0h6RlVoTDlwX1ZhV1ZQcmQ5YXMteUVqcVR1OXpCTXNEY1JwenA5eW9uYnZ1a3RDVUlWdVBNM295dXM4czNTUGFZR09jSTZFLU54YkJEekRubTgtcFZQT2VrVHZHT2ZUeTcxR1A1VnZNN2NncS1wSGlTLXRaeWhj?oc=5",
-      "summary": "Pakistan wraps up its eighth UNSC tenure after advancing dip Pakistan Today",
-      "date": "2026-12-31 21:09 UTC",
+      "title": "Pakistan miss direct LA28 Olympic berth, face eight-team qualifier",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3YyaUFZX0h6VHRuMUFmeW5QTFRzZUxHLVphQWgtQ3VhRWpvYUlpTGw1UmNmUExLZ25GeGxBS3lTZGNiRE1PMlhOWWJoTE1aUDY1YlVpcWtjMk5ZRjNwVC1DN3Q0VDdNUEh3WTB2MmZGbUNpSEdvN2Iyc3NETE1PVklsZkx0X0dGd1YwZUE2QkR5Vjc0YWxIUHVqNFpGZHJNOGk0Nmtn?oc=5",
+      "summary": "Pakistan miss direct LA28 Olympic berth, face eight-team qualifier The Nation (Pakistan )",
+      "date": "2026-12-31 21:10 UTC",
       "category": "Pakistan",
-      "source": "Pakistan Today"
+      "source": "The Nation (Pakistan )"
     },
     {
       "title": "'The toughest year for Cubans' - BBC reports from Havana",
@@ -98,12 +626,12 @@
       "source": "BBC News"
     },
     {
-      "title": "Pakistan: Dozens killed as Baloch rebels target army post",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaklsTHZmblBmcG00Q0lEYUxzd1UxOVdENE1UOUlpWUpRdzFVTVJfUFF5NEQ1aG10NkprdExjNmtOdl9KdnJCdGVMQjFRVDd3MXFBYkJNOTBfai1EeFhVa3Y0cFdhUHRBRlZYV0hMRDVXQ080T1pod2tMeV94aUNEQjlPT1BzNExYM3ZwckM0b0I5cTjSAZMBQVVfeXFMTmNoQjl4ZWFMTjlpSk1uSFNqU2xMWnB4MTlWR3dhQ0t2bV9wVjItZXJ3d1RoSV9uLVppTVcybVNmVUl3X01ZemxHZklPZjhRbFBBaTBLRm5PUDhtVTNRYVlEMm12RC03NDNZNzM2LUllV3lCTTIwYWs3WWo0SFk0amRnc1ljcXJReXRoMUVXM1BIdVA4?oc=5",
-      "summary": "Pakistan: Dozens killed as Baloch rebels target army post DW.com",
-      "date": "2026-12-31 21:06 UTC",
+      "title": "Pakistan tennis makes a grand comeback: 2026 ushers in a new era",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRm1uQTc4dDBsVlppdjkxb2sxV3EyRnJwR1R6anRNQWZwZXBOc3gtQTd2M1NneThPZnA3OG1nYjJHQW1GZ3V2ZlVfM2JkTXVlM21NOUo4bEtJNlYzQXBZUDEwZ0k4X2NkX1VRbko5NGE2ZjNXdERGaUZyWlR4ZWdtUzBnZWoyTGl6TXo1WHl6ZGEzQmNWTDUzMnBB?oc=5",
+      "summary": "Pakistan tennis makes a grand comeback: 2026 ushers in a new era The Nation (Pakistan )",
+      "date": "2026-12-31 21:03 UTC",
       "category": "Pakistan",
-      "source": "DW.com"
+      "source": "The Nation (Pakistan )"
     },
     {
       "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
@@ -112,14 +640,6 @@
       "date": "2026-12-31 20:50 UTC",
       "category": "Pakistan",
       "source": "Al Jazeera"
-    },
-    {
-      "title": "Winter Fog in Pakistan Exposes Environmental Challenges",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU05ZbFp3ejdXT2p3clhwVDc0dXZSV0loejVkSjlsWnhsSWp1MlI4T2tJOTZaeVJJODl1ZG1LS0FXemxDS1Q2aGJRbXVraG1wZjV0dFNOMl9WRkQtNHdXemk0RTVHaHpxdjIzSHdDM0wwRTQ3VnVadjVlNVZ3ZDltOHZqQ1Q?oc=5",
-      "summary": "Winter Fog in Pakistan Exposes Environmental Challenges Pakistan Today",
-      "date": "2026-12-31 20:48 UTC",
-      "category": "Pakistan",
-      "source": "Pakistan Today"
     },
     {
       "title": "Pakistan must look beyond White House",
@@ -138,20 +658,20 @@
       "source": "BBC News"
     },
     {
-      "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82TTR0M3hoay0wOXREWnduZk0yOUZTTzJFbjRLSmhWZHFDLWNfV2FYcGRXZzdPMnVrSDlqRmdHZ0NWMVhDWGdvdUVDMzc3SDBCbjczaGIxa0wwTWw5ZGhJSWF5cUJlN3NfOWQyU1UzTHVaR2NfWXRuSzVuMGVaS3c?oc=5",
-      "summary": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead The New York Times Dozens feared dead in India after massive avalanche buries Himalayan village FOX Weather Heaviest snowfall in decades kills 25 in Indian Kashmir, authorities say Reuters Dozens feared dead after avalanche ‘buries’ Kashmir village The Guardian At least 31 dead and dozens missing after avalanche buries Kashmir village BBC",
-      "date": "2026-12-31 20:02 UTC",
+      "title": "Books Our Editors Loved This Week",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ubU9HTmIycW9JSkJJRTlaN3VFb2tzZUdTLXd1eGFMblBneTdQLXlQeV9adXAzb3JLdVFvdEtqMmlQMjBjNHI4bGpuVHdmUV8yUk43RExGTHIzaDl3OFVITDBWbHM5UW54OXQ0dnBIS3Vrb0lNZ2NuWFpTZWc5NzQ?oc=5",
+      "summary": "Books Our Editors Loved This Week The New York Times",
+      "date": "2026-12-31 20:00 UTC",
       "category": "World",
       "source": "The New York Times"
     },
     {
-      "title": "Man kills 9-year-old Roma girl in Hungary shooting, shocking nation",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVVwTXRMNGxTV0U5dGVxbHpaN1lRNEcxTkUxWF9yeEdQdUI5MkR3WG9ub1g0S0lwOUZXYjlrUmhLQXJVdkw1d2pwM3VBSWdRa2NWM1ZTMG1lMUdZbGhzVnlRcmk3cE40eElvMDRkemtacTE1UnFZS2FORnVEZmtIN3RKZk5nUXpWNkxtUTNmY0ZEMDBPNXBIWDhvaDI?oc=5",
-      "summary": "Man kills 9-year-old Roma girl in Hungary shooting, shocking nation Reuters Man shoots dead 9-year-old Roma girl in Hungary, shocking nation CNN Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats AP News Hungary's PM urges calm after Roma girl's 'horrific' killing Euronews.com Man kills 9-year-old Roma girl in Hungary after alleged racist threats Al Jazeera",
-      "date": "2026-12-31 19:56 UTC",
+      "title": "Hungary: Man shoots dead 9-year-old Roma girl",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOemFudm5UZmpYcmgwYkRpLXdDcEExM1ZPNVhCZlRwOG1xMF9rQ21vcFcwZHJVNEJyNzhiNzZtLU1MRVNRUER2SnVubUU4UEQ3cWExaWt4OHVyR2VjU0NRUGFHanRpc2VUcE5jMjM5Q0psRnhTOUowRDFRbVkzU3g4eGRRc9IBgwFBVV95cUxNamZwUUxXcUFmT2pGbm1xZmY1d21JLTJkY0pRMS1BRzh0Zy04SjFJbmxwWExGa2prYWlOVl95bWxVOFUtMkFTaHBYdlhOemxYVXBmVGdydVZ0akNtMjhoLTNKR3JBamFScDNhYXBKUDRKVFhsMGZuSmMxdEhqME1MQjJRQQ?oc=5",
+      "summary": "Hungary: Man shoots dead 9-year-old Roma girl DW.com Man shoots dead 9-year-old Roma girl in Hungary, shocking nation CNN Hungarian police to probe possible racist motive in fatal shooting of 9-year-old Roma girl AP News Hungary's PM Péter Magyar urges calm after nine-year-old Roma girl's 'horrific' killing Euronews.com Magyar Urges Calm as Roma Girl’s Killing Shocks Hungarians Bloomberg.com",
+      "date": "2026-12-31 19:27 UTC",
       "category": "World",
-      "source": "Reuters"
+      "source": "DW.com"
     },
     {
       "title": "Pakistan neutralises dozens of terrorists in twin clashes",
@@ -162,14 +682,6 @@
       "source": "TRT World"
     },
     {
-      "title": "Pakistani Mother Confesses to Killing, Mutilating 5-Year-Old Son at Online Acquaintance’s Urging, Police Say",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObDB1Q1VybjQ1bG1NdGpzNnpIckhrUG5uNlhsdVh6MXN1OHByMWtRUGV1QWpBT1NQTWJKNlQ0ZkotRVB2Y0MtZ29DSjBUbXhYdTFnbGdETWVfdWtWSEIyTUVSNnE1dzVvbnR1cUNWb0JSNnRIRk45Qmp0aTBtV2hvRzBibjFtUVo1NFVsNUZWOGNnaHN6dXVfUkZWQjJUaUtua1FQVlZaQS1YdWVpTHAwdWNlVHpxR0JGa0hrTm5xMjNzaGw5RFluYXhiV1B1MDJVUFRhUTg5Y3kzR0JESGxsWFhUZnk?oc=5",
-      "summary": "Pakistani Mother Confesses to Killing, Mutilating 5-Year-Old Son at Online Acquaintance’s Urging, Police Say The Media Line",
-      "date": "2026-12-31 19:16 UTC",
-      "category": "Pakistan",
-      "source": "The Media Line"
-    },
-    {
       "title": "Why Pakistan Established the Defense Industrial Production and Regulatory Authority",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWHBWejZQNGRULXQwbzZHQUVyLXRqSlNOUnJ6dEtYYXQ1QjUycHdBZkl2MjlfUzh6Vm5KNk1MVnJaLWhFNGxJcGRpdmI0OVNJcGpYM2dneWtXN0Y5Q21VVTB6WUdDQ0VPM3lFVDBHcVRPcWdpVXRvSmRtNWI2RlU0NWk5eVlxWmt3VG9KU2FXUGZoNE51QThJNEJLY0J4WTdaT2kyZXJlVXdrdnFMTUhxSWFvWDNrd3c?oc=5",
       "summary": "Why Pakistan Established the Defense Industrial Production and Regulatory Authority The Diplomat – Asia-Pacific Current Affairs Magazine",
@@ -178,44 +690,12 @@
       "source": "The Diplomat – Asia-Pacific Current Affairs Magazine"
     },
     {
-      "title": "Pakistan ends eighth UNSC term amid global crises, citing commitment to UN Charter",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTGdzNllnTTBwV2htRWszVWRVNDB3Ql9fNURUeWtvczVfX2daVVRMNXduVHQ2QmVIWGVEYThnUHVueEJxT0plMVZRdzFJVFZ5c3VPWGxrclhSYnNPeGkwR0oyb0l2MkpDYmR5d1IzTWNjeF9Yd19RcHdVSG5jSVNDckIzMHdPU05OMENHVTREaGpBdmVRNlo5OGtmRDBGU0pqUXkwMjZyQVRLVkk0NWxXN1otamlIdi1oeWc?oc=5",
-      "summary": "Pakistan ends eighth UNSC term amid global crises, citing commitment to UN Charter The Express Tribune",
-      "date": "2026-12-31 19:08 UTC",
-      "category": "Pakistan",
-      "source": "The Express Tribune"
-    },
-    {
-      "title": "How Saddia Mazhar challenged Pakistan's culture of secrecy",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR182WktSeWdGb0Z3Ry1qbjRaRERYTWpyay01Y0RRcXRmRndUbFgwbG44SWpQX3NNb1NBRUc2NjBFbWlGS2w0UXBwbjV2UmQ3Q0lhVm1HSE9tY2p1eDBMODBJNHdLQUJLcGJnNUZjNEtpZE8yZzBpVDNRUnlQREdHYXdUcWtSMUxuMGJMckJPd29yOEE2NEFjTQ?oc=5",
-      "summary": "How Saddia Mazhar challenged Pakistan's culture of secrecy Journalism Pakistan",
-      "date": "2026-12-31 19:06 UTC",
-      "category": "Pakistan",
-      "source": "Journalism Pakistan"
-    },
-    {
-      "title": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTNuQmZDUzRacjNlZEdZUkF5TEFGX3pkZVZVV2x0SjNXVktmTUYtWDZqaFFlX1NUZjRfQ3NHcFprcXl2WEFIQzNGRTZXMVhibk9IZXFmZG82Wnlmc2dGYVU3UkNNdTBwTkpnWld5SFFTZVBGMmlELTd0bkxacy1lbDZQVDNieTB5bEVOVjY4a0ZyckhMeUMzYzByb0xQZEh6OW1kSER5UDBVR19KUV8waUpfTjNub2M?oc=5",
-      "summary": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain Reuters Zelenskyy dismisses Zaluzhnyi as Ukraine's ambassador to UK and permanent representative to IMO Українська правда Zelensky Reportedly Seeks to Strip Zaluzhny of MI6 Backing Военное дело NZZ: Zaluzhny's return to Kiev was a direct political challenge to Zelensky EADaily Posternak explained how the start of a political struggle by",
-      "date": "2026-12-31 19:01 UTC",
-      "category": "World",
-      "source": "Reuters"
-    },
-    {
-      "title": "Pakistan Says It Carried Out 163 Counterterrorism Strikes in Afghanistan in 2026",
+      "title": "Pakistan Claims 871 Militants Killed in 163 Strikes Inside Afghanistan in 2026",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPclVnbm1jYlJTNjZDaElyei13WHl2bElwc3ZzdDJmVlAxV1VOTG5PRlVETlhKU3YtaTJTelZOVWdVdDQ4S3NXS0hiM1BNTndDWXg3RHh2ZFRWZ2VIX3ZnTGhDVHRiVVJYNnNwSnVVT241OHBOeElEaXFacndNVFpMUXNpOHFuVHNOQzdVWUNrSGNWUmVONENVTmFmWEhDS1ZGRFVfa2xXZ2FMRjZxYllj?oc=5",
-      "summary": "Pakistan Says It Carried Out 163 Counterterrorism Strikes in Afghanistan in 2026 KabulNow",
+      "summary": "Pakistan Claims 871 Militants Killed in 163 Strikes Inside Afghanistan in 2026 KabulNow",
       "date": "2026-12-31 19:00 UTC",
       "category": "Pakistan",
       "source": "KabulNow"
-    },
-    {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "date": "2026-12-31 18:59 UTC",
-      "category": "World",
-      "source": "BBC News"
     },
     {
       "title": "Pakistan military says 18 soldiers killed in clashes with militants in southwest",
@@ -226,22 +706,6 @@
       "source": "Arab News PK"
     },
     {
-      "title": "Prominent drug trafficker on the run after court blunder forces his release from high-security prison in France",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMnBkcjdyQmZkV1lIU3Nhbmd1ZDNuMUVGOWJPam04U2lfOWNLc2xTLUo0NWgyNnZiSGdKT1hIZURGRXhiR25oZmhVQWdibXRybG9CYXJ1WVZKdlE4bENZdVo4N0dFdVlBQl9ZODB3MU13dEVtdUxoRTQzd1dXTXlZaDc1WFl6dEZaVGh4QmFBMzlkQ0JUZkln?oc=5",
-      "summary": "Prominent drug trafficker on the run after court blunder forces his release from high-security prison in France CBS News French drug lord serving 12 years vanishes after court blunder Yahoo Drug trafficker vanishes after court error forces prison release Euronews.com Mouez Kattoursi considered a fugitive after release due to a procedural error dukagjini.com Drug Trafficker Released Then on the Run: Laurent Nuñez Admi",
-      "date": "2026-12-31 18:41 UTC",
-      "category": "World",
-      "source": "CBS News"
-    },
-    {
-      "title": "President Zardari, PM Shehbaz extend warm greetings for the New Year to all citizens of Pakistan and Pakistanis across the world",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbVZEbHYteFExSi12cG9NNEhSN0M1UVI0WDhQWlM1M1VWUWpXN1ZWWXlXUUh3TFc3b2RQanpHYWppdzZFUExBb3Fwdm1aSFFLbzA1N3drQ2hQcTk0T1VYdjYtS2JYeDNrRGxJNzMwTFhSXzhSUTNpSnRrY0dVSUFMdjVpcDkwQVQxLU5qV215ZUY4aXA2d3RkSG4yazVQWExKOUpKenlaNDhoQ1QzS2Q4a3V1Z0R4UVpBN01aNE1vcUxGNUJZOWx6eTZrLU1RS2g3WVFyVGVIWmFjNkZiY2IyOUppb2FRRzd6Z2tTVGtXU0F1dmFFZVE?oc=5",
-      "summary": "President Zardari, PM Shehbaz extend warm greetings for the New Year to all citizens of Pakistan and Pakistanis across the world sabahnews.net",
-      "date": "2026-12-31 18:32 UTC",
-      "category": "Pakistan",
-      "source": "sabahnews.net"
-    },
-    {
       "title": "FO slams India's 'recurring practice of implicating Pakistan in every incident'",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FX2lXUjJKMGdqdGY2bFJwb0psN092eV8wck5HTTVsb3pzN0NLODI1dGV0VDF2cEVwRC1sTWxPWVFYMUhsaU8zTA?oc=5",
       "summary": "FO slams India's 'recurring practice of implicating Pakistan in every incident' Dawn",
@@ -250,476 +714,12 @@
       "source": "Dawn"
     },
     {
-      "title": "Pakistani minister condemns attacks on Saudi Arabia, calls for regional de-escalation",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN1pYQnpvam04SmJpU21jcTVkQl9fd2EzQlZ4eVZLU3dwT2FlZFQ1M0JheVhtYVpJT2pQX0NzTWFMeVBoZi02bzhjVVVwUUZ2Z1Raclh3bW9DVXp0ajVRVENsMTBmN3VxRU1KSHQ5SDdodEM5cG5vYzJDajFFcG5PVTZheVl1Ukw1TXp0WGdZUnBxVGI4S1Z4d25XenY4aTNIQmptb1pqYjdQRk1qYTFRVlI1aHdTaFplSDU5bEgxTjBZdms?oc=5",
-      "summary": "Pakistani minister condemns attacks on Saudi Arabia, calls for regional de-escalation Arab News PK",
-      "date": "2026-12-31 18:27 UTC",
-      "category": "Pakistan",
-      "source": "Arab News PK"
-    },
-    {
-      "title": "Pakistan says 45 militants and 23 soldiers killed in two separate clashes",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc1hTNXZqZV81ZnI1TURkajJFcDlaY3k2WU1sS05aVDJubmRPVC1WMVA3b09pZHB4d0lPbC1Cc3M3dmhNY09yeGtuZEU4ekswNFBjXzF6SzRrT2g2Z0ZyN21obGtrbERiVTBlMFFUR2NQbm9LbHJrNS1EZmRmb1haYXdLUnJPeTJJblpQeFNVU0stSkQ0OXRMR0l0aw?oc=5",
-      "summary": "Pakistan says 45 militants and 23 soldiers killed in two separate clashes Nacionale",
-      "date": "2026-12-31 18:15 UTC",
-      "category": "Pakistan",
-      "source": "Nacionale"
-    },
-    {
       "title": "68 killed in counterterrorism operations, clashes in Pakistan: Army",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTFk0SnRJcXJ6WV9ySzNtZGIyM0dyVkZhZWJHaV9hQjRDcExudElOeFh5cjR0Y2F2SHE3aFdjenp6c0NCZkZ0ZUctU0N6dXZmS1JwVUpLTmI2bmdrNS1ld3E5TURGZEdVaDROcjJNSVR2aVRCVmdOS2U1dUFwN014a1g2enZkZVRINzkteXVSSG85SVFUVUpPeWI0Zl9UODJwMGxKUlZ6LUVkSS1lNzRmdA?oc=5",
       "summary": "68 killed in counterterrorism operations, clashes in Pakistan: Army Anadolu Ajansı",
       "date": "2026-12-31 18:14 UTC",
       "category": "Pakistan",
       "source": "Anadolu Ajansı"
-    },
-    {
-      "title": "2026 In Retrospect And 2027 In Prospect – Pakistan And A World On Edge",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3VWZ0R1WXUtYS1kZUttUnByUVg0MWtrSjBiSE1iY2FuZXh0RFBjOHZBS3p3NlBfcHpMZ0dDUmc1Mzktb3BaV0M2N1oyaEZUU0tsS3RlVEd5RnRyZERWalpRZmlYanRkb2hxNjdjeXVjUW9taUVIV0NKTmFTTVdPWmJueWFpb3h2ZGpBdGxuR21RTmdGTVFn?oc=5",
-      "summary": "2026 In Retrospect And 2027 In Prospect – Pakistan And A World On Edge The Friday Times",
-      "date": "2026-12-31 18:08 UTC",
-      "category": "Pakistan",
-      "source": "The Friday Times"
-    },
-    {
-      "title": "Netanyahu Isn’t Going Quietly, Including From Prime Minister’s Home",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPemZLQ3pQOGVwNkxhWGZKaklENXJySWwxZkY2N3hiTnhvN3pRNmdDTTRoOGE4MFFEVGUtaENGaU5vOXFWYXNza0RUYm1WNEZ1bjhYNGVyV0xGb19INUJFaGdyWlFrdGF2dkR6WGdJVnVJWllHb0w1eUlRNHRGLUZWUlVCQkVLNnVyam5KWkFKQkJSa1pWZ3R4RGYtMFNXRTlJU2c?oc=5",
-      "summary": "Netanyahu Isn’t Going Quietly, Including From Prime Minister’s Home The New York Times Netanyahu Refuses To Vacate Prime Minister’s Residence In Jerusalem | Exclusive i24NEWS Israel’s new PM is living in a hotel because Netanyahu won’t leave the apartment serving as the premier’s residence: sources CNN Netanyahu won’t vacate state-owned apartment after losing Israeli election The Washington Post Netanyahu refusing to",
-      "date": "2026-12-31 18:00 UTC",
-      "category": "World",
-      "source": "The New York Times"
-    },
-    {
-      "title": "Hong Kong welcomes 2027 with the largest fireworks display in its history",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdk9ybEFVVENkT05Ickk5N0JaNFh3N041MDlKbndlVFM0SzFHakpqX3RZMm9zd0JyM2dCRjFJUks4QVlVc3owV2sxTThUY0liMTJUUEl5MkVjdmJtdHFaZG96MFVkanVydFRBWE9SS3pvMFlodjV1SWk4T1ByaW5UUFB0ZlJXNC1Mb18zR211MS1jZzBmdXd6N2dSdmFPc04zMjBNSElKYWtVemtQMVE?oc=5",
-      "summary": "Hong Kong welcomes 2027 with the largest fireworks display in its history Euronews.com In Hong Kong for New Year’s Eve? A guide to fireworks, drones, roads and travel South China Morning Post VIDEO: Hong Kong's largest-ever drone show lights up night sky ABC News & Headlines – Australian Broadcasting Corporation HKTB’s “BOCHK Hong Kong New Year Countdown 2027” Fireworks Display Lights Up the Night Sky Largest-Ever Fi",
-      "date": "2026-12-31 17:59 UTC",
-      "category": "World",
-      "source": "Euronews.com"
-    },
-    {
-      "title": "Ahsan Iqbal urges youth to lead Pakistan's transformation into developed nation",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX2VxekRRYVBIVzA1cFhtZDJGbWdUaTU2aGNXZkhFMHZxNzJQRkIzdG5ETlU2MGJFMEdDYzJtNzVDbHhHakdsbFZJUURMdjZnbVdQeXJBSU1IODhMZ3E0WmRWd01JN053WjlwTmd0X3htRGRjWlBZakJ4UkRjaUl3dG5rV0pPeFl5UXo0UnMwa1B2V3BqX0MtUVpaNEROZjlycnJuc21GZFRKQTN2cEdtMDVKVTdsSDdLemdNYmJmMA?oc=5",
-      "summary": "Ahsan Iqbal urges youth to lead Pakistan's transformation into developed nation Pakistan Today",
-      "date": "2026-12-31 17:54 UTC",
-      "category": "Pakistan",
-      "source": "Pakistan Today"
-    },
-    {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "date": "2026-12-31 17:53 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "'This is no way to live': Cubans call for change after US strikes",
-      "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-      "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
-      "date": "2026-12-31 17:51 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Putin Forced to Make Humiliating Admission in NYE Address",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTzBCaUR2ci1pT2tueG44djQwaFQ5UzJtemJtOFdfTW5tOHBxZzlKSUx3M01nUlB4Um5CY0NRYlUxV1Y3VjZZdUlHRllseTN0UVM3S0UtVnZzRDhVQnBHSHRfeW00X2R4cHh0MWhNa1BMNzlfVk9MUTlWNTVvRFpJTzJwTUc5XzE3cWdSLW1KcE0?oc=5",
-      "summary": "Putin Forced to Make Humiliating Admission in NYE Address The Daily Beast Putin rallies troops as 'sons and daughters of the Fatherland,' vows victory in defiant New Year's address Fox News In New Year’s Address, Putin Thanks Russians for ‘Nationwide Support’ of War The Moscow Times Puffy-faced Putin raises eyebrows during New Year’s address — as critics question dictator’s ‘facial filler’ New York Post Don't Mention",
-      "date": "2026-12-31 17:51 UTC",
-      "category": "World",
-      "source": "The Daily Beast"
-    },
-    {
-      "title": "France suspends ID agency's online services until Monday after data breach",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3J0MXJjSWF2OTZYaU5rdDlscU1iLU9lajh6dUZmbzlPbnd1cVFiNTVaR0NYYTZaOVp4aVRwOUliUTBvUDc2aG5NdGZubWdRREYzUGRsa1B3LWQxd0NZZ1pBVVB2VldGTElOUU1qS0VwYmdVR0RNM1RkYTRjVDc5RXpTWGptc2tuTFpYQnh3bDNZNDNDZGt4blR0NG9DamJQZUk1dGtQbEJ5UQ?oc=5",
-      "summary": "France suspends ID agency's online services until Monday after data breach Reuters France under 'unprecedented' wave of AI-powered cyberattacks, PM Lecornu says DW.com French Premier Says Unprecedented Cyberattack Surge Hits Country Bloomberg France suspends ID card and passport website after data breach Le Monde.fr France facing 'wave of cyberattacks', country's PM says Euronews.com",
-      "date": "2026-12-31 17:51 UTC",
-      "category": "World",
-      "source": "Reuters"
-    },
-    {
-      "title": "Pakistan Says 45 Militants, 23 Soldiers Die in Balochistan, KP Clashes",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMW9xZm5jTjQ0VjhxRFpjTHFyWEhHekdaUElyT19MS0RhazJyZ2puWWZtZDVhNGctSFRYdXpoS0E3b0t2WEZTWGF1WGQ1eTNiTmFSWEpLbjBtb3hjZk55b1hLaFJ2QzJrZDFuMlY5NFpnaFk4WngwTGZ1OVpuYnk4VzhsdVBfaEFrN1Z5MVppQWp1enhxRll0cTItN1dtZEFySjk3dnRDdU0tRS1uOGdxRGxfeW1lMGFq?oc=5",
-      "summary": "Pakistan Says 45 Militants, 23 Soldiers Die in Balochistan, KP Clashes ClashReport",
-      "date": "2026-12-31 17:50 UTC",
-      "category": "Pakistan",
-      "source": "ClashReport"
-    },
-    {
-      "title": "Pakistan rejects 'baseless, politically motivated' allegations in India's NIA report",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTnBYYWFsT3p2U3dWRlZPT0JUbGRYZGRubi16ZXI4bHdqWjZ1Vm9iY01iVE9ycXAwczBkOXRGRndqdnBWV01wZU1yT0tRU3NpNDE1eE1HRko3aGF3dEhWdF81X21welNPVnpfUi1VZVZNTFc0UjRuNVZ0TnhIdC1hSzlGNGFXdktidnpHWUtMektUQnp2YmRFRnBmdTMyMWNnSFljUDBReXJPcEJYNVU0bTFrSQ?oc=5",
-      "summary": "Pakistan rejects 'baseless, politically motivated' allegations in India's NIA report Geo News",
-      "date": "2026-12-31 17:49 UTC",
-      "category": "Pakistan",
-      "source": "Geo News"
-    },
-    {
-      "title": "Pakistan rejects 'baseless, politically motivated' accusations made in India's NIA report",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMV8wdU5oMkJmZFN0NXVlc2FYWXB4UGlBdUVIWTAzUXhVOWpvZFNBbGVxQkZZZm5ES0NibzVfUUo3MmstcVlqbm9wR1ZUN0NaMkpmS0NubG9GX2ZLRll0MmQyUzNpSGtnaVFzaWo4b0s0QWhPYmNrcHdOeXBoc1VOMHJSX2ZKSGFqYkhGWHVJM3A2dUFqSDJpM1NmV2dBUkpFTm9IMUctR29SMjgwY3hIdWE1cDczczRScmNlY1piRQ?oc=5",
-      "summary": "Pakistan rejects 'baseless, politically motivated' accusations made in India's NIA report The Express Tribune",
-      "date": "2026-12-31 17:48 UTC",
-      "category": "Pakistan",
-      "source": "The Express Tribune"
-    },
-    {
-      "title": "A joke on Vladimir Putin’s Russia is the funniest New Year meme",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMjE2RnlZRFZwa295VWIxMDVheHg5cThVM2w5U3k2dVRla1FoSDFPeEJTdmR1WGZka09kQUlxYUNKZEJ1bGc3Zl9hdGgzZUlnMTM5bDZIQjhid29SSk9tQkZFQ3k5aEdKRUtuaEY4V2pnb0RuV1dBNFROdDJHaHBISlBFeGJwNWZJd2R4VDMzTjJxSkk0OXBLQUdZR1IxeDhCOG10MkdRLWNLUQ?oc=5",
-      "summary": "A joke on Vladimir Putin’s Russia is the funniest New Year meme The Economist More than 150,000 Russians ‘register to be executed’ The Telegraph Russian gallows humour is a warning to Putin The Times How A Viral Joke About Executions Struck A Nerve In Russia Radio Free Europe/Radio Liberty Can I Get Shot at Home? The Last Pioneer",
-      "date": "2026-12-31 17:48 UTC",
-      "category": "World",
-      "source": "The Economist"
-    },
-    {
-      "title": "Pakistan Rejects Baseless Allegations in India’s NIA Year-End Report",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaXdHWm1OU1VTOGdZaU5tUGJNbm9JOVd5dkpsb2sxc09pdjhoRFhpY2FTX0N3dHFVSmJVNWt1ZWNvdERpMWFZcmMtX1J1QjNOMW1FVXJsR1VJVXdKVUs5UmVNdDNpUGZ5QzJRTU1CNDZNSWEteDY1VnkwdXVNUThneEpxcGVhVEFRUGNVNThNMDBDNEJieldiZk5XQ2VzM0trbzFlU193?oc=5",
-      "summary": "Pakistan Rejects Baseless Allegations in India’s NIA Year-End Report sabahnews.net",
-      "date": "2026-12-31 17:43 UTC",
-      "category": "Pakistan",
-      "source": "sabahnews.net"
-    },
-    {
-      "title": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPd1ZOaVN6TUY2b1RBcTI5aG9YZWdzQjNZRnFqeGlNd0U5TVUwcHQtVlM1YmxQdmdpandNbGdjTkdsZWtDODBqXzByR2FSXzF4NVlSMWFtQmlHWlNxcXZWR2NNQkhhT1pVYkxhY1ZzZTZCSmdueXBSWnNkcFl5am04OEt4LTRsVk4wcEFYNGwzTGFQaEwxTUhDNGtfUjB6V3lMcXVsTWFmV3liLTlPRjZKQWhiUHlfQmZ2QW5OWTdZOUcxVUVaeENORlZ5MDlXRm04ZGhfdXRvZTlnRHFUck96aVJn0gHoAUFVX3lxTE1HZVBpeEI0Z3lvaTNpOC1adThZTUlMODZPdDI2bE5JTjRpYVFkQ19ieEloblctSkNfbnJQY0NpY1daRlRFRUlYZW0xaXJ2OEMzaV8xdmF6OFRqYldiSUV0YmNBbV9EWURteW4yaTYxeFFVWUo0c203QmloTXcwRUpNYkh6YkRoVk5fb2pCWmtwa1RORXVaZkhQdkJLT0FMSnhmdjZjYTU2Nk9VMndtUkdGQ0hQT1RWTHZPTWdBQW5Fd05JZUktelR2WkJCM3JOeXZYdmpHcUlsNmtDU0x6WS1zQWVqV0tGQzI?oc=5",
-      "summary": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army The Hindu",
-      "date": "2026-12-31 17:43 UTC",
-      "category": "Pakistan",
-      "source": "The Hindu"
-    },
-    {
-      "title": "Pakistan says no data breaches at key national institutions despite recent cyberattacks",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbTNMREFqSXB2YnRmVngtWWdlWjUzUmlLUzdGOURhem9Ta0JvNXNxZW9rdVJpdU83Y0ZoYUxlZWFlMjdLLTJ2MjdrOE5uR3dyejJ6UTBsLXljU3NPTTgwMzJFS1pvMTlsZDlIU2FhTEhfUzJhNFdKY2U2aldqOFY4enl6M2pzWFRJMWRiMnptVm0zaHFBMk4zc19WOUc5c1lYUnBhZFAwOGRGZTRNUWZDem4wbXh4Y1ZaV0IzUDh4V1JMUVB6N2pZ?oc=5",
-      "summary": "Pakistan says no data breaches at key national institutions despite recent cyberattacks Arab News PK",
-      "date": "2026-12-31 17:42 UTC",
-      "category": "Pakistan",
-      "source": "Arab News PK"
-    },
-    {
-      "title": "18 Pakistani soldiers, 23 militants killed in Balochistan fighting near Afghan border",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb09wc1NCQ0l3c3VKUTNNTXVMM2hYeUJlZ19tTTlVQW9KbUxPdVBSLTZIT0FXdUN3SHdhVXBMb2FPRnFScGx2ay02dVlLdzF2aGhoc0UxZmpUWnAxQnIxdDlrVDFxWUF4ck9HVE9GVy1kb00tMW9zdmF1bEtCVWxIYmtMMW1wUjFVc0lqYmJ5anViQXZYUExYUHZwYm0zZEZmeG1aekFDbi0yU19kdlROQUk5emgyNVA4LXVPcUhVS0lNdzUxLXc?oc=5",
-      "summary": "18 Pakistani soldiers, 23 militants killed in Balochistan fighting near Afghan border Türkiye Today",
-      "date": "2026-12-31 17:41 UTC",
-      "category": "Pakistan",
-      "source": "Türkiye Today"
-    },
-    {
-      "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
-      "summary": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners AP News Russia-Ukraine war: New year ceasefire appears to hold BBC Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners PBS Trump and Putin discuss final steps of fragile holiday truce Axios Russia and Ukraine trade ceasefire violation accusations as POWs exchanged NBC News",
-      "date": "2026-12-31 17:40 UTC",
-      "category": "World",
-      "source": "AP News"
-    },
-    {
-      "title": "Pakistan add Alex Ross to coaching staff",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOUk1bEpaZ0lBSHpvbTdEcEw5Z3R3TlpXQUhiclVCZjlnRGV6cVprOUtCNGdkX1RsVGRieWF2azlCd1QtV0lyLTF6WU5oQ0JoOE5fMEF5NWJyQWV4b0hNVWc0OVVpdk9YNVpMNlZSLV9ELUlpcXlHREg2eVhFSHJPWm00amgzQdIBlwFBVV95cUxOYTJHXzE1U29ObUtTT2RJVm9PWjhpaC05OWo4NjdkY1FPUTR6T04tZTRwZElhaWJEMTl6SmMtUmNtemhiMHNPeEpjWUpnRU11ZVNPcGF4NnQ3RlJaMVh3LUJmbDNBWUdfLUUyZ2VWUjA4aGt2N1k5RXhTN0d6VW5mQ3BmSGJHX2UyTG52WTN2ZURXNm1iQlRF?oc=5",
-      "summary": "Pakistan add Alex Ross to coaching staff Cricinfo",
-      "date": "2026-12-31 17:36 UTC",
-      "category": "Pakistan",
-      "source": "Cricinfo"
-    },
-    {
-      "title": "Tobacco tax freeze, weak regulation expose Pakistan’s public health, farmers to risks: Experts",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS29CVXB6QjdMbEJfRGFOLTc1VzhTNHliX0VFQ1d5UElNcEwyT000WmFjNi1JQmw4OUhjcno3QjZpdm5pdkMtMUlXMW9qc29nbGNPeDBLRkROaUM4czRoakFMNmhwUkhjSTV3OXpURzBQWWhUUGNleHRnOFE5NElhbEE1V3J5WDRnVkE1UGpla1hWYm9qQnNmdkwzOTNuQ3ZPeU95eUE4czZPNWNXdkEyR1RyY3AtaTBXMW1jdXZmbmFMbkdB?oc=5",
-      "summary": "Tobacco tax freeze, weak regulation expose Pakistan’s public health, farmers to risks: Experts sabahnews.net",
-      "date": "2026-12-31 17:36 UTC",
-      "category": "Pakistan",
-      "source": "sabahnews.net"
-    },
-    {
-      "title": "Pakistan Military Says 18 Soldiers Killed in Clashes with Militants in Southwest",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTd2SlQzWEp1elNzRE1yZkh3dFQxbEptTHJnTTB0T1dEcndzX3hWc1BkYXVYNHk4WF9JWll6VXZDMHFqeUNxMi1xQTAtR3ZHQ21WYTdlSUxob1JYRjNqU1JVS01kbF91dGVqM09vaWVoUFEzYjlxcWxiMG5NUlBRSjlIbXluYWNaODA2QW16OGVqTF84bGNoVjJHMXZCMUlwTXB2YTJlVm9iZUlKdVhN?oc=5",
-      "summary": "Pakistan Military Says 18 Soldiers Killed in Clashes with Militants in Southwest ASHARQ AL-AWSAT English",
-      "date": "2026-12-31 17:34 UTC",
-      "category": "Pakistan",
-      "source": "ASHARQ AL-AWSAT English"
-    },
-    {
-      "title": "The State of Pakistan Media: December 2026",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYVBNeWEtM3dkckxQWTNRbEpLX3MzWG5Dc0dERFhlTUZ5WFNZSG1QOVdYektIeW9EOFdlSXdhN3NXN2QzbEEwV0gtODRQM1hBQVJwajE3MXNqaDFpVkhTOXZncUpNYlhUbE00b3h4OHp1a3VFeWNucDNYdW1lcGJYaHpB?oc=5",
-      "summary": "The State of Pakistan Media: December 2026 Journalism Pakistan",
-      "date": "2026-12-31 17:30 UTC",
-      "category": "Pakistan",
-      "source": "Journalism Pakistan"
-    },
-    {
-      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOXZ2TW9HTlpFM0d3WC1LcE9OTVVsR29UdHo1N0pSZ0I2Q2xfajdEQ1A4RlpCdXhoVzVtSzZiQTYxWFg5U0ZVVDJodXpFQ2xlbXdmYmRkVlhrdnZWNTRvdDlpSGlWMGVJbkVVNlVvRlRjRHkzcFNITENmczFFVm94Z0E2cEs?oc=5",
-      "summary": "In Greece, efforts grow to revive the craft of traditional wooden boat-building NPR Greek Shipbuilders Fight to Preserve Traditional Wooden Boats cwibc.co.id",
-      "date": "2026-12-31 17:24 UTC",
-      "category": "World",
-      "source": "NPR"
-    },
-    {
-      "title": "Pakistan says over 4,800 militants killed in past year, including 22 in most recent fighting",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTRnVkNnRlR2dkxFUE9oS2lQU3RQLVNxY1RpY2I0UjU5TnVtWnpXZWl1dlJycTUtemdqRDZKNk83UkJTWkRLZ1VISWhCTTRnSmNYdk0zbm9uUFhPUDdMeXJMYy1HSUZqYzFGYXZvamN0UU5sTUhWV0psbUx4b0d3VzFVc3dEZW5aRDgydVVmRW9JdVZmMkQyc3dkdC1pMTd4akRSZ01TWFZsSGhOZy05OHlmN09HSHhkckgxd3p4UGhpUVBYSy1TenJiX2MxTVU3NlVJc1BIbFlBX3pyVXc?oc=5",
-      "summary": "Pakistan says over 4,800 militants killed in past year, including 22 in most recent fighting Los Angeles Times",
-      "date": "2026-12-31 17:23 UTC",
-      "category": "Pakistan",
-      "source": "Los Angeles Times"
-    },
-    {
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-      "date": "2026-12-31 17:09 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Pakistan, ADB sign $468 million loan agreements to improve flood protection, irrigation",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNTAzYlF1ZXFpNzJqakxNV1N1QUlITExUWFhwMjg0alM5TVRYODl4MkV6dkQ4Zm82SWxXd2V2LV8wSzJDSm92YjY2NG9ZU2p1b0pOMW5aQmhIYlZUVmJJMW4ycDctZEpwbHh2ZExzU0NfQjMwQURYdnpIZEZsTzd4SEpFblBIYnU0eW41NzliLU96MVNSOC1lVnJwdjZQa1lCLXdlMTZ3dzFvemozS3A5OG1vWUtSeWRoMzBvX0MtdkhSTlE?oc=5",
-      "summary": "Pakistan, ADB sign $468 million loan agreements to improve flood protection, irrigation Arab News PK",
-      "date": "2026-12-31 17:03 UTC",
-      "category": "Pakistan",
-      "source": "Arab News PK"
-    },
-    {
-      "title": "Pakistan rejects India’s NIA year-end report",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZHExVVhQVlg4YUJaVUZjRVlkZ2JudFU2aG81aWNZWFlod2E2Qm5nRkswYjVPUllxaVJqMklkTUtwNy1zMTktWmR1RGlobUVrb21ZT2hiMTJqVDdqMnlkYTM4OC1SaGdUb1p2RDUwYm9na2tLMk53OE1fOHZfUk1DeHptakJnOFdxdEpv0gFWQVVfeXFMTXQtR05qZi1JN0RjcEdGUUw4eWN5SXVkYTlTSlhUenJHVmtXSC0tM2h6LUJHUzM5LVJEZVg4SEdIS0hsZGNrQTZZckpua0hZeDNNTVZkYVE?oc=5",
-      "summary": "Pakistan rejects India’s NIA year-end report Business Recorder",
-      "date": "2026-12-31 16:50 UTC",
-      "category": "Pakistan",
-      "source": "Business Recorder"
-    },
-    {
-      "title": "China’s Xi strikes a different tone in New Year address after Trump’s Taiwan remarks",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRFVSeEc0T1BfVjE4QmZCa1FKWVprTXVjS1Y5TUVwcFpXRXhkR3gwaVl5bU9QZWZTeDBYRXpiU0VaZ0dVeXpEUnhDVHZjel8zaWViWnRfeXkxTzFqUTlUeDhpc2xJcEFvSms5MC1hQmt2bUxJeHk5SjFldVJtMmNoSjU5UHRwclJZRFZnbVZn?oc=5",
-      "summary": "China’s Xi strikes a different tone in New Year address after Trump’s Taiwan remarks The Independent China’s Xi urges Taiwanese to support ‘reunification’ in New Year address Al Jazeera Xi calls on more people in Taiwan to join 'reunification' cause in New Year message PBS Xi’s New Year Speech Projects Image of a Resilient, Innovative China WSJ China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern R",
-      "date": "2026-12-31 16:50 UTC",
-      "category": "World",
-      "source": "The Independent"
-    },
-    {
-      "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemVIUE8xUWJmUmNXQkJlcHlJalJFV3ptbkIyN1VQVzktT1NndF92VTZJNmhpekFPTWpFbFRmMlNOLUtKZC1kamE5QmU2OFNPQVJCSlc3bjdHTmhDMXFUWnhuNVdoa0ppanZ6aXZoZFFxcXlndkk2VWxVN2xEOEhaanNvSEt5YjI1STFzTjluVklyWEhmWGNsNGhqQXg4VXZEOTBsaXBJT2U1aWJnVGNFTNIBtgFBVV95cUxOVFJwXzNuMGVNbXd5WDNuT3FGSlZMbzZ1azZDV1l0bmVnVVFybDJ0YTRiRTRDSlozVGs4MUVaUG8wNDRIdG1jenk0RXBJa3g2bUFWcXJNMVNaTXVremQzbGhIQkIxN3lMTm41RzljTGhBTXY5eDdXbktTbmt6V1d4VWVqbDg3bVU0UGRheWVHcWxtczBLWkVZZlFhZnpmdVBRSmEzZXdTNWlMdVhwY0M2XzRSS1dUZw?oc=5",
-      "summary": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan Al Jazeera Al Jazeera Journalist Killed in Strikes on Sudan Hotel The New York Times Al Jazeera cameraman killed in drone strike on hotel in Sudan BBC Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues Al Jazeera UN peacekeeping mandate in Lebanon ends, and other Mideast news WPLG Local 10",
-      "date": "2026-12-31 16:50 UTC",
-      "category": "World",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Pakistan says 23 soldiers, 45 militants killed in separate clashes",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbk9sSy1qOUY1b3cta1R3RVlIc0tibzM1M3p4SElJcmxncVVtNWhIckprWFVOQ0dVUGxaY0dieFByUENIT3pKM1pDMklQUjZxclNGQTVpUDNpYXpRRjhwc0pZMlJZbnpYNEpaLTA4VjZmMURhWS1aUHVSQ0VUWkg0V1hoLUZzWlZMdlBkWlEyOGxSUkwtU3RhTDJhMlFHWXpvMDRJ?oc=5",
-      "summary": "Pakistan says 23 soldiers, 45 militants killed in separate clashes Egyptian Gazette",
-      "date": "2026-12-31 16:47 UTC",
-      "category": "Pakistan",
-      "source": "Egyptian Gazette"
-    },
-    {
-      "title": "Moscow and Kyiv begin New Year’s truce a day after Ukrainian strike kills 23 in Russian city",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZG52RnJUcDJvUE9ZUzdGVU4zVjI2Q0R4WkloYlh4eUM5QjR1aGJkbDYtT0hEbWNiRzBLR3F2ZnFYYjRiUXl0bXAtaVk5MDYzVXdzbmxFQ19ldHZnLVA3ODRQSFVHaVU2RF9ZcFlRSDZYYkEzVHFfc0JHTGI5UWMyTWtEdXJGbUQxUDdid0VzMTdDMU9naHFyV2xiZnNnRVR6bHpvMm96akp2QzMwa3plQzNHLTZWVnNMY0k0WHE5Q1dCOF84YkJfZjQ2RDnSAdIBQVVfeXFMUDkwSDgtUDRIVjNVN1pYYXU4WFJpdkJCSlFtX2x2Vnhfa3NsUTZ3WDNvdlZpSklXYXdzNGFKRVJ6bV91SXhaSEV2Rno1dUJsTG93aWZXS1ExS0I2ZzhWV1BsajhKUjVZZGJtbVNxSE5RS0tvU2FmU1ZRS2EwX1o5YTNQMXc5VEg2b0xZa185ZVBNdGpObk5iTWdPUnpBdnEtdmFYZ091dkFjQjJqa0F6aWhiaUlVSjQxQnB6RFBDMXc5MHg2d0dJZ2pNM3pLOTVKTnRn?oc=5",
-      "summary": "Moscow and Kyiv begin New Year’s truce a day after Ukrainian strike kills 23 in Russian city Meduza ‘Feel the silence,’ Zelensky urges Ukrainians, as ceasefire with Russia largely holds CNN Russian Offensive Campaign Assessment, December 30, 2026 Institute for the Study of War New Year truce goes into effect after Kyiv, Moscow swap POWs Reuters Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce The N",
-      "date": "2026-12-31 16:34 UTC",
-      "category": "World",
-      "source": "Meduza"
-    },
-    {
-      "title": "45 militants, 23 Pakistani soldiers killed in clashes in Balochistan and Khyber Pakhtunkhwa",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbVZsN0pXeXF2VGtmODIweHY0YWtuWXJWNFUzU1d3cWN5akNCV1VCRFhhbDlJaUotejU5aFJqVEZRMkFBOTJaRFlhb1dJc3NJZk1tZUM3NGdIN2w0QWFaQ08wMmprQUwxS0FLSHBzdHl3MkMtTW9jYWxtbEhnWnkxSkxBQnBmZ21LUGlkS2tXOEtwY3IwSDRiYUoxQWhvdml3NGZKSzZJU1duODlOQmFIakJNUnlJSXA4VWEwREFSelZNNTA3TDBkTXpFaG9oMXk1M2NfaklfaWRHR0REQ2QxUmh30gHnAUFVX3lxTE5KcUpIa1FjZ2hoZVJPa2ZrQkkzdUhfSm82MmFwa3dZTkdDRTF2OVNGWWVEdXFWRXJhYWc1Z3VmdHI3N1NTbWZ1aDZMNVNBUXotd2tWemxEZXhUSDZIUUVLcVVOM094SlI5c0gwU0hBZlBkeVh0bGtHZGhCU0xpbGhNQUVXVWY4TE5abEJ2ZThLNlJ0Tm0xV3JZcTloc0hxNVBoWnFLN29sOUU0TWE5Y0l5bGlPVkZUWHNkMTZ4OXZ4dmxBZlhacnhXZU1VUlFmdWM4Q3pmUU8wdEV2cjJZMkRMNmZITEVOVQ?oc=5",
-      "summary": "45 militants, 23 Pakistani soldiers killed in clashes in Balochistan and Khyber Pakhtunkhwa The Times of India",
-      "date": "2026-12-31 16:33 UTC",
-      "category": "Pakistan",
-      "source": "The Times of India"
-    },
-    {
-      "title": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5",
-      "summary": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes Reuters",
-      "date": "2026-12-31 16:31 UTC",
-      "category": "Pakistan",
-      "source": "Reuters"
-    },
-    {
-      "title": "Pakistan face LA28 qualifying route",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12NjJfUmNMNzJsazIycGJuTmYtQWNxU2hRZWRZb3FQS0tBaUt1WF9uX0dfcW4zb1drX3ZFLTQ3azlQQVI2bzBWTmVKM1duczQ5RlVGc3NzcnNuNUtxY0Nhd0daekM2ei1iM1BOdktFMDFRNWI0TGZZ0gF_QVVfeXFMUFpBVThPZjNvX2c0VzNNOF9lMXZNY0ZXaDd6LVVabUNfVE9lTElGdkZqWHVDakdjRmtUVWpZVHN2MWo3b1Q3cGdMS21lSFJrZ0lXbC1naFdVRHhrWkUzTUtDTHpUVVk0VkRSdHdYZUg2eDBFSFVlQUd4Zl8wc0x5QQ?oc=5",
-      "summary": "Pakistan face LA28 qualifying route The Express Tribune",
-      "date": "2026-12-31 16:28 UTC",
-      "category": "Pakistan",
-      "source": "The Express Tribune"
-    },
-    {
-      "title": "China-Pakistan friendship poised for a stronger future in 2027: envoy",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbDhJdld6VXFycXB4cUxsb0stbXBaVjBwbENIVzNHNUVLcXFCUXVTUzlxeWZGZXNtdGhNWWhYZ3NRZjVQUjNkR1ExOTdtUWo5cUxwakw5YXVFQmtZR3Y4Rm50OUU5QV9KaDVuN2M3RDF4ZjNZRElFd2dWRVg5MEpMcUhWYi1lWjlUTVlSNkVxR2FrZTNMc2RTRGNyblJBMHdPNjhveWJnQ1NUcG8tOXRYbkdB?oc=5",
-      "summary": "China-Pakistan friendship poised for a stronger future in 2027: envoy Pakistan Today",
-      "date": "2026-12-31 16:27 UTC",
-      "category": "Pakistan",
-      "source": "Pakistan Today"
-    },
-    {
-      "title": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMHNpY3NoMURZbFpWekhkZ0ZyTk9kdEdjcFJmUDJ2RVIxdFg2OF92ekRQSWp1SEJ5eVpCdjJVRkR0dzBFWW52ZlE1WEZ3UTB5WkZxeXhxbW9oemhiaGRlUjRwMDlyZkxEQThaWXp2TkVJcEN1WjRBYmxyNEtoSnpJRjh4dTlfUWNiOE4xYXFTRmJWMU1fZUdiOVFqR21hY19vbi1takREVUZ0dlEzMVRCWWd0Sl96MEI4a1YteG9WSm0?oc=5",
-      "summary": "Why Putin finally admitted that a Russian cruise missile entered NATO territory France 24 Putin Apologized For Missile Over Finland. Here’s What We Know The New York Times As Russia gets desperate, the grey zone gets nastier The Economist Finland buys $85 million anti-drone radar system after airspace incursions Reuters Putin Issues Nuclear Threat to Finland After Missile Incursion: Analysts Newsweek",
-      "date": "2026-12-31 16:26 UTC",
-      "category": "World",
-      "source": "France 24"
-    },
-    {
-      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
-      "summary": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says CNBC Saudi-led coalition says Houthis have begun laying naval mines in southern Red Sea The Times of Israel Joint Forces Command of the Coalition: The Houthi Terrorist Militia Has Begun Indiscriminately Deploying Naval Mines in the Southern Red Sea صحيفة مال Red Sea maritime security concerns intensify following Saudi-led coalition warnin",
-      "date": "2026-12-31 16:18 UTC",
-      "category": "World",
-      "source": "CNBC"
-    },
-    {
-      "title": "Pakistan Army Says 22 Militants, Five Soldiers Killed in Operations Near Afghanistan Border",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb3RUVG80RERJdnNGODF3aVhLdFlCZXN5N3NRWXI4Y3hSMGtYRXVZeVdGX2FvcnBud1ZIakMtSm9OYTV6UmdVRTVZd05sbWRJdDgzak05WkxOZlEtX1Y3QzZMRlYtQW5LWkFVTnNvZmM5SVlLOGRaSS1oSkVGM1czWnB3Ujg0b3JpbXo0Mk9oYkdvM29vUVRXTHNUbWRvN1VSWHY5ODZHeUVieGpfbzZKYmYta1lhYnpwRU5fTA?oc=5",
-      "summary": "Pakistan Army Says 22 Militants, Five Soldiers Killed in Operations Near Afghanistan Border KabulNow",
-      "date": "2026-12-31 16:03 UTC",
-      "category": "Pakistan",
-      "source": "KabulNow"
-    },
-    {
-      "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaDczQ245N3ZKVEdJQ0VmX29Mck9zQU9iV1A3LXdNZVRaSWR0aEFNYVJJVDNiVFdnM3ZzVHQtMDd1MVN0ZkE5dlNzUmtHZWRTd05IeWllVFYwbjBQX0hMdlRwd1JXcFAwSm9YcEM5bXh5TUlzczItVTJtYy1Sc1RkT2ROai1IOHRkUXJ3UUhBYW11WXY4R1NtWl82WGxacHZIWDdRY1VB?oc=5",
-      "summary": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations PBS New Year’s 2027: Celebrations Around the World The New York Times World Welcomes 2027 With Fireworks, Tight Security Yahoo World rings in 2027 after a year of new wars, political upheaval and AI threats NBC News Europe, Middle East and Africa welcome in 2027 as world celebrates New Year’s Eve – live The Guardian",
-      "date": "2026-12-31 15:54 UTC",
-      "category": "World",
-      "source": "PBS"
-    },
-    {
-      "title": "Pakistan deeply grieved at the loss of lives caused by avalanche in IIOJK: FO Spokesperson",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc2VsRlpyRGh3QUJxWlNNeU9tRlAyX1lnUXhNRElhTXFLa0h2WmFqclBqMEE2S3p4cTc1QU5pY1QzY3VjSndBV1k5aUt1ZnQ2ZjlWSEhDaUJaSjQ5YWx4aVY3VW0yRnRucU8xYlVNVU52R3Y2bzhueVp1THZ3NFBfMG85SFBXbk1ZN1dZQm41ZXdrM2l1SHJHaEZtYWdyQ1Z4N0l2WWppeFlpZjA3Z3dzNWJnU1d3alhFLU1qWHdEaFVmUDQ?oc=5",
-      "summary": "Pakistan deeply grieved at the loss of lives caused by avalanche in IIOJK: FO Spokesperson sabahnews.net",
-      "date": "2026-12-31 15:40 UTC",
-      "category": "Pakistan",
-      "source": "sabahnews.net"
-    },
-    {
-      "title": "Pakistan expresses grief as avalanche kills dozens in Indian-administered Kashmir",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTG1fMTMxX2VKSDdRSHVjOFYyQzRMcW41d2hrM05HYXAyX2tneTZJYWl4aE5oY1Y1RkxhMURJMzdpcXhjeDlZT2dld0RMN1JXMmFjZ2llNVU5VFpXbm8xYlppa3hkRlU0MGdvZ2Zyb0l5ZHVBUkYyRHhCRExSbnd3QXFPNHBtaFBQRmRUQlVpdzhvQ3gtSnFwS1VGR0htLVVpcjkyVW5mWS1jOG5NWU96ZlJIRUJSd01xUVdRcm5mVQ?oc=5",
-      "summary": "Pakistan expresses grief as avalanche kills dozens in Indian-administered Kashmir Arab News PK",
-      "date": "2026-12-31 15:37 UTC",
-      "category": "Pakistan",
-      "source": "Arab News PK"
-    },
-    {
-      "title": "Pakistan to play eight-team Olympic cricket qualifier in Feb 2028",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUp2cDBLNkhhelB1TDR0S2dwNFVLQ3NyYVBKUVV2T3FTSUMtZEhlUUJMcFAyMjZPYVN5aG5LNjFGT01wdlJSTk9iaWdBeEVNMW5BaU9OVFBlc0s5M2pvd2lhTnJwR3NfR1hfTTMwM1U3ZnRvTGZMNm5lVF92c0ctdHJVckVVQ2ZRdGJSZTIxSHprNXJ1YldhYUV4QTctbWM?oc=5",
-      "summary": "Pakistan to play eight-team Olympic cricket qualifier in Feb 2028 Geo News",
-      "date": "2026-12-31 15:18 UTC",
-      "category": "Pakistan",
-      "source": "Geo News"
-    },
-    {
-      "title": "Why has the US banned Chinese cars?",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-      "date": "2026-12-31 15:16 UTC",
-      "category": "World",
-      "source": "BBC News"
-    },
-    {
-      "title": "Pakistan neutralises record number of terrorists in 2026",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82UGR5TVNMb01MeE9ObDRhWmpBak9CR3JjRVNDUWJfaWFVMHk0MU1Oc29Qay1QcmU1Q0UzaTFxSkREbG9VTE5xb3dSMC04S1FQZE9LcVFCNEI?oc=5",
-      "summary": "Pakistan neutralises record number of terrorists in 2026 TRT World",
-      "date": "2026-12-31 14:55 UTC",
-      "category": "Pakistan",
-      "source": "TRT World"
-    },
-    {
-      "title": "Military plane crashes into building in Ecuador, killing at least 2 airmen",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wc29YWG4yUEpRcVpDTWpDdkhLNDgzUlpHNWV6OW5jd2k2UGV5MXktMV9yUzZBekRsbmVGWnJsbUNuYXJfU2JUajdYQ1R2Yzl0VTZHSWR5RmJ6Y0JyRkZlQ253SDVZU3lITzB5VHFPeGl2ZTk3SEc0V2VlLXNsUnM?oc=5",
-      "summary": "Military plane crashes into building in Ecuador, killing at least 2 airmen CBS News Dramatic video shows military plane slamming into buildings near Ecuador airport Fox News Massive fireball as military plane goes off runway and slams into buildings in Ecuador Daily Mail King Air crash kills two in Ecuador airport’s second accident in 83 days AeroTime Cuenca Airport Reopens After Military Aircraft Crash Today KarloBa",
-      "date": "2026-12-31 14:55 UTC",
-      "category": "World",
-      "source": "CBS News"
-    },
-    {
-      "title": "Young dentists bridge gaps in rural healthcare as NOHAS expands outreach across Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZWRvd2RNaXRfVjk0eUsxVWg5bVR5SkU3M2RBN0VDSGVjTTlDWEpRUEtWV2E2VnpOTy1uMEw4NUJBZlcwRXI4ZU9sd0haMGZTU1FPSDNwTEgxWDJSS0Q2QmNPZC1FdTBEWUJBRE05UWVVU1A5VnpDZWxCVmlmeUJuR1JFN1JURU9zYU5VMVF2dTF0ZGdSbWxGWW9qODdPQU5YdDdhazIzcWo2WXNDeHFlTlVtTVZYNWU0MFl0RGJLYUpnUQ?oc=5",
-      "summary": "Young dentists bridge gaps in rural healthcare as NOHAS expands outreach across Pakistan Dental Tribune Pakistan",
-      "date": "2026-12-31 14:54 UTC",
-      "category": "Pakistan",
-      "source": "Dental Tribune Pakistan"
-    },
-    {
-      "title": "Police in Pakistan warn against aerial firing, reckless driving on New Year’s Eve",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcVZZRWpJMHFKWkdNMGJfTVlmakpzT3VwT0RWWkFUWWRFSmZSNmp2cUppaVhmWElxZ3ZZXzEzckxkLXkyUF9KeUlGZFI5a29PY29SbzRjWDVKaTg5Vjl4N0JQNzlraVJ6eDJrLU1wRndTWG1HWmlEMzhkay1DNWVFUlZiT2czYU12Smgza0JmWkZ5TXVXRi1mVjNLbUh2T3JXZlE4V2xXLUJ3SGJQTzNkY0drV040bGZZcl9iWQ?oc=5",
-      "summary": "Police in Pakistan warn against aerial firing, reckless driving on New Year’s Eve Arab News PK",
-      "date": "2026-12-31 14:52 UTC",
-      "category": "Pakistan",
-      "source": "Arab News PK"
-    },
-    {
-      "title": "Pakistan's first astronaut on his space memories and missions to come",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkFhNXJKYmhsYmgycnl2NkNlUVo1TmdNRkp3VW94dzlTVUF0LWpvWHdRM1Y4ZXVXVnE0UEFkbnYyanF5S2E3dmZjQmszLVlyOU4yM2VTeTNhbkFFRWYzYmNaanRQdXBDbndwTkFNSU9LRDFVNVJUeGFsOUUtcGRNMEtCa3ppbW1rSkRnZzFqcUxqTUpjZkFlOWRjeWpYR0VwYTlPOW1rbUYweWo1NDNIV2lsbjFnX3JialFpRkw0TEJOREc1?oc=5",
-      "summary": "Pakistan's first astronaut on his space memories and missions to come CGTN",
-      "date": "2026-12-31 14:39 UTC",
-      "category": "Pakistan",
-      "source": "CGTN"
-    },
-    {
-      "title": "‘Amit Shah has raised a storm in India’: Khawaja Asif accuses Zardari, Bilawal of giving New Delhi an opp",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPRG53ejE0X2VhOG1vUGhINGhTWUZYM1k4Q3kyQkF3MjM3djFzci1zVmpsVXJXU195ejJ0NnMxVUFObWFvWkx4ang4dlVoOXhnWGhJeFh2Q3BKYk83UGN3a2puTTh2cU9GQTVzYzZ3U3hfb0NPRjFieEczdTJxMDNQa0o0RHB6S21mYmJ4RHhDT3JNcHRGMG1tajhmUkZDdDhZRmxNWEJmclhTSFd2amNJT3NqMDVhQW5OYkxIb1cyek85bVBfM2F3NTRpV0hJemh0X0dRMncxRUZUUmVOY0pKSHJxTElpVVVJMVRKU1Eyc0RmbFRoMHR0cEVxT3NCd0tXWjAydnhuOEhTNUJreF90d196cjRwdG84UUlBeTBiMnJhYVlaMWVzY2p6Y3VqdG_SAbQCQVVfeXFMTmFMSFdSdlNra2ZxYy1UVVhDUHVIeWRaLWxhQ0lVZVRVYk82Z29uMWU5VTBNMGMtQVdRbHQxUWJMRnVPeDZrZnpWSHdKWlpnWHpkdzBrSnhpUzJaUTZHaHZ1UHY0Q0JjdDFFOXptTUpaVFJVOFN0RThEOWhWako3dVhEaXlRNjEyREpPdlNLeVBYN1V1cmhCbFRqUFBET3lZSWVPWGFmUHhRSEdZSUljQTl2Q3RtV1ROaW93QjZnclRqWFYzbGh1VXN5MllyMFZtTVdMbVp2UVhRakxHZlVTOVNqdTliSXFVdkxoenB5U3YxSzJIVTMyZVZWSHB3eF9MM0FZYnpINkd3NHFxSEVVS056R25HSG53N2RuTlBaci1uQ0VIbE5lV3dsS1AwTW82a19DdUQ?oc=5",
-      "summary": "‘Amit Shah has raised a storm in India’: Khawaja Asif accuses Zardari, Bilawal of giving New Delhi an opp The Times of India",
-      "date": "2026-12-31 14:37 UTC",
-      "category": "Pakistan",
-      "source": "The Times of India"
-    },
-    {
-      "title": "Reko Diq attack dims Pakistan’s copper, gold hopes - EFE",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYjR2ZUIzUnVYSERXdXZMMzRnVVQtMGdva2NKZU1WOS1JUDBtc0laeFlVYjNSYktYVXZkbXJyOHRGS0Q2dlU3WW4ta3pDbkNXdldXaF9SSDZsNFVudU55dllFU2xaZDZHZTlRc2FHWFMtVGRRdGNKd1J3bkwzemhHaEdTdloxdm5oeklPamZ0OFFhZw?oc=5",
-      "summary": "Reko Diq attack dims Pakistan’s copper, gold hopes EFE - Agencia de noticias",
-      "date": "2026-12-31 14:32 UTC",
-      "category": "Pakistan",
-      "source": "Agencia de noticias"
-    },
-    {
-      "title": "Pakistan says over 4,800 militants killed in past year, including 22 in most recent fighting - ABC News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa2NUYXlNQ1Bwck9qbWlnUm4zMlhZOWhNdE1zWXdJRGJvTWhFeWp3RmM0Q2Jqb3g5ZWtLcFZaQ0lQdWNmbGRqWDlSZHNlWjMxQnQyMXh0TmNnaUtTWUVCMXhjZ0ZfcG1FcXRJVF9FU0NpSDlMNUxDcHpCaFFyNnVGUUpDeGwwVU55OW9Sb1Y2UV8wV05RNUFkdm1SS2FLTEstQ3ZGbXU4NHZaUGfSAbABQVVfeXFMTWZzbWl0ZEFrNXhaeFRZcUJoVWJRQ1JycF82UFdETldRU1ZEMVhzZk1PODZUYWVadEpvdlhDMFBaRFRvSzR5SVNYbVZlcGN4ci1VQ1JxaVd6aUpUbi1tdDVYX09sZWRpZFFaZmhPRUZhZ2F3eXU4RVJVdjNQNXJHNTJDV0RMMWFuaVlWRlJIZUZ6d1RteXVhM29UcG1xMjktYmlGZWJTeHRvWTlNX3NBSmI?oc=5",
-      "summary": "Pakistan says over 4,800 militants killed in past year, including 22 in most recent fighting ABC News - Breaking News, Latest News and Videos",
-      "date": "2026-12-31 14:26 UTC",
-      "category": "Pakistan",
-      "source": "Breaking News, Latest News and Videos"
-    },
-    {
-      "title": "Pakistan to feature in eight-team men’s cricket Olympic qualifier in February 2028",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HSzl0TUZCVk1hbi1XemlyRjNZZ2FTbXNaTFplR0NRbElaWXRzc2x4QXltV0hyUmFIbWdoeTVSQWlfNWlKd3RpWg?oc=5",
-      "summary": "Pakistan to feature in eight-team men’s cricket Olympic qualifier in February 2028 Dawn",
-      "date": "2026-12-31 13:53 UTC",
-      "category": "Pakistan",
-      "source": "Dawn"
-    },
-    {
-      "title": "Multi-Sector Rapid Needs Assessment (MSRNA): drought in Tharparkar and Umer Kot, Sindh",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenpWSEdYZ2x4YWl1YjBXZzBVeHJOVEpWbDVFOFd5N3pLZWxiZkRNOTZOMDIwY0tPR2dqWTBqM0hNZEJRNUNfM0VNUXJXd2c1bGMwQzF6QmhyUHRJdGZIRnRwMkdQVzZvZzJCYVQwZ2FZa21SMnBLcFByZGhQRmNPQWU5dU5GRTJ5TkF3MTF2ei1oMGM0dzJUZnFGY2FlVEduY0NZNWdpXzlsbzAzNFlPcndnY1N3MWJw?oc=5",
-      "summary": "Multi-Sector Rapid Needs Assessment (MSRNA): drought in Tharparkar and Umer Kot, Sindh ReliefWeb",
-      "date": "2026-12-31 13:39 UTC",
-      "category": "Pakistan",
-      "source": "ReliefWeb"
-    },
-    {
-      "title": "Pakistan warns of landslides, road closures as rain, snowfall forecast from Friday",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPazVFaU4zektITHh6MmVvczFoaGh4QW1JbHJxYUdzdUpDUWRaM3JCV1lNLU4ydDFHdlJWU005V0VnanZvN1BKQXE4aDJtbVZ6MmJlazdrLWVPYTQ1Y3kwLTY3ZFZQQ0ZxakJBTFFTb1Y3SGxia0djMVpOS3ZmS3RYNW1wRFFYR3Ywb3ZCUEtaVEJHa0hSMTlrRXQtNklyWVZ5akU1Q0ViQjAtZ2pNODBESDg0MzBhN0daU2VMWGh3?oc=5",
-      "summary": "Pakistan warns of landslides, road closures as rain, snowfall forecast from Friday Arab News PK",
-      "date": "2026-12-31 13:38 UTC",
-      "category": "Pakistan",
-      "source": "Arab News PK"
-    },
-    {
-      "title": "Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaVdVQVp1QjJOQUNib1gwcUhJVTd4NmxtLVJaalhNeFlSVG03WmVkNXBVVGIyOG5XNWp5SHBXSzRVRzhaS3JKSVhqVkt1V0FCc0JwOVlHX3podV9fekdoQURObUhVaTRwU0xkZHpkNWZpQ1czdnRMVmtQaEdUY1cyVlJ3R0Exd05tbWZZYVJsNzdNUUlhNWN6eW92QVM1dF9RM0w2TGxjbjJvSXRWSS0tUW1RNjc?oc=5",
-      "summary": "Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire The Kyiv Independent Russia Strikes Family Car in Kharkiv, Killing Child Despite New Year Ceasefire UNITED24 Media Russian drone kills teen in Kharkiv amid ceasefire, Ukrainian mayor says Politico Russia-Ukraine New Year ceasefire largely holding despite accusations of violations France 24 Russian drone hits car in Kharkiv, killin",
-      "date": "2026-12-31 13:34 UTC",
-      "category": "World",
-      "source": "The Kyiv Independent"
-    },
-    {
-      "title": "Sudan: Ukraine helped genocidal paramilitaries capture el-Fasher, report reveals",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM29pSjJXeENMUzM4MnQyMlBObjYzZWhpMmlWSEQ5MkdOTGlKMzREOHJFNzk3MFZhaUdQVFpXZk5Zbmt5Qm5INUJHcWJWWUxlNHFyVzVaWDF4NWp2aFNiU1NQUU9KZ3k4ODE4eUF3U203aklWRGplb0lScS1NYXZKYXFwZ1lCNDBWR0ZFLWlGV29ZSUV0aFFFbXNFYUVQTGtIVHlWS0FiRWhPQXlYT2l4NzEwdG5feE9iaG5GSQ?oc=5",
-      "summary": "Sudan: Ukraine helped genocidal paramilitaries capture el-Fasher, report reveals Middle East Eye Exclusive | How Ukrainian Special Forces Ended Up Aiding Sudanese Rebels Accused of Massacre WSJ Ukrainian Special Forces Helped Sudan’s RSF in El Fasher Genocide, WSJ Says ClashReport Ukrainian troops fought alongside Sudanese rebels accused of mass killings, WSJ reports Meduza Ukraine went to Sudan to hunt Wagner but en",
-      "date": "2026-12-31 13:34 UTC",
-      "category": "World",
-      "source": "Middle East Eye"
-    },
-    {
-      "title": "Pakistan’s Olympic sports face a systemic crisis",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdVJ4ZFZITGNFYzZwcW96MzV2cXlKY0dqNDFJc2R4MXpPVVpxQzM0MWo0OUdsaDgxWGIwbElCR1Z3bHZrT1ljTHliY2s5WDhDT3NnUWkxcGlvaktmT3puWThJcGhKWFZqQVRmcUxBZ1c0U2NMTE1DanVJZjFxaTU1anNWT3dUZEw3YV9tT9IBlAFBVV95cUxOT0RmZEZtQ01QdldFbjA2b3Z0LWZmUVh2MGY0dVB2ZTk3TTM0d0tYdTFKTWc1ZVRfVXlZWXpreXRldHVIUjZab2s1LVoxOC1oenpCdUp5UFlEdXlPWE0yS3NyZ09SRmhDRVRMNWhkMTBiNnlNVWNLZXM2ajdITWh1MzQtYU1IZHRJQ0VORWJCRGZPR1Ni?oc=5",
-      "summary": "Pakistan’s Olympic sports face a systemic crisis The Express Tribune",
-      "date": "2026-12-31 13:27 UTC",
-      "category": "Pakistan",
-      "source": "The Express Tribune"
     }
   ]
 }
